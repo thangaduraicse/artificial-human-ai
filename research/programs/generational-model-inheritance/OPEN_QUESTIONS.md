@@ -27,4 +27,4 @@
 
 ## Note on work stopped
 
-On 2026-11-30 a first literature sprint was started under the founder's earlier inheritance directive and was stopped when the founder directed that no research be conducted. Its output was not used and is not in this repository.
+On 2026-11-30 the founder's earlier inheritance directive briefly initiated literature reviews by four employees: R028, R088, R089 and R093. Two completed their reviews before the work was stopped; two were stopped while in progress. The outputs were not used or incorporated into this repository, and nothing in this programme derives from them. The programme itself has not started.

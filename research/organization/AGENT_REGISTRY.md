@@ -1,5 +1,11 @@
 # Agent Registry — AI Research Employees R001–R100
 
+**EMPLOYEE ORGANIZATION STATUS: APPROVED BY THE FOUNDER (2026-11-30, decision EO-1)**
+
+The founder approved the employee organization on 2026-11-30 (decision-log entry EO-1). The approval covers: employee identities and names; roles and specializations; divisions; reporting and delegation structure; the initial cohort of eight; the remaining 92 employees; and employee permissions and review eligibility. The organization was drafted by the architect, because no roster had been supplied, and is now approved as drafted. IDs R001–R100 are stable.
+
+Approval of the organization does not authorize research. No employee may begin research until the founder authorizes an assignment.
+
 **Document ID:** AHAP-ORG-001 · **Date:** 2026-11-30
 **Authority:** founder approval of 2026-11-30 (repository reorganization, section 4).
 
@@ -9,7 +15,7 @@ This registry is an index. **Each employee's role is defined by its own file und
 - **Initial cohort** (8): the first research sprint. The other 92 are fully defined and available for delegation, with status `DEFINED — NOT IN INITIAL COHORT`.
 - **Do not launch all 100 at once.** The orchestrator works in sprints of at most eight active specialists.
 - **One organization.** How employees consult, review and disagree: `research/organization/EMPLOYEE_COLLABORATION_PROTOCOL.md`. Who can work with whom: `research/organization/collaboration_matrix.json` and `research/organization/COLLABORATION_MATRIX.md`. Structure: `research/organization/ORGANIZATION_CHART.md`.
-- No roster or division list was supplied to the architect; the ten divisions and one hundred roles below were drafted to cover the 31 approved research domains and are open to founder amendment.
+- The ten divisions and one hundred roles below were drafted by the architect to cover the 31 approved research domains and were approved by the founder on 2026-11-30 (EO-1). Later changes need a founder decision.
 
 ## Divisions
 

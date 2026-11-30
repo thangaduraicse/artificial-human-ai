@@ -1,56 +1,137 @@
 # Next Execution Prompt
 
-**Prepared:** 2026-11-30 · **Contains exactly one proposed research assignment.** It is **PROPOSED — NOT AUTHORIZED** and must not be executed until the founder authorizes it.
+**Prepared:** 2026-11-30, revised in the Phase 0 correction pass · **Contains exactly one proposed research assignment.**
 
-State when this was written: the research organization is prepared and no research has been authorized. The CPU benchmark's main pass has raw results for all four candidate models in `benchmarks/results/`; its supplementary pass (Tamil tasks, repeated trials, failure logging) was still running. No model, runtime or reference machine has been selected, and ADR-0002 does not exist.
+## Status: PROPOSED — NOT AUTHORIZED — NOT EXECUTED
 
-Why this assignment first: it is bounded, it rests entirely on the project's own measured evidence rather than on new literature, it exercises the whole collaboration cycle with a small team, and its result unblocks the open model and hardware decisions.
+Founder authorization is required before RA-0001 begins. Nothing in it has been done. No employee has been assigned or contacted.
+
+State when this was written: no research assignment has been authorized. The CPU benchmark's main pass has raw result files for four candidate models in `benchmarks/results/`. Its supplementary pass (Tamil tasks, repeated trials, failure logging) was still running and had produced a result file for one model. No model, runtime or reference machine has been selected, and ADR-0002 does not exist.
 
 ---
 
 ## Proposed research assignment RA-0001 — CPU baseline evidence analysis
 
-**Research objective.** Establish, from the project's own raw benchmark results, what the available CPU machine can do for the Shared Brain, and state it with its conditions and limits.
+### Research objective
 
-**Research question.** On the measured machine (2 physical cores, 15 GiB RAM, no GPU), is the two-brain architecture workable for two individuals with each of the four candidate models, at what sustainable deliberation rate, and with what task quality in English and in Tamil?
+Produce an auditable analysis of the existing CPU benchmark results for the four candidate models, documenting what has actually been measured on the project's available hardware, what the raw results support, what remains unmeasured, and what additional evidence would be required before making model, runtime or hardware decisions.
 
-**Kind of knowledge sought.** Experimental observation: the project's own measurements. No literature search is part of this assignment.
+### Research question
 
-**Assigned employees (authors).**
-- R088 Computer Science Researcher — Local Inference and Learning Systems: lead author of the analysis.
-- R092 Evaluation and Benchmarking Researcher: task-quality analysis and failure cases.
+What do the existing raw benchmark results establish about the performance, resource consumption, reliability and measured task quality of the four candidate models on the project's recorded CPU environment, and what important questions remain unanswered?
 
-**Potential collaborators, to be consulted only if the question requires it.**
-- R100 Systems and Performance Engineering: bottlenecks and scaling.
-- R007 Research Statistician: run-to-run variation and what the repeated trials can support.
-- R044 Tamil Linguistics: whether the Tamil test items are linguistically sound — and to prepare the question for a fluent human reviewer, who alone can settle it.
-- R099 Data Governance and Licensing: model licences and checksums.
+The assignment does **not** ask, and must not claim to answer, whether the two-brain architecture is viable.
 
-**Primary sources.** Only these: the raw result files and the model manifest in `benchmarks/results/`; the harness `benchmarks/cpu_baseline.py`; the plan `docs/CPU_BENCHMARK_PLAN.md`; founder decisions D6 and FD-012 in `docs/decisions/DECISION_LOG.md`. If a supplementary result file is missing for a model, the assignment reports that it is missing; it does not rerun or regenerate anything without a separate founder instruction.
+### Kind of knowledge sought
 
-**Deliverables.**
-1. `docs/CPU_BASELINE_REPORT.md`, written from the raw files only, containing every item FD-012 requires: hardware and operating-system inventory; background load; runtime commit and build flags; model source, checksum and licence; quantization; context length; thread settings; warm and cold runs; repeated trials; RAM and CPU use; latency distribution; throughput; time to first token; concurrent-request performance; task quality in English and Tamil per category; failure cases.
-2. A plain statement of viability and of what was not measured (second runtime, quantization comparison, adapter-training cost, human-rated Tamil).
-3. The assignment folder `research/assignments/RA-0001/` with the assignment, every consultation, and the collaboration record.
-4. A draft `docs/decisions/ADR-0002-shared-brain-model-and-runtime.md` marked Proposed, **only if** all four models have both passes; otherwise a statement of what is missing. It compares candidates on task quality, Tamil and English performance, latency, memory, concurrency, licence and reliability, and does not choose on tokens per second alone.
+Experimental observation: the project's own existing measurements. No literature search and no new measurement is part of this assignment.
 
-**Source verifier.** R003 Source Verifier: every number in the report is traced to a raw file.
+### Evidence that may be used — and nothing else
 
-**Methodology auditor.** R004 Methodology Auditor: whether the conclusions follow from what was measured.
+- Raw benchmark result files under `benchmarks/results/`.
+- The existing model manifest, `benchmarks/results/models_manifest.json`.
+- `benchmarks/cpu_baseline.py`.
+- `docs/CPU_BENCHMARK_PLAN.md`.
+- Founder decision D6 and founder decision FD-012 in `docs/decisions/DECISION_LOG.md`.
 
-**Independent reviewer.** R008 Reproducibility Auditor, who is not an author or collaborator: checks the report against the raw files and states what would be needed to reproduce it. The independent human reviewer, once appointed, reviews the report before any gate relies on it.
+No substitute measurements are created. No missing result is inferred. No missing configuration detail is silently reconstructed.
 
-**Human specialist review required.** A fluent Tamil reviewer for the Tamil items and writing samples. Until one has reviewed them, Tamil results are reported as unreviewed.
+### Deliverable: `docs/CPU_BASELINE_REPORT.md`
 
-**Acceptance criteria.**
-- Every number in the report is traceable to a raw result file, and R003 confirms it.
+Reporting each item below **where the raw evidence actually exists**:
+
+1. Hardware and operating-system inventory.
+2. Background system load.
+3. Runtime version, commit and build flags.
+4. Model source, checksum and licence.
+5. Model quantization.
+6. Context length.
+7. Thread configuration.
+8. Warm and cold run results.
+9. Repeated trial results.
+10. RAM and CPU usage.
+11. Latency distribution.
+12. Throughput.
+13. Time to first token.
+14. Concurrent-request performance.
+15. Existing English task-quality results.
+16. Existing Tamil task-quality results.
+17. Failure cases.
+18. Missing measurements.
+19. Methodological limitations.
+20. What conclusions are and are not supported.
+
+For every item the evidence does not cover, the report uses one of these designations and nothing else: `NOT RECORDED` · `NOT MEASURED` · `RAW RESULT MISSING` · `NOT VERIFIED` · `HUMAN REVIEW PENDING`. No number is fabricated, estimated or filled in from general knowledge.
+
+Other deliverables: the assignment folder `research/assignments/RA-0001/` with the assignment, every consultation and the collaboration record.
+
+### Benchmark performance is not architecture viability
+
+The report keeps two things apart:
+
+- **What the benchmark data directly establishes** — measured speed, memory, concurrency behaviour, failures and task scores of single models on one machine.
+- **What would need separate architectural or experimental validation.** The benchmarks do **not** establish, and the report must not say they establish:
+  - private-memory isolation between individuals;
+  - Shared Brain behaviour across individuals;
+  - correct identity preservation;
+  - two-person concurrent deliberation;
+  - long-term development;
+  - generational inheritance;
+  - collaboration between individual entities;
+  - the viability of the complete Artificial Human AI system.
+
+### Model comparison, not model selection
+
+RA-0001 may compare the four existing candidates on measured task quality, English and Tamil evidence, latency, memory, concurrency, licence and reliability. Tokens per second alone never determines a comparison. **RA-0001 does not select or approve a Shared Brain model, a runtime or reference hardware, and does not draft or approve an ADR.**
+
+### Tamil
+
+Tamil results stay explicitly unreviewed — `HUMAN REVIEW PENDING` — until a fluent human reviewer has evaluated the test items and the writing samples. Model-generated Tamil scores are not described as independently validated linguistic quality.
+
+### Proposed roles
+
+Proposed only. No employee is assigned or contacted by this document.
+
+| Role | Employee |
+|---|---|
+| Lead author | R088 Computer Science Researcher — Local Inference and Learning Systems |
+| Task-quality analysis and failure cases | R092 Evaluation and Benchmarking Researcher |
+| Systems and performance consultation, if needed | R100 Systems and Performance Engineering Researcher |
+| Statistical review, if needed | R007 Research Statistician |
+| Tamil linguistic review preparation, if needed | R044 Tamil Linguistics Researcher |
+| Data governance and licensing consultation, if needed | R099 Data Governance and Licensing Researcher |
+| Source verification | R003 Source Verifier |
+| Methodology audit | R004 Methodology Auditor |
+| Independent reproducibility review | R008 Reproducibility Auditor |
+
+Separate requirements that no employee can fill: the **independent human reviewer**, and a **fluent Tamil human reviewer**. Neither is appointed.
+
+### Acceptance criteria
+
+- Every number in the report is traceable to a raw result file, and the source verifier confirms it.
+- Every gap carries one of the five designations above.
 - Nothing is estimated, extrapolated to other hardware, or presented as measured when it was not.
 - Failures and limits are reported as fully as results.
+- The report separates what the data establishes from what needs other validation, as set out above.
 - Authors, verifier, auditor and reviewer are different employees, and the collaboration record shows it.
-- `python3 tools/validate_repo.py` and `python3 tools/validate_research_readiness.py` pass, with their output reported as it is.
+- `python3 tools/validate_repo.py` and `python3 tools/validate_research_readiness.py` are run and their output reported as it is.
 
-**Stop condition.** The report and records are complete, or a required input is found missing.
+### Stop conditions
 
-**Founder approval.** Required to start this assignment. Required again for: the model decision; the reference-machine decision; ADR-0002; any change to a provisional threshold; any new benchmark run. None of these is decided by the assignment.
+- No new benchmark run.
+- No benchmark restart.
+- No new model download.
+- No model training.
+- No architecture implementation.
+- No model selection.
+- No hardware selection.
+- No threshold changes.
+- No ADR approval.
+- No commit or push.
+- Any missing required evidence is reported as missing.
 
-**Not part of this assignment.** New benchmarks, downloads, model training, implementation, any commit or push.
+The assignment ends when the report and records are complete, or when a required input is found missing.
+
+### Founder approval
+
+Required before RA-0001 begins. Separately required for: any eventual model decision; any reference-machine decision; any ADR approval; any change to a provisional threshold; any new benchmark run.

@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-30
 **Architecture this organization serves:** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain.
-**Status of research:** NOT STARTED. This document prepares the organization; it records no finding.
+**Status of research:** no research assignment has been authorized. This document describes a prepared structure and a documented process; it records no finding and demonstrates no operation. EMPLOYEE ORGANIZATION STATUS: APPROVED BY THE FOUNDER (2026-11-30, decision EO-1).
 
 1. **Inputs.** Only verified evidence — records the source verifier has checked — and the record of conflicting findings. Unverified notes are not evidence.
 2. **Request findings.** The synthesis author asks each relevant domain specialist, by consultation, what its verified evidence says. Each answers in its own voice.
@@ -13,3 +13,5 @@
 7. **Publication.** The synthesis is filed in the domain's `synthesis/` folder, or in `research/literature-notes/` when cross-domain, with its review status.
 
 A synthesis is research evidence. It is not a requirement and not Shared Brain knowledge.
+
+**Capability status.** This is a documented process. It has not been exercised on a real assignment; see `research/organization/EMPLOYEE_COLLABORATION_PROTOCOL.md` §9.

@@ -17,7 +17,7 @@ Body, physiology, senses and the simulated environment are separate connected su
 
 ## Research mission
 
-Every human-inspired capability is to be grounded in verified scientific evidence, given an operational definition and a test, and labelled as established, contested, hypothesis or speculation. The research organization has 100 defined AI research employees (R001–R100) across ten divisions and 31 research domains; a small cohort works at a time. Every source is recorded and independently verified, and negative results are reported.
+Every human-inspired capability is to be grounded in verified scientific evidence, given an operational definition and a test, and labelled as established, contested, hypothesis or speculation. The research organization has 100 AI research employee definitions (R001–R100) across ten divisions and 31 research domains; the founder approved this organization on 2026-11-30. The collaboration process between employees is documented; it has not yet been demonstrated on a real assignment, and no automatic routing exists. Every source is recorded and independently verified, and negative results are reported.
 
 ## Repository map
 
@@ -31,7 +31,7 @@ Every human-inspired capability is to be grounded in verified scientific evidenc
 | `docs/specifications/` | Term registry and the Phase 1 interface specification |
 | `docs/ROADMAP.md`, `docs/RISKS_AND_DEPENDENCIES.md` | Phases, gates, experiments, risks |
 | `docs/reviews/` | Phase 0 architect review and the independent reviewer charter |
-| `docs/research/` | Audits: `docs/research/RESEARCH_PLATFORM_READINESS_AUDIT.md` (current) and the earlier reorganization audit |
+| `docs/research/` | `docs/research/PHASE_0_CORRECTION_AND_READINESS_REPORT.md` (latest), the readiness audit `docs/research/RESEARCH_PLATFORM_READINESS_AUDIT.md`, and the earlier reorganization audit |
 | `docs/RESEARCH_REGISTER.md` | Phase 0 literature map with verification levels |
 | `docs/archive/` | Historical versions, kept unchanged as evidence |
 | `requirements/acceptance-tests/` | Acceptance tests; numeric thresholds are provisional |
@@ -51,7 +51,7 @@ Every human-inspired capability is to be grounded in verified scientific evidenc
 ## Current state
 
 - Architecture direction, the definition of learning, timeline and deletion rules are approved by the founder (ADR-0001, 0005, 0006, 0007).
-- The research organization is prepared and **no research has been authorized**.
+- The research organization is prepared as a structure and a documented process, and **no research assignment has been authorized**. An earlier directive briefly initiated four literature reviews that were stopped; their outputs were not used or incorporated.
 - The CPU benchmark is in progress. No model, runtime or reference machine has been selected.
 - Acceptance thresholds are provisional. No independent reviewer has been appointed yet.
 - Open items are listed at the end of `docs/decisions/DECISION_LOG.md`.

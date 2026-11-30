@@ -1,8 +1,14 @@
 # Organization Chart
 
+**EMPLOYEE ORGANIZATION STATUS: APPROVED BY THE FOUNDER (2026-11-30, decision EO-1)**
+
+The founder approved the employee organization on 2026-11-30 (decision-log entry EO-1). The approval covers: employee identities and names; roles and specializations; divisions; reporting and delegation structure; the initial cohort of eight; the remaining 92 employees; and employee permissions and review eligibility. The organization was drafted by the architect, because no roster had been supplied, and is now approved as drafted. IDs R001–R100 are stable.
+
+Approval of the organization does not authorize research. No employee may begin research until the founder authorizes an assignment.
+
 **Date:** 2026-11-30
 **Architecture this organization serves:** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain.
-**Status of research:** NOT STARTED. This document prepares the organization; it records no finding.
+**Status of research:** no research assignment has been authorized. This document describes a prepared structure and a documented process; it records no finding and demonstrates no operation. EMPLOYEE ORGANIZATION STATUS: APPROVED BY THE FOUNDER (2026-11-30, decision EO-1).
 
 ```text
 Founder — decides priorities, architecture, approvals, funding, implementation, population
@@ -37,7 +43,7 @@ Founder — decides priorities, architecture, approvals, funding, implementation
 | R060 | Tamil Language and Culture Researcher | D07 History, Culture and Belief |
 | R088 | Computer Science Researcher — Local Inference and Learning Systems | D10 Computing, Engineering and Safety |
 
-The other 92 employees are fully defined and available for consultation and assignment, with status `DEFINED — NOT IN INITIAL COHORT`. The full list is `research/organization/AGENT_REGISTRY.md`; each employee's definition is its own file under `.claude/agents/`.
+The other 92 employees are defined, with status `DEFINED — NOT IN INITIAL COHORT`. They are available for consultation and assignment once the founder authorizes research. The full list is `research/organization/AGENT_REGISTRY.md`; each employee's definition is its own file under `.claude/agents/`.
 
 ## Reporting lines
 

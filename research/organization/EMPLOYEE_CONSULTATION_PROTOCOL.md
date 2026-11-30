@@ -2,9 +2,12 @@
 
 **Document ID:** AHAP-ORG-CONSULT · **Date:** 2026-11-30
 **Architecture this organization serves:** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain.
-**Status of research:** NOT STARTED. This document prepares the organization; it records no finding.
+**Status of research:** no research assignment has been authorized. This document describes a prepared structure and a documented process; it records no finding and demonstrates no operation. EMPLOYEE ORGANIZATION STATUS: APPROVED BY THE FOUNDER (2026-11-30, decision EO-1).
 
 The formal mechanism by which one employee asks another a question.
+
+
+**Capability status.** This is a documented process. It has not been exercised on a real assignment; see `research/organization/EMPLOYEE_COLLABORATION_PROTOCOL.md` §9.
 
 ## 1. When to consult
 

@@ -28,9 +28,9 @@ A CPU-first simulation platform of persistent AI individuals who learn, remember
 
 ## Agent delegation
 
-- 100 research employees are defined in `.claude/agents/` (R001–R100); the index is `research/organization/AGENT_REGISTRY.md`.
+- 100 research employees are defined in `.claude/agents/` (R001–R100); the index is `research/organization/AGENT_REGISTRY.md`. The roster, divisions, cohort, reporting structure, permissions and review eligibility were **approved by the founder** on 2026-11-30 (decision EO-1); changes need a founder decision.
 - Delegate to the smallest set that the task needs. Never launch all of them. A sprint has at most eight active specialists.
-- The employees are one collaborating organization. Consultation, review, disagreement and approval follow `research/organization/EMPLOYEE_COLLABORATION_PROTOCOL.md` and `research/organization/RESEARCH_WORKFLOW.md`.
+- The employees are defined as one collaborating organization. The collaboration process is documented and has not yet been demonstrated on a real assignment. Consultation, review, disagreement and approval follow `research/organization/EMPLOYEE_COLLABORATION_PROTOCOL.md` and `research/organization/RESEARCH_WORKFLOW.md`.
 - **No research is authorized at present.** Research starts only on a founder-authorized assignment in `research/organization/RESEARCH_QUEUE.md`.
 - Initial cohort: R001 orchestrator, R002 librarian, R003 source verifier, R004 methodology auditor, R011 cognitive science, R034 human development, R060 Tamil language and culture, R088 computer science.
 - Claims go to R003 and designs to R004 before they are reported. No agent approves its own evidence.

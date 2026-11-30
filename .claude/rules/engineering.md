@@ -1,6 +1,6 @@
 # Engineering rules
 
-These rules apply to every coding agent. They are kept here once; the root `AGENTS.md` points to this file so that any tool reads the same text. The founder decided on 2026-11-30 that the whole project, including implementation, is done with Claude Code.
+These rules apply to every coding agent. They are kept here once; the root `AGENTS.md` points to this file so that any tool reads the same text. Claude Code is the current working toolchain for the whole project, including implementation (founder decision of 2026-11-30). Whether Codex is also an approved tool is an open founder decision.
 
 ## Non-negotiable architecture
 

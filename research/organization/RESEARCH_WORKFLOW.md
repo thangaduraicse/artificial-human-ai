@@ -2,7 +2,7 @@
 
 **Document ID:** AHAP-ORG-WORKFLOW · **Date:** 2026-11-30
 **Architecture this organization serves:** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain.
-**Status of research:** NOT STARTED. This document prepares the organization; it records no finding.
+**Status of research:** no research assignment has been authorized. This document describes a prepared structure and a documented process; it records no finding and demonstrates no operation. EMPLOYEE ORGANIZATION STATUS: APPROVED BY THE FOUNDER (2026-11-30, decision EO-1).
 
 How an assignment moves through the organization. Nothing here runs until the founder authorizes an assignment.
 
@@ -22,6 +22,9 @@ How an assignment moves through the organization. Nothing here runs until the fo
 | 12 | Workflow problems are resolved — not scientific disagreements | R001 | collaboration record |
 | 13 | The evidence-based synthesis is prepared | synthesis author | `synthesis/` |
 | 14 | Founder approval is requested where required | R001 | approval request |
+
+
+**Capability status.** This is a documented process. It has not been exercised on a real assignment; see `research/organization/EMPLOYEE_COLLABORATION_PROTOCOL.md` §9.
 
 ## Identifiers
 

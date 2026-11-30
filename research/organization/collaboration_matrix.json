@@ -1,5 +1,7 @@
 {
  "schema_version": "1.0",
+ "organization_status": "APPROVED BY THE FOUNDER (2026-11-30, decision EO-1)",
+ "capability_status": "Documented structure. Real employee-to-employee consultation, mediated routing, collaborative synthesis and independent review have not been demonstrated. No automatic queue or routing is implemented.",
  "note": "Connections show potential collaboration, not scientific endorsement. No employee is an authority outside its listed expertise.",
  "employees": [
   {

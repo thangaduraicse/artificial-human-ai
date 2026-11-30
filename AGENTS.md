@@ -2,7 +2,7 @@
 
 This file exists so that any coding agent that reads a root instruction file of this name, including Codex, starts from the same rules as Claude Code. It deliberately holds no rules of its own: the rules are kept once, as plain Markdown, in the files listed below.
 
-**Tooling decision in force:** the founder decided on 2026-11-30 that the whole project is done with Claude Code (decision-log entry RO-13). No other implementation tool is approved at present. If one is approved later, it follows the same files.
+**Toolchain status:** Claude Code is the current working toolchain (founder decision of 2026-11-30, decision-log entry RO-13). Whether Codex is also an approved tool is an open founder decision; this file neither approves nor rejects it. Any tool that is used follows the same files. Compatibility with Codex at run time has not been tested.
 
 ## Read first
 

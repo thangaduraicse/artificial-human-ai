@@ -2,9 +2,9 @@
 
 **Document ID:** AHAP-ORG-COLLAB · **Date:** 2026-11-30
 **Architecture this organization serves:** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain.
-**Status of research:** NOT STARTED. This document prepares the organization; it records no finding.
+**Status of research:** no research assignment has been authorized. This document describes a prepared structure and a documented process; it records no finding and demonstrates no operation. EMPLOYEE ORGANIZATION STATUS: APPROVED BY THE FOUNDER (2026-11-30, decision EO-1).
 
-All 100 research employees (R001–R100) belong to one organization. Each keeps its specialization; the work is coordinated through this protocol. The organization is 100 colleagues, not 100 separate report writers.
+All 100 research employees (R001–R100) are defined as members of one organization, approved by the founder (EO-1). Each keeps its specialization; the work is to be coordinated through this protocol. The intention is 100 colleagues, not 100 separate report writers. **What is documented here has not yet been demonstrated in operation: see §9.**
 
 ## 1. Principles
 
@@ -68,3 +68,24 @@ Employees exchange research questions, sources and findings. They do not exchang
 - Only R001 holds the delegation tool. Other employees cannot start colleagues, which keeps consultations visible and bounded.
 - **Limitation:** there is no native queue, mailbox or asynchronous messaging between project subagents, and no automatic routing. Routing is the orchestrator's work in each session.
 - **Future orchestration interface (not built):** a queue that reads open consultation requests, routes each to its responding employee, enforces the reviewer-independence rules from the matrix, and reports status. The record formats in this protocol are the interface that such a tool would read and write.
+
+## 9. Present capability status
+
+This protocol describes how the organization is intended to work. What exists today is the prepared structure and the documented process, not proof that they operate.
+
+| Capability | Status |
+|---|---|
+| 100 employee definitions | Defined; organization approved by the founder (EO-1) |
+| Employee specialization and collaboration responsibilities | Documented |
+| Employee discovery | Tested to the extent of the recorded Claude Code checks: a session start reported all 100 definitions |
+| Consultation request format | Implemented as documentation and templates |
+| Consultation response format | Implemented as documentation and templates |
+| Mediated routing through R001 | Documented; real operation not demonstrated |
+| Employee-to-employee consultation | Not yet demonstrated end to end |
+| Collaborative synthesis | Not yet demonstrated through a real assignment |
+| Independent review workflow | Documented; operational execution not demonstrated |
+| Automatic consultation queue | Not implemented |
+| Automatic routing | Not implemented |
+| Autonomous employee collaboration | Not demonstrated |
+
+The only test made is one synthetic record that checks the record format. It is not evidence of operational collaboration. The long-term intention is a network of 100 specialists who consult, challenge, review and collaborate; that is an intention until a real, founder-authorized assignment has been carried through.

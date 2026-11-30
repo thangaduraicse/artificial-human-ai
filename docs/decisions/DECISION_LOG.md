@@ -321,3 +321,38 @@ RO-13 recorded the founder's instruction that the whole project is done with Cla
 
 Under the first of the two directives, which asked for research into inheritance mechanisms, four research employees (R028, R088, R089, R093) were started on literature reviews. The second directive, prohibiting research today, arrived while they were running. Two had already finished and two were stopped. **None of their output was used, and none is in this repository.** The programme is recorded as not started. If the founder later authorizes the programme, that work is to be redone or independently verified under the research workflow, not taken on trust.
 
+---
+
+## 2026-11-30 — Phase 0 correction pass (founder-directed, documentation only)
+
+Source: the founder's "Phase 0 corrections and final readiness review". This entry records corrections to how the repository describes itself. It changes no decision above, and earlier entries are left as written.
+
+| ID | Correction | Where applied |
+|---|---|---|
+| CP-1 | **Research history stated precisely.** No research assignment was authorized or carried through into the repository under the Phase 0 readiness task. However, an earlier directive briefly initiated literature reviews by four employees: R028, R088, R089 and R093. Two employees completed their reviews before the work was stopped; two were stopped while in progress. The outputs were not used or incorporated into the repository. Statements that "research has not started" are replaced by this. | readiness audit, readiness summary, startup guide, queue, programme open questions, README |
+| CP-2 | **Acceptance criteria re-graded** with the statuses PASS, PARTIAL, BLOCKED, NOT STARTED, NOT APPLICABLE. A synthetic format test is no longer counted as proof of operational collaboration. | `docs/research/PHASE_0_CORRECTION_AND_READINESS_REPORT.md` section C; readiness audit |
+| CP-3 | **Employee organization marked DRAFT — AWAITING FOUNDER APPROVAL.** The roster, roles, divisions, reporting structure, proposed cohort, permissions and review eligibility are the architect's draft. | organization chart, registry, collaboration matrix (both forms), `CLAUDE.md`, README |
+| CP-4 | **Collaboration capability stated as documented, not demonstrated.** No automatic queue or routing exists; mediated routing, employee-to-employee consultation, collaborative synthesis and independent review have not been demonstrated. | collaboration protocol §9 and the documents that point to it |
+| CP-5 | **Toolchain.** Claude Code is the current working toolchain (RO-13). Whether Codex is also an approved tool is an open founder decision; it is neither approved nor rejected, and its run-time compatibility is untested. | `AGENTS.md`, engineering rules |
+| CP-6 | **RA-0001 narrowed** to an analysis of existing benchmark evidence. It no longer asks whether the two-brain architecture is viable, and it does not draft an ADR. Status: PROPOSED — NOT AUTHORIZED — NOT EXECUTED. | `docs/planning/NEXT_EXECUTION_PROMPT.md`; queue |
+
+Not changed by this pass: the master requirements, approved ADRs, founder decisions, provisional thresholds, the two-brain architecture, employee definitions, domain READMEs, validators, benchmark files. Commit `9b844b8` carries the phrase "research not started" in its subject line; history was not rewritten, and CP-1 is the accurate statement.
+
+Proposed founder action, not taken: a versioned amendment of the master document's tooling wording once the Codex question is decided.
+
+---
+
+## 2026-11-30 — Employee organization approved
+
+Source: the founder's statement "Employee organization - Founder approved."
+
+| ID | Subject | Decision | Where applied |
+|---|---|---|---|
+| EO-1 | The employee organization | **Approved.** The founder approves the organization as drafted by the architect: employee identities and names (R001–R100); roles and specializations; the ten divisions; the reporting and delegation structure; the initial cohort of eight (R001, R002, R003, R004, R011, R034, R060, R088); the remaining 92 employees; and employee permissions and review eligibility | organization chart, registry, collaboration matrix (both forms), readiness summary, `CLAUDE.md`, README, startup guide |
+
+This supersedes the draft status recorded in CP-3 and the "open to founder amendment" note recorded with RO-4.
+
+**What EO-1 does not decide.** It does not authorize any research assignment; no employee may begin research. It does not change the status of the collaboration process, which remains documented and not yet demonstrated. The architect has read the approval as covering the organization — the seven items above — and **not** as a separate confirmation of the collaboration model, which stays listed as open until the founder says otherwise.
+
+Still open with the founder: the toolchain and Codex; the collaboration model; the independent human reviewer; a fluent Tamil reviewer; whether to authorize RA-0001; model, runtime and reference hardware; the master-document tooling amendment; the entity-treatment policy wording; review of the uncommitted changes.
+

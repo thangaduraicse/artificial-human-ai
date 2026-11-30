@@ -1,8 +1,10 @@
 # Collaboration Matrix
 
+**EMPLOYEE ORGANIZATION STATUS: APPROVED BY THE FOUNDER (2026-11-30, decision EO-1)** — the roster, expertise labels, collaborator links, review eligibility and escalation paths below are approved as drafted by the architect.
+
 **Date:** 2026-11-30 · **Machine-readable source:** `research/organization/collaboration_matrix.json` (this table is generated from it; edit the JSON, not this file)
 **Architecture this organization serves:** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain.
-**Status of research:** NOT STARTED. This document prepares the organization; it records no finding.
+**Status of research:** no research assignment has been authorized. This document describes a prepared structure and a documented process; it records no finding and demonstrates no operation. EMPLOYEE ORGANIZATION STATUS: APPROVED BY THE FOUNDER (2026-11-30, decision EO-1).
 
 Connections show **potential collaboration, not scientific endorsement**. No employee is an authority in a connected field, and any of the 100 may be consulted when the subject requires it. Independent-review scope always carries the condition "only for work this employee did not author or contribute to". The "Consulted on" column shows the first two of each employee's consultation capabilities; the JSON has all of them, and every employee's full restrictions.
 
