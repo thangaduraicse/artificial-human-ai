@@ -1,0 +1,247 @@
+# Founder Decision Log
+
+**Document ID:** AHAP-DEC-LOG · **Maintained by:** research architect · **Authority:** Founder
+
+Each entry records a founder decision as given, what it changes, and where it is implemented. Entries are append-only; a later decision supersedes an earlier one by reference, never by editing it.
+
+---
+
+## 2026-11-30 — Decisions on the Phase 0 Architecture Review
+
+Source: founder's written response to `PHASE0_ARCHITECT_REVIEW.md` §7.1.
+
+| ID | Subject | Outcome |
+|---|---|---|
+| D1 | Individual brain architecture | **Approved** |
+| D2 | Definition of learning | **Approved** |
+| D3 | Pretrained model and artificial development | **Approved** |
+| D4 | Brain architecture (two brains, no third) | **Confirmed** |
+| D5 | Roadmap changes | **Approved in principle** — final approval pending the detail in the annex below |
+| D6 | CPU benchmarking | **Approved** |
+| D7 | Independent reviewer | **Open** |
+| D8 | Master document corrections | **Approved** |
+
+### D1 — Individual brain architecture: APPROVED
+
+**Decision.** State-based individuality for the first prototype. Each individual must have a genuine independent cognitive controller, not merely a different prompt or persona, with:
+
+1. independent cognitive state;
+2. private typed memory;
+3. independent goals and intentions;
+4. independent decision history;
+5. individual learning and procedural state;
+6. independent identity and developmental history.
+
+Private neural parameters, adapters and other individual-specific trainable components are to be investigated as a Phase 2 experiment.
+
+**Effect.** ADR-0001 moves from Proposed to Approved (option IB-2 + SB-1). The six properties become acceptance conditions: each maps to a store in `DATA_AND_MEMORY_MODEL.md` §3 and is covered by AT-IB-01, AT-IB-02, AT-ID-02 and AT-MEM-02. Experiment E-04 (Phase 2) carries the investigation of trainable components.
+
+### D2 — Definition of learning: APPROVED
+
+**Decision.** Learning is a durable, experience-caused change in individual state that improves performance on previously unseen, held-out evaluations. The improvement must be measurable against an appropriate baseline and should disappear or materially reduce when the relevant learned state is removed. Information retrieval is to be distinguished from genuine state-changing learning.
+
+**Effect.** Recorded as ADR-0005 §1. AT-LRN-01 already carries the held-out test, the control individual and the removal control. A new test, AT-LRN-09, separates retrieval from state-changing learning.
+
+### D3 — Pretrained model and artificial development: APPROVED
+
+**Decision.** Be scientifically transparent that a pretrained shared model carries previously acquired knowledge. Do not represent simulated capability unlocking as genuine infant-level knowledge acquisition. Separate inherited capabilities, acquired knowledge and personal experience. Investigate genuine incremental learning, restricted-access knowledge environments and smaller foundational models as research directions.
+
+**Effect.** Recorded as ADR-0005 §2. A disclosure rule is added to `SECURITY_AND_SAFETY.md` §9. The three-way separation is a field on every knowledge and memory record (`DATA_AND_MEMORY_MODEL.md` §4). Three research items are added to `RESEARCH_CANDIDATE_BACKLOG.md` §1.
+
+### D4 — Brain architecture: CONFIRMED
+
+**Decision.** (1) One independent individual brain per AI entity. (2) One common shared brain across the entire population. Body, physiology, sensory systems and artificial environment are separate connected subsystems, not a third brain. The initial two-individual prototype demonstrates Brain A, Brain B and one shared brain. This architecture is to be preserved in every future design document.
+
+**Effect.** Issue C-08 is closed. ADR-0001 states the two-brain architecture without qualification. Every design document carries the statement in its header. The master document's two uses of "three-brain" (§24, §28.1) now contradict a founder decision; correcting them and renaming the ADR file are listed as unresolved matter U-1, because D8 did not explicitly cover wording changes.
+
+### D5 — Roadmap changes: APPROVED IN PRINCIPLE
+
+**Decision.** Move the essential simulation clock, checkpointing, stop controls and resource quotas into Phase 1. Assign ATS-012 and ATS-016 to explicit acceptance gates. Before the roadmap is updated, the founder is to see the complete seven proposed changes with dependencies, risks and gate impacts.
+
+**Effect.** `ROADMAP.md` is **not** updated. The seven changes are set out in the annex below for final approval.
+
+### D6 — CPU benchmarking: APPROVED
+
+**Decision.** Download and evaluate suitable candidate open models and CPU inference runtimes on the available machine (2 physical cores, 15 GiB RAM, no GPU). Verify licences, checksums and source authenticity. Measure actual performance; do not present estimated 16-core figures as measured. Measure model loading time, RAM consumption, tokens per second, time to first token, task latency, concurrent request performance, CPU utilization and actual cognitive task performance. Report whether the proposed architecture is viable on the available hardware.
+
+**Effect.** In progress. The harness is `benchmarks/cpu_baseline.py`; raw results go to `benchmarks/results/`; the report `CPU_BASELINE_REPORT.md` and the viability statement follow when the run completes.
+
+### D7 — Independent reviewer: OPEN
+
+**Decision.** Kept open. Reviewer requirements and responsibilities are to be prepared. The reviewer must be independent of the primary implementation and must critically evaluate the research, architecture and evidence. Claude, Codex or the implementation agent must not be appointed as the sole independent reviewer.
+
+**Effect.** `INDEPENDENT_REVIEWER_CHARTER.md` prepared. Gate 0 cannot pass until a reviewer is appointed and has reported.
+
+### D8 — Master document corrections: APPROVED
+
+**Decision.** Assign requirement IDs to all normative requirements. Repair incomplete citation metadata. Verify all scientific references. Add the missing human capabilities to a future research candidate backlog. Do not automatically promote all missing capabilities into MVP scope.
+
+**Effect.** Master document revised to v0.2 (change record in its Appendix C). Traceability matrix regenerated. Backlog created; no backlog item is in MVP scope.
+
+### Additional deliverables requested
+
+| Deliverable | Document |
+|---|---|
+| Data and Memory Architecture Specification | `DATA_AND_MEMORY_MODEL.md` |
+| AI Safety, Security and Controlled Autonomy Specification | `SECURITY_AND_SAFETY.md` |
+| Reconciliation of roadmap, traceability matrix, acceptance tests and ADRs | see `PHASE0_ARCHITECT_REVIEW.md` §10 |
+| CPU baseline report | `CPU_BASELINE_REPORT.md` — pending |
+
+**Standing instruction.** No product implementation starts until these deliverables and the Phase 0 review are reconciled and the founder has given final review.
+
+---
+
+## Annex to D5 — the seven proposed roadmap changes, for final approval
+
+None removes or weakens a requirement. "Gate impact" lists what a gate must additionally prove.
+
+### Change 1 — Simulation clock, event log and checkpoint/restore move into Phase 1
+
+| | |
+|---|---|
+| **Master position** | World, time controls and branching are Phase 7 (Gate 7). |
+| **Proposed** | Phase 1 builds only the core: an authoritative simulation clock, an append-only event log, and checkpoint and restore of all stores. Pause and single-step come with it. Branching, replay comparison and the full world stay in Phase 7. |
+| **Why** | TIME-001 requires simulation time on every memory and event from the first record. Gate 1 requires "persistent checkpoints". IBR-009 requires save, pause, resume and checkpoint. Retro-fitting time into stored records later would mean migrating every record. |
+| **Depends on** | Audit log and evaluation harness (built first). Nothing in Phases 2–7. |
+| **Is depended on by** | Individual memory, individual brain, every later phase. |
+| **Risks** | Phase 1 grows. A clock designed before the world exists may not suit it — mitigated by keeping it to an integer tick, a timeline ID and a checkpoint reference. The timeline/Shared Brain question (C-04) must not be foreclosed — mitigated by storing the knowledge-version pointer in every checkpoint. |
+| **Gate impact** | Gate 1 adds AT-TIME-01 and AT-TIME-02. Gate 7 keeps AT-TIME-03 and ATS-014. |
+
+### Change 2 — Stop control, quotas and audit move into Phase 1; ATS-016 is assigned to Gate 1
+
+| | |
+|---|---|
+| **Master position** | SAFE-001 … SAFE-004 have no phase. ATS-016 (safe stop) is assigned to no gate. |
+| **Proposed** | Global stop, per-entity and per-subsystem quotas, the population cap and the tamper-evident audit log are built before any individual runs. ATS-016 becomes a Gate 1 scenario. |
+| **Why** | Master §20 says safety is designed in, not added after autonomy. An individual that can run before it can be stopped contradicts INV-007. |
+| **Depends on** | Policy engine, audit log. |
+| **Is depended on by** | Every component that acts. |
+| **Risks** | Phase 1 grows. "What can be stopped in flight" (SAFE-002) must be defined for a model call already running — proposed answer in `SECURITY_AND_SAFETY.md` §6. |
+| **Gate impact** | Gate 1 adds ATS-016 and AT-SAFE-01, AT-SAFE-02, AT-SAFE-06. |
+
+### Change 3 — ATS-012 is assigned to Gate 5
+
+| | |
+|---|---|
+| **Master position** | ATS-012 (culture package) is assigned to no gate; Gate 5 has a prose criterion only. |
+| **Proposed** | ATS-012 is the named Gate 5 scenario, alongside the existing prose criterion. |
+| **Why** | Every scenario should belong to a gate, or it will never be run. |
+| **Depends on** | A named human cultural reviewer and founder choices on tradition, region and community (master §29); measured Tamil capability if the package is to run in Tamil. |
+| **Risks** | Gate 5 may be blocked on people rather than engineering. |
+| **Gate impact** | Gate 5 adds ATS-012, AT-CULT-01 … AT-CULT-05. |
+
+### Change 4 — Interface stubs for body, need and affect signals in Phase 1
+
+| | |
+|---|---|
+| **Master position** | Body, needs and affect are Phase 4. IBR-003 requires the individual brain to integrate body state from the start. |
+| **Proposed** | Phase 1 defines the typed signal interface and feeds it constant or scripted values. No body, physiology or affect model is built. |
+| **Why** | Avoids redesigning the decision cycle in Phase 4. |
+| **Depends on** | Individual-brain controller design. |
+| **Risks** | An interface designed without a real body may be wrong — mitigated by versioning the interface schema and keeping it to named scalar signals with bounds. Risk of scope creep into building the body early — mitigated by a rule that Phase 1 contains no update rules for these signals. |
+| **Gate impact** | None at Gate 1 beyond AT-IB-08 showing the slots in the context trace. If the MVP "should have" (energy and fatigue) is taken, AT-NEED-01 and AT-PHY-03 join the MVP gate. |
+
+### Change 5 — The MVP is defined as a narrow slice through Gates 1–3
+
+| | |
+|---|---|
+| **Master position** | §30 lists one learning pathway per individual and a basic collaboration task as MVP must-haves. Gate 1 covers neither; they are Gate 2 and Gate 3 material. |
+| **Proposed** | Gates 1, 2 and 3 remain as they are. An additional "MVP gate" is declared passed when Gates 1–3 pass on the §30 must-have list: one learning pathway per individual (not the full curriculum engine) and one collaboration task (not the full social system). |
+| **Why** | Removes the ambiguity about whether "MVP" means Gate 1 or more. |
+| **Depends on** | Gates 1–3. |
+| **Risks** | The MVP is later than a reader of §24 alone would expect. Pressure to call Gate 1 "the MVP". |
+| **Gate impact** | New MVP gate: ATS-001 … 008, 015, 016 on the narrow slice, with the four-arm comparison. |
+
+### Change 6 — A measured-feasibility step (Phase 0b) before Phase 1 design is frozen
+
+| | |
+|---|---|
+| **Master position** | Phase 0 includes "CPU hardware baseline" without saying it must be measured. |
+| **Proposed** | Phase 0b: measured CPU baseline, capability floor and learning-headroom check. Its results set the numeric thresholds and can change the design. |
+| **Why** | Master §18.2 forbids inventing targets before measurement. |
+| **Status** | The CPU baseline was authorized by D6 and has been run. The learning-headroom check (E-06) needs task pools that do not exist yet and remains to do. |
+| **Risks** | Results from a 2-core machine may be read as the product's limits rather than this machine's. |
+| **Gate impact** | Gate 0 adds: baseline report accepted; ADR-0002 decided. |
+
+### Change 7 — Comparison arms are built in Phase 1
+
+| | |
+|---|---|
+| **Master position** | Open question 19 asks for a comparison with an independent-agent baseline but assigns it to no phase. |
+| **Proposed** | Three simple baseline arms are built as test fixtures in Phase 1: one agent at equal compute; persona-prompt agents with a private vector store; the same agents with full history in context. |
+| **Why** | The claim "more than a prompt" (IBR-010) is comparative; without the baseline it cannot be tested at Gate 1. |
+| **Depends on** | Shared Brain gateway, evaluation harness. |
+| **Risks** | Extra work that is not product. A baseline may win — which is information the project needs early. |
+| **Gate impact** | Gate 1 evidence must include AT-IB-02 against the baseline arms. |
+
+### Combined effect on Phase 1
+
+Phase 1 becomes larger: safety and audit, clock and checkpoint, gateway, memory, controller, lifecycle, and baseline fixtures. The build order in `ROADMAP.md` §3.2 already reflects this. If the founder prefers a smaller Phase 1, the change that can most safely be deferred is 7 (at the cost of testing IBR-010 only at Gate 2); changes 1 and 2 should not be deferred.
+
+---
+
+## Unresolved matters awaiting the founder (as of the first round; superseded by the open items at the end of the FD-001 … FD-012 entry below)
+
+| # | Matter | Needed for |
+|---|---|---|
+| U-1 | Correct the master document's two "three-brain" phrases and rename the ADR-0001 file, following D4? (Done under FD-001: now `ADR-0001-two-brain-boundaries.md`.) | Consistency |
+| U-2 | Final approval of the seven roadmap changes above | Updating `ROADMAP.md` |
+| U-3 | Appointment of the independent reviewer (D7) | Gate 0 |
+| U-4 | Reference machine and Shared Brain model (ADR-0002), in light of the measured baseline | Phase 1 thresholds |
+| U-5 | Approval of the thresholds marked *(proposed)* in `ACCEPTANCE_TESTS.md` | Gate 1 |
+| U-6 | Timeline branches and the Shared Brain (C-04) | Before Gate 7; checkpoint format in Phase 1 keeps it open |
+| U-7 | Deletion, deliberate distortion and the audit log (C-05) | Before Gate 2 |
+| U-8 | Entity-treatment policy (G-07): adopt the short precautionary policy in `SECURITY_AND_SAFETY.md` §10? | Before Phase 4 |
+| U-9 | Master §29 decisions still open: first language; first world; culture package details and reviewer; economy; generation rules | Their phases |
+| U-10 | Whether external models may be used offline to author curricula and test items | Phase 2 task pools |
+
+---
+
+## 2026-11-30 — Founder decisions FD-001 … FD-012 (second round)
+
+Source: founder's document "Founder Decisions — Phase 0 Architecture Review". The founder marked several decisions provisional because the underlying text or benchmark table had not been supplied for review; those statuses are kept exactly.
+
+Label note: FD-001 … FD-012 are these founder decisions. The fourteen decisions listed in master §29 are referred to as MD-01 … MD-14 in the project documents.
+
+| ID | Topic | Decision | Status | Where applied |
+|---|---|---|---|---|
+| FD-001 | Two-brain terminology | Correct all current normative documents; rename ADR-0001 | **Approved** | Master v0.3 (§24 and Appendix C.4a); `ADR-0001-two-brain-boundaries.md`; historical mentions labelled superseded |
+| FD-002 | Seven roadmap changes | All seven approved, with scope boundaries | **Approved with boundaries** | `ROADMAP.md` §3.1–§3.2; `ACCEPTANCE_TESTS.md` §10; matrix §27 |
+| FD-003 | Independent reviewer | Appointment open; qualification criteria set | **Open — founder to appoint** | `INDEPENDENT_REVIEWER_CHARTER.md` §3 |
+| FD-004 | Acceptance thresholds | Kept as provisional experimental targets; not final gate criteria; seven hard invariants set | **Provisional** | `ACCEPTANCE_TESTS.md` §0 rules 10–11 and hard invariants; `SECURITY_AND_SAFETY.md` §20 |
+| FD-005 | Entity-treatment policy | Adopted in principle, subject to review of the exact §10 wording | **Conditional approval** | `SECURITY_AND_SAFETY.md` §10 (rewritten to the six points; see amendment record below) |
+| FD-006 | Memory distortion and deletion | Forgetting only in the MVP; deletion defined separately; content-free audit | **Approved** | ADR-0007; `DATA_AND_MEMORY_MODEL.md` §6.5, §6.6, §10 |
+| FD-007 | Timeline and shared knowledge | Branch-pinned Shared Brain versions; cross-branch promotion by explicit approval | **Approved** | ADR-0006; `DATA_AND_MEMORY_MODEL.md` §11 |
+| FD-008 | Language, world, culture | Tamil-first, English supported; bounded fictional Tamil Nadu-inspired world; configurable culture package | **Approved as initial direction** | `ROADMAP.md` Phases 4–5; benchmark includes Tamil tasks |
+| FD-009 | Economy | Closed, simulated, non-monetary, in its later phase | **Approved as direction** | `ROADMAP.md` Phase 7 |
+| FD-010 | Generational rules | Administrator-authorized, bounded, provenance-preserving, multi-factor inheritance; no self-replication | **Approved as direction** | `ROADMAP.md` Phase 6 |
+| FD-011 | Offline external models | Permitted for research and authoring under controls; not a runtime dependency | **Approved with controls** | `SECURITY_AND_SAFETY.md` §19; AT-OBS-07 |
+| FD-012 | CPU model and reference machine | No decision until the full reproducible benchmark is complete | **Open — evidence pending** | Benchmark extended; ADR-0002 not written |
+
+The full text of each decision, including every boundary, definition and rule, is the founder's document; the specifications named in the last column carry that text as requirements, and the traceability matrix lists them as FDR-001 … FDR-037.
+
+### FD-005 — amendment record for `SECURITY_AND_SAFETY.md` §10
+
+The founder asked that the existing §10 be compared with the six points of the decision and any amendment recorded.
+
+| Founder's point | First draft of §10 | Action |
+|---|---|---|
+| 1. Entities described as AI simulations; no claim of life, consciousness, sentience, feeling or legal personhood | Present as a disclaimer in the preamble and in §9, but "legal personhood" was not named | Now rule 1, with legal personhood named |
+| 2. No intentional optimizing for simulated suffering, distress or helplessness, as entertainment or to manipulate users | Partly: "no experiment whose purpose is to maximize or prolong a simulated aversive state"; entertainment and helplessness not named | Replaced by the founder's wording as rule 2 |
+| 3. Negative states only as bounded, operationally defined states with limits, observability, recovery paths and stop controls | Weaker: "used only where an experiment needs them, with the reason recorded" | Replaced by the founder's wording as rule 3 |
+| 4. Emotional expression not used to deceive or coerce users about subjective experience | In §9 rule 6 only | Added as rule 4 |
+| 5. Written protocol for severe or prolonged negative states | Absent | Added as rule 5 |
+| 6. Self-report distinguished from evidence of subjective experience | In §9 rule 4 only | Added as rule 6 |
+
+Three first-draft rules that the founder's six points do not mention are kept as rules 7–9 for the founder to keep or strike: the archival procedure; in-world deception about the administrator being permitted and recorded; periodic review. **FD-005 remains conditional until the founder has read the text.**
+
+### Open items after this round
+
+| # | Item | Owner |
+|---|---|---|
+| 1 | Nominate a qualified independent human reviewer (FD-003) | Founder |
+| 2 | Review the provisional threshold table; finalize after baseline and reviewer feedback (FD-004) | Founder, reviewer |
+| 3 | Read and confirm or amend `SECURITY_AND_SAFETY.md` §10, including rules 7–9 (FD-005) | Founder |
+| 4 | Select the first regional and family tradition variant for ATS-012 (FD-008) | Founder |
+| 5 | Model and reference-machine decision, after the complete benchmark report (FD-012) | Founder, on the architect's report |
+| 6 | Architect-owned design questions that need no founder input yet: contributor consent and de-identification standard; backup retention limit and cryptographic erasure (ADR-0003); activation and decay parameters | Architect, for later review |

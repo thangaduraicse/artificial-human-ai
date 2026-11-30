@@ -1,0 +1,277 @@
+# =============================================================================
+# Artificial Human AI Platform - project-wide ignore policy
+#
+# Principle: keep large binaries, private memories, generated simulation state
+# and secrets out of Git; keep source, requirements, tests, ADRs, research
+# records, schemas, manifests, lockfiles and reproducible benchmark evidence in.
+#
+# Rules starting with "/" apply at the repository root only, so that a source
+# package that happens to be called "models" or "data" is never hidden.
+# A file that is already tracked is NOT removed by adding a rule here.
+# =============================================================================
+
+# ----------------------------------------------------------------------------
+# 1. Secrets, environment files, credentials, certificates, private keys
+# ----------------------------------------------------------------------------
+.env
+.env.*
+*.env
+.envrc
+secrets/
+.secrets/
+*.secret
+secrets.y*ml
+secrets.json
+credentials
+credentials.*
+*credentials*.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+*.der
+id_rsa*
+id_ed25519*
+*.kdbx
+.netrc
+.npmrc
+.pypirc
+.huggingface/
+hf_token*
+.claude/settings.local.json
+
+# ----------------------------------------------------------------------------
+# 2. Python: virtual environments, caches, build outputs
+# ----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.hypothesis/
+.ipynb_checkpoints/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# ----------------------------------------------------------------------------
+# 3. Node: modules and build outputs
+# ----------------------------------------------------------------------------
+node_modules/
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+.parcel-cache/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# ----------------------------------------------------------------------------
+# 4. Generic build outputs
+# ----------------------------------------------------------------------------
+/build/
+/dist/
+/out/
+/target/
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+
+# ----------------------------------------------------------------------------
+# 5. AI model weights and downloaded model binaries
+#    (model manifests with source, licence and SHA-256 stay tracked)
+# ----------------------------------------------------------------------------
+*.gguf
+*.ggml
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.tflite
+*.mlmodel
+*.bin
+openvino_model.xml
+/models/
+/weights/
+/checkpoints-model/
+.cache/huggingface/
+
+# Benchmark working area: runtime source and build, downloaded weights (several GB).
+benchmarks/.work/
+
+# ----------------------------------------------------------------------------
+# 6. Training datasets and temporary data
+# ----------------------------------------------------------------------------
+/datasets/
+/corpora/
+*.parquet
+*.arrow
+*.feather
+*.tfrecord
+*.npy
+*.npz
+
+# ----------------------------------------------------------------------------
+# 7. Individual AI private memories and runtime state
+#    (private by design - see docs/DATA_AND_MEMORY_MODEL.md sections 2, 12, 15)
+# ----------------------------------------------------------------------------
+/data/
+individuals/
+brain.db
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.lance/
+slots/
+*.slot
+
+# ----------------------------------------------------------------------------
+# 8. Shared Brain runtime caches and generated state
+#    (schemas, capability definitions and validated-knowledge sources stay tracked)
+# ----------------------------------------------------------------------------
+/shared-runtime/
+prompt-cache/
+kv-cache/
+*.kvcache
+embeddings-cache/
+*.index
+*.faiss
+*.hnsw
+
+# ----------------------------------------------------------------------------
+# 9. Simulation snapshots, world saves, timeline branches, event logs
+# ----------------------------------------------------------------------------
+/checkpoints/
+/snapshots/
+/world-saves/
+/timelines/
+/lineage/
+*.snapshot
+*.checkpoint
+events.log
+audit.log
+
+# Held-out evaluation items and answer keys must never be committed where an
+# evaluated individual or agent could read them.
+/eval/holdout/
+/eval/private/
+
+# ----------------------------------------------------------------------------
+# 10. Machine-learning experiment outputs
+#     (reviewed reports and benchmarks/results/*.json stay tracked)
+# ----------------------------------------------------------------------------
+/runs/
+/outputs/
+/experiments-output/
+mlruns/
+wandb/
+lightning_logs/
+tensorboard/
+*.tfevents.*
+
+# ----------------------------------------------------------------------------
+# 11. Logs, traces, crash dumps
+# ----------------------------------------------------------------------------
+*.log
+logs/
+*.trace
+*.prof
+*.pstats
+*.dmp
+*.stackdump
+# (a bare "core" rule is deliberately absent: it would hide source directories named core)
+/core
+core.[0-9]*
+crash-*/
+
+# ----------------------------------------------------------------------------
+# 12. IDE and operating-system files
+# ----------------------------------------------------------------------------
+.idea/
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+.directory
+
+# ----------------------------------------------------------------------------
+# 13. Temporary files and local development artefacts
+# ----------------------------------------------------------------------------
+tmp/
+temp/
+.tmp/
+*.tmp
+*.bak
+*.orig
+*.rej
+.scratch/
+/local/
+
+# =============================================================================
+# 14. NEVER IGNORE - protected project files (these rules must stay last)
+# =============================================================================
+# Configuration templates
+!.env.example
+!.env.template
+!*.env.example
+
+# Schemas, manifests and metadata needed to reproduce ignored artefacts
+!**/MANIFEST.json
+!**/manifest.json
+!**/*.schema.json
+!**/schema.sql
+
+# Reproducible benchmark evidence and the scripts that produce it
+!benchmarks/*.py
+!benchmarks/results/
+!benchmarks/results/*.json
+
+# Synthetic, non-sensitive test fixtures
+!tests/fixtures/
+!tests/fixtures/**
+
+# Documentation, requirements, ADRs, research records
+!docs/
+!docs/**
+!research/**/*.md
+!requirements/**
+!*.md
