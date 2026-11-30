@@ -288,14 +288,14 @@ No direct test of "serve and return" as a specific mechanism was found; the sear
 | llama.cpp server documentation | github.com/ggml-org/llama.cpp, tools/server/README.md | F | slots, continuous batching, prompt cache, slot save/restore, per-request adapters (not batched together), schema-constrained output, embeddings, seed with batch-size caveat |
 | llama.cpp per-request adapter change | pull request 10994 | F | merged 2025-01-02 |
 | llama.cpp training example | examples/training/README.md | F | functional for limited setups; work in progress |
-| OpenVINO GenAI; mistral.rs; llamafile; BitNet | project repositories and model card | F | licences and features as stated in `CPU_BENCHMARK_PLAN.md` |
+| OpenVINO GenAI; mistral.rs; llamafile; BitNet | project repositories and model card | F | licences and features as stated in `docs/CPU_BENCHMARK_PLAN.md` |
 | ONNX Runtime GenAI | project README | S | — |
 | Model cards: Qwen3-4B, Qwen3.5-4B, Gemma 4, Gemma 3/3n, Phi-4-mini, SmolLM3, Llama 3.2, Granite 4.0 micro, Ministral 3, Aya Expanse, Sarvam-1 | huggingface.co and vendor pages | F | parameters, licences, context, language lists; none but Sarvam-1 names Tamil |
 | Sarvam-1 Tamil results | sarvam.ai/blogs/sarvam-1 | F (vendor-reported) | Tamil benchmark figures |
 | Quantization study on an 8B model | arXiv 2601.14277 | F | quality by bit width; speeds on a two-socket Xeon 8488C |
 | Lee et al. 2025, IJCAI | arXiv 2409.11055 | A | smaller models lose more at 4-bit |
 | Quantization damage study | arXiv 2610.04403 | A | parameter count predicts damage; validate per file |
-| CPU speed reports | geerlingguy/ai-benchmarks; Leaseweb blog 2026-04; Google LiteRT-LM model page; llama.cpp discussion 3167 | F | figures in `CPU_BENCHMARK_PLAN.md` §2.3 |
+| CPU speed reports | geerlingguy/ai-benchmarks; Leaseweb blog 2026-04; Google LiteRT-LM model page; llama.cpp discussion 3167 | F | figures in `docs/CPU_BENCHMARK_PLAN.md` §2.3 |
 | Lenovo Press LP2179 | lenovopress.lenovo.com | F (vendor note) | adapter training on Xeon CPUs |
 | Embedding models: EmbeddingGemma, bge-m3, Intel fast-embedding post | huggingface.co | F | sizes, dimensions, CPU latency for one family |
 | multilingual-e5-small; all-MiniLM-L6-v2 | huggingface.co | S / not re-checked | — |
@@ -309,7 +309,7 @@ Not found, despite searching: CPU throughput against number of parallel slots; x
 
 ## 7. Sources for capabilities the master document does not cover
 
-All **M** unless marked. Used in `PHASE0_ARCHITECT_REVIEW.md` §3.
+All **M** unless marked. Used in `docs/reviews/PHASE0_ARCHITECT_REVIEW.md` §3.
 
 | Capability | Source | Locator |
 |---|---|---|

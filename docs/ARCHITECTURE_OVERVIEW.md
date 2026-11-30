@@ -4,7 +4,7 @@
 **Status:** The architecture direction is approved by the founder (decisions D1 and D4, 2026-11-30; ADR-0001), as are the definition of learning and the treatment of the pretrained model (D2, D3; ADR-0005). Storage, runtime and model choices remain proposals. Nothing is implemented.
 **Architecture (D4):** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain.
 **Requirements addressed:** INV-001 … INV-006, IBR-001 … IBR-012, SBR-001 … SBR-012, COG-001, COG-006, master §5.2, open questions 1–5, 16–19.
-**Sources:** cited by author and year; full records and how far each was checked are in `RESEARCH_REGISTER.md`.
+**Sources:** cited by author and year; full records and how far each was checked are in `docs/RESEARCH_REGISTER.md`.
 
 ---
 
@@ -178,7 +178,7 @@ How branches relate to "one" Shared Brain is issue C-04.
 
 ## 5. CPU design
 
-Details and measurements are in `CPU_BENCHMARK_PLAN.md`. The design choices that follow from CPU-first:
+Details and measurements are in `docs/CPU_BENCHMARK_PLAN.md`. The design choices that follow from CPU-first:
 
 1. **One model server process, weights loaded once**, serving all individuals through request slots. No per-individual copy (CPU-M-003).
 2. **Schema-constrained output** on every deliberative call, so the controller parses a structure rather than prose and small-model formatting errors are impossible by construction.

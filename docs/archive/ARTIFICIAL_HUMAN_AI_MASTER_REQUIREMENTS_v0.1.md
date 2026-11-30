@@ -1580,7 +1580,7 @@ artificial-human-ai/
 │   ├── DATA_AND_MEMORY_MODEL.md
 │   ├── CPU_BENCHMARK_PLAN.md
 │   └── decisions/
-│       ├── ADR-0001-two-brain-boundaries.md
+│       ├── ADR-0001-three-brain-boundaries.md
 │       └── ADR-template.md
 ├── research/
 │   ├── literature-notes/

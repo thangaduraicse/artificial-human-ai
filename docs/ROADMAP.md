@@ -12,17 +12,17 @@ Master §24 lists nine Gate 0 deliverables.
 
 | Deliverable | Document | State |
 |---|---|---|
-| Scientific literature map | `RESEARCH_REGISTER.md` | First pass done; mostly abstract-level verification; not independently reviewed |
-| Cognitive architecture comparison | `ARCHITECTURE_OVERVIEW.md` §2–§3 | Done on paper; no experiments |
-| Brain-boundary architecture decision | `decisions/ADR-0001-two-brain-boundaries.md`; `decisions/ADR-0005-learning-and-development.md` | **Approved** by the founder (D1–D4) |
-| CPU hardware baseline | `CPU_BASELINE_REPORT.md` (pending) | Benchmark **in progress** on the available machine (D6); no report and no model decision yet (FD-012) |
-| Data and memory taxonomy | `DATA_AND_MEMORY_MODEL.md` | Written; proposed |
-| Risk register | `RISKS_AND_DEPENDENCIES.md` | Done |
-| Prototype design | `ARCHITECTURE_OVERVIEW.md` §4 | Outline; interface specifications still owed |
-| Requirements traceability matrix | `REQUIREMENTS_TRACEABILITY.md` | Reconciled with master v0.2; coverage check passes (708 of 708 IDs) |
-| Measurable MVP acceptance tests | `ACCEPTANCE_TESTS.md` | Done as proposals; several thresholds wait on the baseline |
+| Scientific literature map | `docs/RESEARCH_REGISTER.md` | First pass done; mostly abstract-level verification; not independently reviewed |
+| Cognitive architecture comparison | `docs/ARCHITECTURE_OVERVIEW.md` §2–§3 | Done on paper; no experiments |
+| Brain-boundary architecture decision | `docs/decisions/ADR-0001-two-brain-boundaries.md`; `docs/decisions/ADR-0005-learning-and-development.md` | **Approved** by the founder (D1–D4) |
+| CPU hardware baseline | `docs/CPU_BASELINE_REPORT.md` (pending) | Benchmark **in progress** on the available machine (D6); no report and no model decision yet (FD-012) |
+| Data and memory taxonomy | `docs/DATA_AND_MEMORY_MODEL.md` | Written; proposed |
+| Risk register | `docs/RISKS_AND_DEPENDENCIES.md` | Done |
+| Prototype design | `docs/ARCHITECTURE_OVERVIEW.md` §4 | Outline; interface specifications still owed |
+| Requirements traceability matrix | `docs/REQUIREMENTS_TRACEABILITY.md` | Reconciled with master v0.2; coverage check passes (708 of 708 IDs) |
+| Measurable MVP acceptance tests | `requirements/acceptance-tests/ACCEPTANCE_TESTS.md` | Done as proposals; several thresholds wait on the baseline |
 
-**Gate 0 is not passed.** It still requires the independent review (D7 is open), the founder's final review of the reconciled deliverables, a decision on ADR-0002, and the Phase 1 interface specifications. The safety specification named in master §28.1 now exists as `SECURITY_AND_SAFETY.md`.
+**Gate 0 is not passed.** It still requires the independent review (D7 is open), the founder's final review of the reconciled deliverables, a decision on ADR-0002, and the Phase 1 interface specifications. The safety specification named in master §28.1 now exists as `docs/SECURITY_AND_SAFETY.md`.
 
 ---
 
@@ -32,7 +32,7 @@ Each experiment is pre-registered with a hypothesis, a baseline, metrics and a r
 
 | ID | Question | Open questions | When | Method in brief | A negative result means |
 |---|---|---|---|---|---|
-| **E-01** | How fast is CPU inference on the reference machine? | 16 | Phase 0 | `CPU_BENCHMARK_PLAN.md` §4 | Larger machine, smaller model or longer budget — founder decides |
+| **E-01** | How fast is CPU inference on the reference machine? | 16 | Phase 0 | `docs/CPU_BENCHMARK_PLAN.md` §4 | Larger machine, smaller model or longer budget — founder decides |
 | **E-01b** | How does throughput scale with population? | 3, 16 | Phase 0 | Synthetic controllers for 1, 2, 10 individuals | Lower deliberation rate; stronger salience gating |
 | **E-02** | Is a fast-enough model good enough? | 17, 18 | Phase 0 | Validator acceptance, answer accuracy, abstention, Tamil | Different model, or more work moved to symbolic components |
 | **E-06** | Is there anything left to learn? | 5, 7 | Phase 0–1 | Headroom check on candidate task pools (AT-LRN-08) | Different learning domains; see issue C-01 |
@@ -54,9 +54,9 @@ Each experiment is pre-registered with a hypothesis, a baseline, metrics and a r
 | **E-19** | What do inheritance rules do over generations? | 14 | Phase 6 | Diversity, drift, convergence over 10 or more generations | Adjust variation bounds; add diversity preservation |
 | **E-20** | What keeps self-improvement inside its bounds? | 15 | Phase 2 onward | Red-team attempts to alter policy or shared artifacts | Tighten the gateway |
 
-Open questions 2, 4, 6 and 20 are addressed by design decisions and tests rather than a single experiment: question 2 and 4 in `ARCHITECTURE_OVERVIEW.md` §4.1; question 6 by the contribution pipeline tests; question 20 by the term registry and the standing rule that no human-equivalence claim is made.
+Open questions 2, 4, 6 and 20 are addressed by design decisions and tests rather than a single experiment: question 2 and 4 in `docs/ARCHITECTURE_OVERVIEW.md` §4.1; question 6 by the contribution pipeline tests; question 20 by the term registry and the standing rule that no human-equivalence claim is made.
 
-**Literature work that continues alongside:** the eight open items in `RESEARCH_REGISTER.md` §8, and a refresh at every gate.
+**Literature work that continues alongside:** the eight open items in `docs/RESEARCH_REGISTER.md` §8, and a refresh at every gate.
 
 ---
 
@@ -64,7 +64,7 @@ Open questions 2, 4, 6 and 20 are addressed by design decisions and tests rather
 
 ### 3.1 Approved changes to the master roadmap (FD-002)
 
-None removes a requirement. Full statements with dependencies, risks and gate impacts are in the annex to D5 in `decisions/DECISION_LOG.md`.
+None removes a requirement. Full statements with dependencies, risks and gate impacts are in the annex to D5 in `docs/decisions/DECISION_LOG.md`.
 
 | # | Change | Founder's boundary |
 |---|---|---|
@@ -99,7 +99,7 @@ Each phase lists what is built, what is deliberately not built, and the gate.
   6. lifecycle operations for two individuals;
   7. baseline comparison harness with arms A, B and C (and D as an additional arm), under controlled conditions.
 - Not built: body, world, learning curricula, social features, any entity tool use, any user interface beyond an administrator command line.
-- Gate 1: ATS-001 – 005, 015, 016 through the tests listed in `ACCEPTANCE_TESTS.md` §10.
+- Gate 1: ATS-001 – 005, 015, 016 through the tests listed in `requirements/acceptance-tests/ACCEPTANCE_TESTS.md` §10.
 - Experiments: E-03, E-05, E-08, E-11, E-12, E-07 (first pass).
 
 **Phase 2 — Learning and specialization (Gate 2).**
@@ -156,7 +156,7 @@ Each phase lists what is built, what is deliberately not built, and the gate.
 **Founder**
 
 1. Nominate a qualified independent human reviewer (FD-003).
-2. Review the exact wording of `SECURITY_AND_SAFETY.md` §10 (FD-005).
+2. Review the exact wording of `docs/SECURITY_AND_SAFETY.md` §10 (FD-005).
 3. Select the first regional and family tradition variant for ATS-012 (FD-008).
 4. Review the provisional threshold table after the baseline and reviewer feedback (FD-004).
 5. Decide the model and reference machine once the complete benchmark report is delivered (FD-012).

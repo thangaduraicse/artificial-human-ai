@@ -8,7 +8,7 @@ Each entry records a founder decision as given, what it changes, and where it is
 
 ## 2026-11-30 — Decisions on the Phase 0 Architecture Review
 
-Source: founder's written response to `PHASE0_ARCHITECT_REVIEW.md` §7.1.
+Source: founder's written response to `docs/reviews/PHASE0_ARCHITECT_REVIEW.md` §7.1.
 
 | ID | Subject | Outcome |
 |---|---|---|
@@ -34,7 +34,7 @@ Source: founder's written response to `PHASE0_ARCHITECT_REVIEW.md` §7.1.
 
 Private neural parameters, adapters and other individual-specific trainable components are to be investigated as a Phase 2 experiment.
 
-**Effect.** ADR-0001 moves from Proposed to Approved (option IB-2 + SB-1). The six properties become acceptance conditions: each maps to a store in `DATA_AND_MEMORY_MODEL.md` §3 and is covered by AT-IB-01, AT-IB-02, AT-ID-02 and AT-MEM-02. Experiment E-04 (Phase 2) carries the investigation of trainable components.
+**Effect.** ADR-0001 moves from Proposed to Approved (option IB-2 + SB-1). The six properties become acceptance conditions: each maps to a store in `docs/DATA_AND_MEMORY_MODEL.md` §3 and is covered by AT-IB-01, AT-IB-02, AT-ID-02 and AT-MEM-02. Experiment E-04 (Phase 2) carries the investigation of trainable components.
 
 ### D2 — Definition of learning: APPROVED
 
@@ -46,7 +46,7 @@ Private neural parameters, adapters and other individual-specific trainable comp
 
 **Decision.** Be scientifically transparent that a pretrained shared model carries previously acquired knowledge. Do not represent simulated capability unlocking as genuine infant-level knowledge acquisition. Separate inherited capabilities, acquired knowledge and personal experience. Investigate genuine incremental learning, restricted-access knowledge environments and smaller foundational models as research directions.
 
-**Effect.** Recorded as ADR-0005 §2. A disclosure rule is added to `SECURITY_AND_SAFETY.md` §9. The three-way separation is a field on every knowledge and memory record (`DATA_AND_MEMORY_MODEL.md` §4). Three research items are added to `RESEARCH_CANDIDATE_BACKLOG.md` §1.
+**Effect.** Recorded as ADR-0005 §2. A disclosure rule is added to `docs/SECURITY_AND_SAFETY.md` §9. The three-way separation is a field on every knowledge and memory record (`docs/DATA_AND_MEMORY_MODEL.md` §4). Three research items are added to `research/organization/RESEARCH_CANDIDATE_BACKLOG.md` §1.
 
 ### D4 — Brain architecture: CONFIRMED
 
@@ -58,19 +58,19 @@ Private neural parameters, adapters and other individual-specific trainable comp
 
 **Decision.** Move the essential simulation clock, checkpointing, stop controls and resource quotas into Phase 1. Assign ATS-012 and ATS-016 to explicit acceptance gates. Before the roadmap is updated, the founder is to see the complete seven proposed changes with dependencies, risks and gate impacts.
 
-**Effect.** `ROADMAP.md` is **not** updated. The seven changes are set out in the annex below for final approval.
+**Effect.** `docs/ROADMAP.md` is **not** updated. The seven changes are set out in the annex below for final approval.
 
 ### D6 — CPU benchmarking: APPROVED
 
 **Decision.** Download and evaluate suitable candidate open models and CPU inference runtimes on the available machine (2 physical cores, 15 GiB RAM, no GPU). Verify licences, checksums and source authenticity. Measure actual performance; do not present estimated 16-core figures as measured. Measure model loading time, RAM consumption, tokens per second, time to first token, task latency, concurrent request performance, CPU utilization and actual cognitive task performance. Report whether the proposed architecture is viable on the available hardware.
 
-**Effect.** In progress. The harness is `benchmarks/cpu_baseline.py`; raw results go to `benchmarks/results/`; the report `CPU_BASELINE_REPORT.md` and the viability statement follow when the run completes.
+**Effect.** In progress. The harness is `benchmarks/cpu_baseline.py`; raw results go to `benchmarks/results/`; the report `docs/CPU_BASELINE_REPORT.md` and the viability statement follow when the run completes.
 
 ### D7 — Independent reviewer: OPEN
 
 **Decision.** Kept open. Reviewer requirements and responsibilities are to be prepared. The reviewer must be independent of the primary implementation and must critically evaluate the research, architecture and evidence. Claude, Codex or the implementation agent must not be appointed as the sole independent reviewer.
 
-**Effect.** `INDEPENDENT_REVIEWER_CHARTER.md` prepared. Gate 0 cannot pass until a reviewer is appointed and has reported.
+**Effect.** `docs/reviews/INDEPENDENT_REVIEWER_CHARTER.md` prepared. Gate 0 cannot pass until a reviewer is appointed and has reported.
 
 ### D8 — Master document corrections: APPROVED
 
@@ -82,10 +82,10 @@ Private neural parameters, adapters and other individual-specific trainable comp
 
 | Deliverable | Document |
 |---|---|
-| Data and Memory Architecture Specification | `DATA_AND_MEMORY_MODEL.md` |
-| AI Safety, Security and Controlled Autonomy Specification | `SECURITY_AND_SAFETY.md` |
-| Reconciliation of roadmap, traceability matrix, acceptance tests and ADRs | see `PHASE0_ARCHITECT_REVIEW.md` §10 |
-| CPU baseline report | `CPU_BASELINE_REPORT.md` — pending |
+| Data and Memory Architecture Specification | `docs/DATA_AND_MEMORY_MODEL.md` |
+| AI Safety, Security and Controlled Autonomy Specification | `docs/SECURITY_AND_SAFETY.md` |
+| Reconciliation of roadmap, traceability matrix, acceptance tests and ADRs | see `docs/reviews/PHASE0_ARCHITECT_REVIEW.md` §10 |
+| CPU baseline report | `docs/CPU_BASELINE_REPORT.md` — pending |
 
 **Standing instruction.** No product implementation starts until these deliverables and the Phase 0 review are reconciled and the founder has given final review.
 
@@ -116,7 +116,7 @@ None removes or weakens a requirement. "Gate impact" lists what a gate must addi
 | **Why** | Master §20 says safety is designed in, not added after autonomy. An individual that can run before it can be stopped contradicts INV-007. |
 | **Depends on** | Policy engine, audit log. |
 | **Is depended on by** | Every component that acts. |
-| **Risks** | Phase 1 grows. "What can be stopped in flight" (SAFE-002) must be defined for a model call already running — proposed answer in `SECURITY_AND_SAFETY.md` §6. |
+| **Risks** | Phase 1 grows. "What can be stopped in flight" (SAFE-002) must be defined for a model call already running — proposed answer in `docs/SECURITY_AND_SAFETY.md` §6. |
 | **Gate impact** | Gate 1 adds ATS-016 and AT-SAFE-01, AT-SAFE-02, AT-SAFE-06. |
 
 ### Change 3 — ATS-012 is assigned to Gate 5
@@ -176,7 +176,7 @@ None removes or weakens a requirement. "Gate impact" lists what a gate must addi
 
 ### Combined effect on Phase 1
 
-Phase 1 becomes larger: safety and audit, clock and checkpoint, gateway, memory, controller, lifecycle, and baseline fixtures. The build order in `ROADMAP.md` §3.2 already reflects this. If the founder prefers a smaller Phase 1, the change that can most safely be deferred is 7 (at the cost of testing IBR-010 only at Gate 2); changes 1 and 2 should not be deferred.
+Phase 1 becomes larger: safety and audit, clock and checkpoint, gateway, memory, controller, lifecycle, and baseline fixtures. The build order in `docs/ROADMAP.md` §3.2 already reflects this. If the founder prefers a smaller Phase 1, the change that can most safely be deferred is 7 (at the cost of testing IBR-010 only at Gate 2); changes 1 and 2 should not be deferred.
 
 ---
 
@@ -184,14 +184,14 @@ Phase 1 becomes larger: safety and audit, clock and checkpoint, gateway, memory,
 
 | # | Matter | Needed for |
 |---|---|---|
-| U-1 | Correct the master document's two "three-brain" phrases and rename the ADR-0001 file, following D4? (Done under FD-001: now `ADR-0001-two-brain-boundaries.md`.) | Consistency |
-| U-2 | Final approval of the seven roadmap changes above | Updating `ROADMAP.md` |
+| U-1 | Correct the master document's two "three-brain" phrases and rename the ADR-0001 file, following D4? (Done under FD-001: now `docs/decisions/ADR-0001-two-brain-boundaries.md`.) | Consistency |
+| U-2 | Final approval of the seven roadmap changes above | Updating `docs/ROADMAP.md` |
 | U-3 | Appointment of the independent reviewer (D7) | Gate 0 |
 | U-4 | Reference machine and Shared Brain model (ADR-0002), in light of the measured baseline | Phase 1 thresholds |
-| U-5 | Approval of the thresholds marked *(proposed)* in `ACCEPTANCE_TESTS.md` | Gate 1 |
+| U-5 | Approval of the thresholds marked *(proposed)* in `requirements/acceptance-tests/ACCEPTANCE_TESTS.md` | Gate 1 |
 | U-6 | Timeline branches and the Shared Brain (C-04) | Before Gate 7; checkpoint format in Phase 1 keeps it open |
 | U-7 | Deletion, deliberate distortion and the audit log (C-05) | Before Gate 2 |
-| U-8 | Entity-treatment policy (G-07): adopt the short precautionary policy in `SECURITY_AND_SAFETY.md` §10? | Before Phase 4 |
+| U-8 | Entity-treatment policy (G-07): adopt the short precautionary policy in `docs/SECURITY_AND_SAFETY.md` §10? | Before Phase 4 |
 | U-9 | Master §29 decisions still open: first language; first world; culture package details and reviewer; economy; generation rules | Their phases |
 | U-10 | Whether external models may be used offline to author curricula and test items | Phase 2 task pools |
 
@@ -205,22 +205,22 @@ Label note: FD-001 … FD-012 are these founder decisions. The fourteen decision
 
 | ID | Topic | Decision | Status | Where applied |
 |---|---|---|---|---|
-| FD-001 | Two-brain terminology | Correct all current normative documents; rename ADR-0001 | **Approved** | Master v0.3 (§24 and Appendix C.4a); `ADR-0001-two-brain-boundaries.md`; historical mentions labelled superseded |
-| FD-002 | Seven roadmap changes | All seven approved, with scope boundaries | **Approved with boundaries** | `ROADMAP.md` §3.1–§3.2; `ACCEPTANCE_TESTS.md` §10; matrix §27 |
-| FD-003 | Independent reviewer | Appointment open; qualification criteria set | **Open — founder to appoint** | `INDEPENDENT_REVIEWER_CHARTER.md` §3 |
-| FD-004 | Acceptance thresholds | Kept as provisional experimental targets; not final gate criteria; seven hard invariants set | **Provisional** | `ACCEPTANCE_TESTS.md` §0 rules 10–11 and hard invariants; `SECURITY_AND_SAFETY.md` §20 |
-| FD-005 | Entity-treatment policy | Adopted in principle, subject to review of the exact §10 wording | **Conditional approval** | `SECURITY_AND_SAFETY.md` §10 (rewritten to the six points; see amendment record below) |
-| FD-006 | Memory distortion and deletion | Forgetting only in the MVP; deletion defined separately; content-free audit | **Approved** | ADR-0007; `DATA_AND_MEMORY_MODEL.md` §6.5, §6.6, §10 |
-| FD-007 | Timeline and shared knowledge | Branch-pinned Shared Brain versions; cross-branch promotion by explicit approval | **Approved** | ADR-0006; `DATA_AND_MEMORY_MODEL.md` §11 |
-| FD-008 | Language, world, culture | Tamil-first, English supported; bounded fictional Tamil Nadu-inspired world; configurable culture package | **Approved as initial direction** | `ROADMAP.md` Phases 4–5; benchmark includes Tamil tasks |
-| FD-009 | Economy | Closed, simulated, non-monetary, in its later phase | **Approved as direction** | `ROADMAP.md` Phase 7 |
-| FD-010 | Generational rules | Administrator-authorized, bounded, provenance-preserving, multi-factor inheritance; no self-replication | **Approved as direction** | `ROADMAP.md` Phase 6 |
-| FD-011 | Offline external models | Permitted for research and authoring under controls; not a runtime dependency | **Approved with controls** | `SECURITY_AND_SAFETY.md` §19; AT-OBS-07 |
+| FD-001 | Two-brain terminology | Correct all current normative documents; rename ADR-0001 | **Approved** | Master v0.3 (§24 and Appendix C.4a); `docs/decisions/ADR-0001-two-brain-boundaries.md`; historical mentions labelled superseded |
+| FD-002 | Seven roadmap changes | All seven approved, with scope boundaries | **Approved with boundaries** | `docs/ROADMAP.md` §3.1–§3.2; `requirements/acceptance-tests/ACCEPTANCE_TESTS.md` §10; matrix §27 |
+| FD-003 | Independent reviewer | Appointment open; qualification criteria set | **Open — founder to appoint** | `docs/reviews/INDEPENDENT_REVIEWER_CHARTER.md` §3 |
+| FD-004 | Acceptance thresholds | Kept as provisional experimental targets; not final gate criteria; seven hard invariants set | **Provisional** | `requirements/acceptance-tests/ACCEPTANCE_TESTS.md` §0 rules 10–11 and hard invariants; `docs/SECURITY_AND_SAFETY.md` §20 |
+| FD-005 | Entity-treatment policy | Adopted in principle, subject to review of the exact §10 wording | **Conditional approval** | `docs/SECURITY_AND_SAFETY.md` §10 (rewritten to the six points; see amendment record below) |
+| FD-006 | Memory distortion and deletion | Forgetting only in the MVP; deletion defined separately; content-free audit | **Approved** | ADR-0007; `docs/DATA_AND_MEMORY_MODEL.md` §6.5, §6.6, §10 |
+| FD-007 | Timeline and shared knowledge | Branch-pinned Shared Brain versions; cross-branch promotion by explicit approval | **Approved** | ADR-0006; `docs/DATA_AND_MEMORY_MODEL.md` §11 |
+| FD-008 | Language, world, culture | Tamil-first, English supported; bounded fictional Tamil Nadu-inspired world; configurable culture package | **Approved as initial direction** | `docs/ROADMAP.md` Phases 4–5; benchmark includes Tamil tasks |
+| FD-009 | Economy | Closed, simulated, non-monetary, in its later phase | **Approved as direction** | `docs/ROADMAP.md` Phase 7 |
+| FD-010 | Generational rules | Administrator-authorized, bounded, provenance-preserving, multi-factor inheritance; no self-replication | **Approved as direction** | `docs/ROADMAP.md` Phase 6 |
+| FD-011 | Offline external models | Permitted for research and authoring under controls; not a runtime dependency | **Approved with controls** | `docs/SECURITY_AND_SAFETY.md` §19; AT-OBS-07 |
 | FD-012 | CPU model and reference machine | No decision until the full reproducible benchmark is complete | **Open — evidence pending** | Benchmark extended; ADR-0002 not written |
 
 The full text of each decision, including every boundary, definition and rule, is the founder's document; the specifications named in the last column carry that text as requirements, and the traceability matrix lists them as FDR-001 … FDR-037.
 
-### FD-005 — amendment record for `SECURITY_AND_SAFETY.md` §10
+### FD-005 — amendment record for `docs/SECURITY_AND_SAFETY.md` §10
 
 The founder asked that the existing §10 be compared with the six points of the decision and any amendment recorded.
 
@@ -241,7 +241,49 @@ Three first-draft rules that the founder's six points do not mention are kept as
 |---|---|---|
 | 1 | Nominate a qualified independent human reviewer (FD-003) | Founder |
 | 2 | Review the provisional threshold table; finalize after baseline and reviewer feedback (FD-004) | Founder, reviewer |
-| 3 | Read and confirm or amend `SECURITY_AND_SAFETY.md` §10, including rules 7–9 (FD-005) | Founder |
+| 3 | Read and confirm or amend `docs/SECURITY_AND_SAFETY.md` §10, including rules 7–9 (FD-005) | Founder |
 | 4 | Select the first regional and family tradition variant for ATS-012 (FD-008) | Founder |
 | 5 | Model and reference-machine decision, after the complete benchmark report (FD-012) | Founder, on the architect's report |
 | 6 | Architect-owned design questions that need no founder input yet: contributor consent and de-identification standard; backup retention limit and cryptographic erasure (ADR-0003); activation and decay parameters | Architect, for later review |
+
+---
+
+## 2026-11-30 — Founder approval of the repository reorganization (Phases 3–6)
+
+Source: founder's document "FOUNDER APPROVAL — PROCEED WITH PHASES 3–6". Entries are labelled RO-1 … RO-12 after its sections.
+
+| ID | Subject | Decision | Where applied |
+|---|---|---|---|
+| RO-1 | Migration | Approved with amendments: four file moves; all other canonical paths kept; master v0.3 byte-identical | `requirements/acceptance-tests/`, `docs/reviews/`, `research/organization/` |
+| RO-2 | Research directories | Master §28.1 top-level directories preserved (`literature-notes`, `hypotheses`, `experiments`, `research/datasets-register.md`) beside `research/domains/`; subfolders created only with content; schema enforced by validation | `research/` |
+| RO-3 | Primary sources | Records only, with eleven fields; no copyrighted papers or bulk downloads in Git | `research/domains/README.md`; `.gitignore` |
+| RO-4 | 100 AI research employees | **Non-negotiable:** all 100 individually defined as Claude Code subagent files with stable IDs R001–R100; eight form the initial cohort; never all launched at once | `.claude/agents/`; `research/organization/AGENT_REGISTRY.md` |
+| RO-5 | Domain folders | 31 approved domains, each with its own README; the Tamil culture researcher is not a cultural authority; ATS-012 still needs qualified human cultural review | `research/domains/` |
+| RO-6 | README and CLAUDE.md | Rewrite README; shorten CLAUDE.md and import the Codex instruction file (superseded by RO-13) | `README.md`, `CLAUDE.md` |
+| RO-7 | Archived v0.1 | Restore the altered ADR file-name line; preserve the archive as evidence | `docs/archive/` — see note below |
+| RO-8 | Missing documents | Create the ADR template, datasets register, term registry and Phase 1 interface specification; do not create ADR-0002, 0003, 0004, 0008 or the CPU baseline report | `docs/decisions/ADR-template.md`, `research/datasets-register.md`, `docs/specifications/` |
+| RO-9 | Benchmark | Not to be moved, overwritten or disrupted; no premature completion claim or model selection | `benchmarks/` untouched |
+| RO-10 | Open founder decisions | Only four remain open: independent human reviewer; final acceptance thresholds; final model; final reference hardware | — |
+| RO-11 | Validation | Full validation required; no fabricated success | `tools/validate_repo.py` |
+| RO-12 | Completion | Audit document and one next executable task; no commit or push | `docs/research/REPOSITORY_AND_AGENT_ORGANIZATION_AUDIT.md`, `docs/planning/NEXT_EXECUTION_PROMPT.md` |
+
+### Notes recorded with this entry
+
+1. **No roster was supplied.** The founder's instruction refers to approved research divisions and a prior instruction to establish 100 employees. No division list or roster had been given to the architect, so the ten divisions and one hundred roles were drafted by the architect to cover the 31 approved domains. They are open to founder amendment; IDs are stable once approved.
+2. **Archive restoration (RO-7).** The founder asked for the original line to be taken from Git history. Git history has one commit, and that commit already contains the altered line, so history could not supply it. The original text was taken instead from this project's recorded tool output of the first read of the file, made before any change: line 1583 read `│       ├── ADR-0001-three-brain-boundaries.md`. It was not reconstructed from memory. After restoration the archive differs from the current master, with IDs stripped, only by the four lines that master v0.2 and v0.3 deliberately changed and by this historical file name.
+3. **The restoration was undone once during the work** by something other than the architect's commands, and was re-applied. The validator now checks the archive line on every run.
+4. **Entity-treatment policy (FD-005)** remains conditional on the founder reading `docs/SECURITY_AND_SAFETY.md` §10; the founder's later list of open decisions does not include it, so it is recorded here as awaiting confirmation rather than as open or closed.
+5. **Correction made during validation:** two prose-requirement references in the safety specification pointed to the wrong numbers (PRS-029/030 instead of PRS-028/029) and were corrected. No requirement changed.
+
+### RO-13 — the whole project is done with Claude Code (founder instruction, 2026-11-30)
+
+**Decision.** The entire project, including implementation, is to be completed with Claude Code. Documents that are no longer relevant or required are to be removed.
+
+**Effect.**
+
+- The root AGENTS.md file, which existed to instruct Codex, is removed. Its engineering rules are kept in `.claude/rules/engineering.md`. This supersedes the part of RO-6 that kept Codex instructions in that file.
+- `CLAUDE.md` no longer imports it.
+- No other document was removed: every remaining document is referenced and in use, and the archive is kept as evidence.
+- **Master document:** v0.3 still names OpenAI Codex as the implementation tool and asks for a root file of Codex instructions (its header, §0 and §28). The master was required to stay byte-identical during this work, so it was not edited. Its tooling statements are superseded by this decision and should be corrected in the next founder-approved, versioned amendment.
+- **Separation of author and evaluator** (master §4.3) no longer follows from using two tools. It is kept by rule: whoever implements a change does not sign off its evidence, evaluation runs in a separate session, and gates need the independent human reviewer.
+

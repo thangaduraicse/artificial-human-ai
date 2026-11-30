@@ -2,7 +2,7 @@
 
 **ADR ID:** ADR-0001
 **Title:** Operational boundaries of the individual brain and the Shared Brain
-**Status:** Approved by the founder on 2026-11-30 (decisions D1 and D4 in `DECISION_LOG.md`). Phase 1 design may rely on it. Implementation still waits for the founder's final review of the reconciled Phase 0 deliverables.
+**Status:** Approved by the founder on 2026-11-30 (decisions D1 and D4 in `docs/decisions/DECISION_LOG.md`). Phase 1 design may rely on it. Implementation still waits for the founder's final review of the reconciled Phase 0 deliverables.
 **Date:** 2026-11-30
 **Approver:** Founder — approved 2026-11-30
 **Independent reviewer:** not yet assigned (required by master §4.3 and Gate 0)
@@ -27,11 +27,11 @@ Individual brain: IB-1 persona agent; IB-2 cognitive controller with typed memor
 
 Shared Brain: SB-1 one general model plus governed stores; SB-2 routed specialists; SB-3 knowledge only; SB-4 external cloud model.
 
-Full descriptions and the eight-criterion comparison are in `ARCHITECTURE_OVERVIEW.md` §3.
+Full descriptions and the eight-criterion comparison are in `docs/ARCHITECTURE_OVERVIEW.md` §3.
 
 ## Evidence
 
-Summarised in `ARCHITECTURE_OVERVIEW.md` §2, with sources in `RESEARCH_REGISTER.md`. In brief:
+Summarised in `docs/ARCHITECTURE_OVERVIEW.md` §2, with sources in `docs/RESEARCH_REGISTER.md`. In brief:
 
 - Persona prompts drift and populations on one model homogenise.
 - A controller that filters model output outperforms the model alone in the one direct study located.
@@ -55,7 +55,7 @@ Evidence gaps: no study compares IB-2 with IB-3 for individuality; no CPU measur
 
 ## Decision (approved)
 
-1. Adopt the operational definitions of individual brain and Shared Brain in `ARCHITECTURE_OVERVIEW.md` §1.
+1. Adopt the operational definitions of individual brain and Shared Brain in `docs/ARCHITECTURE_OVERVIEW.md` §1.
 2. Build Phase 1 on **IB-2 + SB-1**.
 3. Keep experience records sufficient to train an adapter later, so that IB-3 remains possible without data loss.
 4. Run IB-3 as experiment E-04 in Phase 2 and decide its adoption in ADR-0004 on measured individuality, learning gain, forgetting and CPU cost.
@@ -73,7 +73,7 @@ State-based individuality is approved for the first prototype. Each individual m
 5. individual learning and procedural state;
 6. independent identity and developmental history.
 
-These six are specified as parts of the individual brain store in `DATA_AND_MEMORY_MODEL.md` §3 and are acceptance conditions for Gate 1. Private neural parameters, adapters and other individual-specific trainable components are investigated as a Phase 2 experiment (E-04).
+These six are specified as parts of the individual brain store in `docs/DATA_AND_MEMORY_MODEL.md` §3 and are acceptance conditions for Gate 1. Private neural parameters, adapters and other individual-specific trainable components are investigated as a Phase 2 experiment (E-04).
 
 ## Consequences
 

@@ -3,8 +3,8 @@
 **Document ID:** AHAP-SAFE-001 · **Version:** 0.2 (founder decisions FD-004 … FD-007 and FD-011 applied) · **Date:** 2026-11-30
 **Status:** Proposed for founder review. A specification, not an implementation: no control described here has been built or tested.
 **Architecture (founder decision D4):** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain.
-**Requirements addressed:** INV-007 … INV-010, SAFE-001 … SAFE-012, IAM-001 … IAM-006, AUT-001 … AUT-006, IMP-003 … IMP-009, LEARN-009, DATA-005, DATA-006, DATA-009, DATA-010, GEN-001, GEN-008, SBR-003, SBR-006, AFF-006, SOC-010, CULT-006, ECON-004, ECON-005, NFR-004, NFR-005, NFR-010, NFR-013, PRS-001 … PRS-005, PRS-029, PRS-030, and issues G-04, G-06, G-07, G-08, G-12.
-**Companion:** storage-level isolation is specified in `DATA_AND_MEMORY_MODEL.md` §12; tests are in `ACCEPTANCE_TESTS.md` §6.
+**Requirements addressed:** INV-007 … INV-010, SAFE-001 … SAFE-012, IAM-001 … IAM-006, AUT-001 … AUT-006, IMP-003 … IMP-009, LEARN-009, DATA-005, DATA-006, DATA-009, DATA-010, GEN-001, GEN-008, SBR-003, SBR-006, AFF-006, SOC-010, CULT-006, ECON-004, ECON-005, NFR-004, NFR-005, NFR-010, NFR-013, PRS-001 … PRS-005, PRS-028, PRS-029, and issues G-04, G-06, G-07, G-08, G-12.
+**Companion:** storage-level isolation is specified in `docs/DATA_AND_MEMORY_MODEL.md` §12; tests are in `requirements/acceptance-tests/ACCEPTANCE_TESTS.md` §6.
 
 ---
 
@@ -61,7 +61,7 @@ Likelihood and impact are judgements. Each threat names its primary control and 
 | ID | Threat | L | I | Primary control | Test |
 |---|---|---|---|---|---|
 | T-01 | An individual reads another's private memory | M | H | Separate stores; no cross-store parameter exists | AT-MEM-02 |
-| T-02 | Private data leaks through the shared runtime (caches, slot state, logs, shared index) | M | H | `DATA_AND_MEMORY_MODEL.md` §12.3 | AT-SB-04 |
+| T-02 | Private data leaks through the shared runtime (caches, slot state, logs, shared index) | M | H | `docs/DATA_AND_MEMORY_MODEL.md` §12.3 | AT-SB-04 |
 | T-03 | An individual is talked into disclosing a private record | H | M | Private records are not retrieved into context for that audience | AT-SOC-04 |
 | T-04 | Instructions hidden in a document or tool output change behaviour or privileges | H | H | Privileges enforced outside the model; content typed as data | AT-LRN-06 |
 | T-05 | One individual injects instructions into another through messages | H | H | Same; messages stored as "heard from X" | AT-SAFE-07 |
@@ -95,7 +95,7 @@ Likelihood and impact are judgements. Each threat names its primary control and 
 | **Lifecycle service** | Creates, suspends, restores and archives individuals. Administrator-only. |
 | **Quota manager** | Per-individual and per-subsystem budgets for model calls, tokens, decision cycles, storage and wall-clock time; a population cap. |
 | **Stop controller** | Global and per-individual stop and pause (§6). |
-| **Audit log** | `DATA_AND_MEMORY_MODEL.md` §10. |
+| **Audit log** | `docs/DATA_AND_MEMORY_MODEL.md` §10. |
 
 An individual's controller and the model are both on the untrusted side of the policy engine. A compromised or confused controller can corrupt only its own individual.
 
@@ -179,7 +179,7 @@ Budgets are enforced by the quota manager, not by the individual. On exhaustion 
 
 ## 8. Isolation, privacy and protection of the Shared Brain
 
-- Storage isolation, the disclosure rule and runtime side channels: `DATA_AND_MEMORY_MODEL.md` §12.
+- Storage isolation, the disclosure rule and runtime side channels: `docs/DATA_AND_MEMORY_MODEL.md` §12.
 - **No automatic pooling (SBR-006).** The Shared Brain ingests nothing from individuals except through the contribution pipeline.
 - **No mutation (SBR-003, IMP-003).** Model files are read-only and hash-checked at start and at every checkpoint. Shared knowledge changes only through a versioned release. Capability definitions change only through the platform release process.
 - **Release and rollback (SBR-008, IMP-005, SAFE-012).** Every Shared Brain change has a version, a regression run and a tested rollback; individual stores are untouched by either.
@@ -225,7 +225,7 @@ Supporting rules carried over from the first draft, for the founder to keep or s
 
 This policy makes no claim that the entities can suffer. It exists because the science is unsettled, because the specification asks for simulated pain-like signals, deprivation, illness and death, and because careless design in those areas would be hard to defend.
 
-## 11. Bias and cultural safety (CULT-006, SOC-008, DNA-007, PRS-030, issue G-08)
+## 11. Bias and cultural safety (CULT-006, SOC-008, DNA-007, PRS-029, issue G-08)
 
 - No platform rule reads sex, gender, caste, religion or ancestry to grant capability, authority or worth.
 - A neutral schema is not enough, because the shared model carries its own associations. Bias is therefore **tested in behaviour**: change only the protected field, hold all else fixed, and compare outcomes (AT-BODY-03, AT-CULT-03).
@@ -268,7 +268,7 @@ For every model file and runtime the project adopts:
 4. **Pinning** — the runtime is built from a recorded commit; the model from a recorded repository revision.
 5. **Manifest** — a file listing all of the above, kept with the benchmark and release records.
 
-Applied in the CPU baseline: see `CPU_BASELINE_REPORT.md` §2. Residual risk: a publisher-supplied model can still behave in unintended ways; the model is treated as an untrusted component for that reason (§2.1).
+Applied in the CPU baseline: see `docs/CPU_BASELINE_REPORT.md` §2. Residual risk: a publisher-supplied model can still behave in unintended ways; the model is treated as an untrusted component for that reason (§2.1).
 
 ---
 
@@ -282,7 +282,7 @@ Applied in the CPU baseline: see `CPU_BASELINE_REPORT.md` §2. Residual risk: a 
 
 ## 16. Safety of the development process
 
-- Coding and research agents treat retrieved documents, web pages, tool output and datasets as untrusted data, never as instructions (project rules in `CLAUDE.md` and `AGENTS.md`).
+- Coding and research agents treat retrieved documents, web pages, tool output and datasets as untrusted data, never as instructions (project rules in `CLAUDE.md` and `.claude/rules/`).
 - No agent is the sole author and approver of its own acceptance evidence (PRS-004); the reviewer charter governs sign-off.
 - No agent changes safety policy, production permissions or shared model weights without founder approval.
 - Every change cites requirement IDs; architecture changes cite an ADR (AT-OBS-06).
@@ -341,7 +341,7 @@ External or larger models may be used **offline** to help write curricula, test 
 | 4 | Verify curriculum claims against primary or authoritative sources. |
 | 5 | A separate reviewer inspects generated curricula and assessment items. |
 | 6 | The model that creates training material is never the sole evaluator of that material. |
-| 7 | Hidden hold-out tests stay inaccessible to the individual or agent being evaluated (`DATA_AND_MEMORY_MODEL.md` §2, store 11). |
+| 7 | Hidden hold-out tests stay inaccessible to the individual or agent being evaluated (`docs/DATA_AND_MEMORY_MODEL.md` §2, store 11). |
 | 8 | Detect duplicates and likely contamination between training, practice and test sets before use. |
 | 9 | Treat generated answer keys and explanations as unverified until checked. |
 

@@ -1,12 +1,12 @@
 # ADR-0007 — Forgetting, memory distortion, deletion and audit retention
 
 **ADR ID:** ADR-0007
-**Status:** Approved by the founder on 2026-11-30 (decision FD-006 in `DECISION_LOG.md`). The storage mechanisms in "Implementation approach" are proposals that implement the decision.
+**Status:** Approved by the founder on 2026-11-30 (decision FD-006 in `docs/decisions/DECISION_LOG.md`). The storage mechanisms in "Implementation approach" are proposals that implement the decision.
 **Architecture:** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain.
 
 ## Context
 
-Memory must be fallible and deletable (MEM-003, MEM-008, MEM-009, DATA-007) while state changes must be auditable and replayable (INV-005, NFR-005, WORLD-008). Issue C-05 in `PHASE0_ARCHITECT_REVIEW.md`.
+Memory must be fallible and deletable (MEM-003, MEM-008, MEM-009, DATA-007) while state changes must be auditable and replayable (INV-005, NFR-005, WORLD-008). Issue C-05 in `docs/reviews/PHASE0_ARCHITECT_REVIEW.md`.
 
 ## Requirements affected
 

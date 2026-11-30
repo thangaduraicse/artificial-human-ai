@@ -1,11 +1,11 @@
 # CPU Benchmark Plan and Feasibility Research
 
 **Document ID:** AHAP-CPU-001 · **Version:** 0.1 (Phase 0 draft) · **Date:** 2026-11-30
-**Status:** Authorized by founder decision D6 (2026-11-30); execution is in progress on the available machine. The report, `CPU_BASELINE_REPORT.md`, will supersede every estimate in §2.3 below; until it exists, nothing here is a measurement and no model or hardware is selected (FD-012). A single smoke-test observation is not a benchmark result.
+**Status:** Authorized by founder decision D6 (2026-11-30); execution is in progress on the available machine. The report, `docs/CPU_BASELINE_REPORT.md`, will supersede every estimate in §2.3 below; until it exists, nothing here is a measurement and no model or hardware is selected (FD-012). A single smoke-test observation is not a benchmark result.
 **Architecture (D4):** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain.
 **Requirements addressed:** INV-006, CPU-M-001 … CPU-M-006, IBR-008, SBR-010, DATA-009, NFR-001, NFR-009, ATS-015, master §18.1–§18.2, R-002, R-006, open question 16.
 
-Confidence labels used below: **H** read on a primary source during this review; **M** secondary or vendor source; **E** my estimate derived from cited figures. Sources are in `RESEARCH_REGISTER.md` §6.
+Confidence labels used below: **H** read on a primary source during this review; **M** secondary or vendor source; **E** my estimate derived from cited figures. Sources are in `docs/RESEARCH_REGISTER.md` §6.
 
 ---
 
@@ -138,7 +138,7 @@ Once E-01 and E-02 are in, the founder and I set, in ADR-0002:
 - the sustainable deliberation rate per individual at populations 1, 2 and 10;
 - memory ceilings per individual and in total.
 
-Those numbers replace every *(TBD-B)* in `ACCEPTANCE_TESTS.md`.
+Those numbers replace every *(TBD-B)* in `requirements/acceptance-tests/ACCEPTANCE_TESTS.md`.
 
 ## 6. Reproducibility settings for benchmark and acceptance runs
 

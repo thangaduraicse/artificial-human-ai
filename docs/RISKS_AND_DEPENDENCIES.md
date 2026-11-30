@@ -3,7 +3,7 @@
 **Document ID:** AHAP-RISK-001 · **Version:** 0.1 (Phase 0 draft) · **Date:** 2026-11-30
 **Status:** Proposed. Extends master §27; no master risk has been removed or reworded.
 **Architecture (founder decision D4):** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain.
-**Scales:** Likelihood and impact are my judgement on a High / Medium / Low scale, not measurements. Issue codes (C-, U-, G-) are defined in `PHASE0_ARCHITECT_REVIEW.md`; tests in `ACCEPTANCE_TESTS.md`; experiments in `ROADMAP.md`.
+**Scales:** Likelihood and impact are my judgement on a High / Medium / Low scale, not measurements. Issue codes (C-, U-, G-) are defined in `docs/reviews/PHASE0_ARCHITECT_REVIEW.md`; tests in `requirements/acceptance-tests/ACCEPTANCE_TESTS.md`; experiments in `docs/ROADMAP.md`.
 
 ---
 
@@ -18,12 +18,12 @@
 | R-003 | Individual brains are only prompts | **H** | H | Persona prompts drift and behaviour does not follow them | AT-IB-01, AT-IB-02 with ablations |
 | R-004 | Private memory leaks | M | H | Shared runtime adds side channels (G-06) | File-per-individual stores; AT-MEM-02, AT-SB-04, AT-SOC-04 |
 | R-005 | Shared learning contaminates common knowledge | M | H | Stored errors propagate in memory-based agents | Gated pipeline; AT-SB-03, AT-SB-06 |
-| R-006 | CPU incompatible with model size | **H** | H | Available machine has 2 physical cores | E-01, E-02 before any commitment; decision rules in `CPU_BENCHMARK_PLAN.md` §7 |
+| R-006 | CPU incompatible with model size | **H** | H | Available machine has 2 physical cores | E-01, E-02 before any commitment; decision rules in `docs/CPU_BENCHMARK_PLAN.md` §7 |
 | R-007 | Too much biology too early | **H** | M | 14 organ systems and 10 senses are listed | Fidelity tiers; a physiology variable is added only when an ablation shows a behavioural effect |
 | R-008 | Consciousness or emotion claims exceed evidence | M | H | No consciousness theory survived adversarial testing intact | AT-OBS-05, AT-SAFE-08 |
 | R-009 | Uncontrolled population growth | L | H | — | AT-ID-04, AT-SAFE-02 |
 | R-010 | Culture model stereotypes groups | **H** | H | Language models flatten and misportray identity groups | Human-reviewed packages; AT-CULT-03, AT-CULT-04 |
-| R-011 | Fabricated citations | M | M | The master library checked out: 14 of 14 exist. Most sources in the new register were verified at abstract or metadata level only | Check column in `RESEARCH_REGISTER.md`; full read before ADR reliance |
+| R-011 | Fabricated citations | M | M | The master library checked out: 14 of 14 exist. Most sources in the new register were verified at abstract or metadata level only | Check column in `docs/RESEARCH_REGISTER.md`; full read before ADR reliance |
 | R-012 | Unreviewed architectural changes | M | H | — | ADRs; AT-OBS-06 |
 | R-013 | Simulation mistaken for real-world control | L | H | — | AT-SAFE-08, AT-WORLD-04 |
 | R-014 | Economy connected to real assets | L | H | — | AT-ECON-02 |
@@ -50,7 +50,7 @@
 | R-030 | **Deletion conflicts with audit and replay** | M | M | Issue C-05 | Decided: ADR-0007 (FD-006); AT-MEM-11 |
 | R-031 | **Treatment of entities is ungoverned**: no rule covers simulated distress, deprivation or termination | L (of moral significance) / M (reputational) | M | Issue G-07; the welfare literature argues from uncertainty only | A short precautionary policy; no claim of sentience |
 | R-032 | **Real users form attachments or are misled** | M | H | Issue G-12 | Disclosure; AT-AFF-05, AT-SOC-06; no external users in the MVP |
-| R-033 | **Research is not independently reviewed**: this review was produced by one AI agent | **H** (it is the current state) | M | Master §4.3 | Founder assigns a reviewer; open items in `RESEARCH_REGISTER.md` §8 |
+| R-033 | **Research is not independently reviewed**: this review was produced by one AI agent | **H** (it is the current state) | M | Master §4.3 | Founder assigns a reviewer; open items in `docs/RESEARCH_REGISTER.md` §8 |
 | R-034 | **Benchmark resources**: the available machine has 16 GB of free disk and 15 GiB of RAM | **H** | L | Observed | Test two or three models at a time; or a larger reference machine |
 | R-035 | **Non-shared-environment gap**: human individuality comes largely from sources the simulation does not model | M | M | Behaviour-genetics findings | Record as a known limit of the inheritance and development models |
 | R-036 | **"Emergence" does not occur**: integrating subsystems yields no capability beyond their sum | M | M | Audits show reported emergent social phenomena often vanish under controls | Treat emergence as a hypothesis; ablations at every gate |
@@ -99,7 +99,7 @@
 ### 2.4 People and process dependencies
 
 - An independent reviewer for research and for each gate's evidence.
-- An implementer distinct from the evaluator (the master document plans Codex for implementation and separates author from approver).
+- An implementer distinct from the evaluator. The whole project is now done with Claude Code (founder instruction, 2026-11-30), so this separation is kept by using separate sessions and the independent human reviewer, not by using different tools.
 - A cultural reviewer for each culture package.
 - Founder time for the decisions in §2.1.
 

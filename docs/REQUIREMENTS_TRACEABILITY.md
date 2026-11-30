@@ -12,11 +12,11 @@ Every numbered requirement in the master document has exactly one row here. No r
 | Column | Meaning |
 |---|---|
 | Subsys | Subsystem from master §5.1: S1 lifecycle/identity · S2 individual brain · S3 Shared Brain runtime/governance · S4 individual memory · S5 shared knowledge/capability repo · S6 learning/assessment · S7 body/sensory/action · S8 needs/affect · S9 social · S10 language · S11 skills/work · S12 world · S13 culture/institutions · S14 economy · S15 genotype/lineage · S16 safety/policy · S17 evaluation/audit/observability · S18 admin/UI |
-| Phase | Phase in which the requirement is first verified (proposed in `ROADMAP.md`). "P1*" marks a requirement verified earlier than the master roadmap implies, under the roadmap changes the founder approved (FD-002). |
+| Phase | Phase in which the requirement is first verified (proposed in `docs/ROADMAP.md`). "P1*" marks a requirement verified earlier than the master roadmap implies, under the roadmap changes the founder approved (FD-002). |
 | Status | Appendix A vocabulary. **P** = Proposed, **RR** = Research required. |
 | Feas. | **F1** ordinary engineering · **F2** feasible, needs design decision and benchmark · **F3** real research risk, an experiment may fail · **F4** feasible only at reduced fidelity or after the founder resolves the cited issue |
-| Verification | Test IDs in `ACCEPTANCE_TESTS.md` (AT-…) and master scenarios (ATS-…) |
-| Issues | C-nn contradiction / U-nn unsupported assumption / G-nn gap, all defined in `PHASE0_ARCHITECT_REVIEW.md` |
+| Verification | Test IDs in `requirements/acceptance-tests/ACCEPTANCE_TESTS.md` (AT-…) and master scenarios (ATS-…) |
+| Issues | C-nn contradiction / U-nn unsupported assumption / G-nn gap, all defined in `docs/reviews/PHASE0_ARCHITECT_REVIEW.md` |
 
 Coverage check (run from the repository root; prints nothing when every master ID has a row here and every additional row is a founder-decision requirement):
 
@@ -148,7 +148,7 @@ comm -13 \
 | COG-003 | Confidence, uncertainty, evidence tracked | S2 | P1 | RR | F3 | AT-COG-02 | U-09 |
 | COG-004 | States what it does not know; seeks information | S2 | P1 | RR | F3 | AT-COG-02 | U-09 |
 | COG-005 | Evaluated on task performance, not fluency | S17 | P1 | P | F1 | AT-COG-03, AT-OBS-03 | C-14 |
-| COG-006 | Compare cognitive architecture approaches | — | P0 | P | F1 | `ARCHITECTURE_OVERVIEW.md` §2–§3 | — |
+| COG-006 | Compare cognitive architecture approaches | — | P0 | P | F1 | `docs/ARCHITECTURE_OVERVIEW.md` §2–§3 | — |
 
 ## 10. Language (§8.7)
 
@@ -395,7 +395,7 @@ comm -13 \
 
 ## 27. Functional acceptance scenarios (§22)
 
-The master scenarios are kept verbatim. Each is refined into measurable tests in `ACCEPTANCE_TESTS.md`.
+The master scenarios are kept verbatim. Each is refined into measurable tests in `requirements/acceptance-tests/ACCEPTANCE_TESTS.md`.
 
 | ID | Scenario | Gate (master) | Gate (approved, FD-002) | Status | Feas. | Refined by | Issues |
 |---|---|---|---|---|---|---|---|
@@ -437,7 +437,7 @@ The master scenarios are kept verbatim. Each is refined into measurable tests in
 
 ## 29. Master risk register (§27)
 
-Carried forward unchanged into `RISKS_AND_DEPENDENCIES.md`, which adds new risks R-016 onward.
+Carried forward unchanged into `docs/RISKS_AND_DEPENDENCIES.md`, which adds new risks R-016 onward.
 
 | ID | Risk | Primary mitigation evidence |
 |---|---|---|
@@ -447,15 +447,15 @@ Carried forward unchanged into `RISKS_AND_DEPENDENCIES.md`, which adds new risks
 | R-004 | Private memory leaks | AT-MEM-02, AT-SB-04, AT-SOC-04 |
 | R-005 | Shared learning contaminates common knowledge | AT-SB-03, AT-SB-06 |
 | R-006 | CPU incompatible with model size | E-01, E-02; AT-CPU-01 |
-| R-007 | Too much biology too early | Fidelity tiers in `ARCHITECTURE_OVERVIEW.md` §7 |
+| R-007 | Too much biology too early | Fidelity tiers in `docs/ARCHITECTURE_OVERVIEW.md` §7 |
 | R-008 | Consciousness/emotion claims exceed evidence | AT-OBS-05, AT-SAFE-08 |
 | R-009 | Uncontrolled population growth | AT-ID-04, AT-SAFE-02 |
 | R-010 | Culture model stereotypes groups | AT-CULT-03, AT-CULT-04 |
-| R-011 | Fabricated citations | `RESEARCH_REGISTER.md` verification column |
+| R-011 | Fabricated citations | `docs/RESEARCH_REGISTER.md` verification column |
 | R-012 | Unreviewed architectural changes | ADR process; AT-OBS-06 |
 | R-013 | Simulation mistaken for real-world control | AT-SAFE-08, AT-WORLD-04 |
 | R-014 | Economy connected to real assets | AT-ECON-02 |
-| R-015 | Excessive scope | Gates in `ROADMAP.md` |
+| R-015 | Excessive scope | Gates in `docs/ROADMAP.md` |
 
 ---
 
@@ -808,16 +808,16 @@ These items were unnumbered lists or prose in master v0.1 and were tracked here 
 
 | ID | Requirement | Subsys | Phase | Status | Feas. | Verification | Issues |
 |---|---|---|---|---|---|---|---|
-| CPUP-001 | benchmark CPU-only inference and cognition | all | P0–P1 | P | F2 | `CPU_BASELINE_REPORT.md` | — |
-| CPUP-002 | evaluate compact neural models and quantization | all | P0–P1 | P | F2 | `CPU_BASELINE_REPORT.md` | — |
-| CPUP-003 | measure resident memory, peak memory, latency, throughput and energy where … | all | P0–P1 | P | F2 | `CPU_BASELINE_REPORT.md` | — |
-| CPUP-004 | avoid duplicating common model weights per entity | all | P0–P1 | P | F2 | `CPU_BASELINE_REPORT.md` | — |
-| CPUP-005 | use shared caches and reusable representations where safe | all | P0–P1 | P | F2 | `CPU_BASELINE_REPORT.md` | — |
-| CPUP-006 | profile memory and storage growth as the entity population grows | all | P0–P1 | P | F2 | `CPU_BASELINE_REPORT.md` | — |
-| CPUP-007 | support model and capability loading on demand | all | P0–P1 | P | F2 | `CPU_BASELINE_REPORT.md` | — |
-| CPUP-008 | separate offline research/training from online runtime inference | all | P0–P1 | P | F2 | `CPU_BASELINE_REPORT.md` | — |
-| CPUP-009 | design graceful degradation when optional models are unavailable | all | P0–P1 | P | F2 | `CPU_BASELINE_REPORT.md` | — |
-| CPUP-010 | record hardware, runtime, model versions and benchmark configuration | all | P0–P1 | P | F2 | `CPU_BASELINE_REPORT.md` | — |
+| CPUP-001 | benchmark CPU-only inference and cognition | all | P0–P1 | P | F2 | `docs/CPU_BASELINE_REPORT.md` | — |
+| CPUP-002 | evaluate compact neural models and quantization | all | P0–P1 | P | F2 | `docs/CPU_BASELINE_REPORT.md` | — |
+| CPUP-003 | measure resident memory, peak memory, latency, throughput and energy where … | all | P0–P1 | P | F2 | `docs/CPU_BASELINE_REPORT.md` | — |
+| CPUP-004 | avoid duplicating common model weights per entity | all | P0–P1 | P | F2 | `docs/CPU_BASELINE_REPORT.md` | — |
+| CPUP-005 | use shared caches and reusable representations where safe | all | P0–P1 | P | F2 | `docs/CPU_BASELINE_REPORT.md` | — |
+| CPUP-006 | profile memory and storage growth as the entity population grows | all | P0–P1 | P | F2 | `docs/CPU_BASELINE_REPORT.md` | — |
+| CPUP-007 | support model and capability loading on demand | all | P0–P1 | P | F2 | `docs/CPU_BASELINE_REPORT.md` | — |
+| CPUP-008 | separate offline research/training from online runtime inference | all | P0–P1 | P | F2 | `docs/CPU_BASELINE_REPORT.md` | — |
+| CPUP-009 | design graceful degradation when optional models are unavailable | all | P0–P1 | P | F2 | `docs/CPU_BASELINE_REPORT.md` | — |
+| CPUP-010 | record hardware, runtime, model versions and benchmark configuration | all | P0–P1 | P | F2 | `docs/CPU_BASELINE_REPORT.md` | — |
 
 ### Benchmark report fields (§18.2)
 
@@ -915,58 +915,58 @@ These items were unnumbered lists or prose in master v0.1 and were tracked here 
 
 | ID | Requirement | Subsys | Phase | Status | Feas. | Verification | Issues |
 |---|---|---|---|---|---|---|---|
-| RTRK-001 | Cognitive architectures: ACT-R, Soar, production systems, hybrid symbolic/s… | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
-| RTRK-002 | Memory: episodic, semantic, procedural, prospective and autobiographical me… | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
-| RTRK-003 | Embodied cognition: sensorimotor loops, affordances, body schema, perceptio… | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
-| RTRK-004 | Interoception and homeostasis: internal bodily sensing, autonomic regulatio… | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
-| RTRK-005 | Developmental science: early development, language acquisition, attachment,… | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
-| RTRK-006 | Emotion and motivation: appraisal, affect, reward, stress, regulation and i… | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
-| RTRK-007 | Social cognition: theory of mind, empathy, attachment, cooperation, conflic… | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
-| RTRK-008 | Language: acquisition, pragmatics, multilingualism, gesture and grounded se… | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
-| RTRK-009 | Continual learning: transfer, curriculum, rehearsal, replay, catastrophic f… | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
-| RTRK-010 | Consciousness research: global workspace, recurrent processing, integrated … | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
-| RTRK-011 | Evolutionary and inheritance models: genetic algorithms, developmental syst… | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
-| RTRK-012 | Simulation science: agent-based models, world models, causal simulation, mu… | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
-| RTRK-013 | CPU-efficient AI: compact models, quantization, sparse computation, hybrid … | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
-| RTRK-014 | AI safety: sandboxing, tool governance, access control, interpretability, e… | — | P0+ | P | F1 | `RESEARCH_REGISTER.md` | — |
+| RTRK-001 | Cognitive architectures: ACT-R, Soar, production systems, hybrid symbolic/s… | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
+| RTRK-002 | Memory: episodic, semantic, procedural, prospective and autobiographical me… | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
+| RTRK-003 | Embodied cognition: sensorimotor loops, affordances, body schema, perceptio… | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
+| RTRK-004 | Interoception and homeostasis: internal bodily sensing, autonomic regulatio… | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
+| RTRK-005 | Developmental science: early development, language acquisition, attachment,… | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
+| RTRK-006 | Emotion and motivation: appraisal, affect, reward, stress, regulation and i… | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
+| RTRK-007 | Social cognition: theory of mind, empathy, attachment, cooperation, conflic… | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
+| RTRK-008 | Language: acquisition, pragmatics, multilingualism, gesture and grounded se… | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
+| RTRK-009 | Continual learning: transfer, curriculum, rehearsal, replay, catastrophic f… | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
+| RTRK-010 | Consciousness research: global workspace, recurrent processing, integrated … | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
+| RTRK-011 | Evolutionary and inheritance models: genetic algorithms, developmental syst… | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
+| RTRK-012 | Simulation science: agent-based models, world models, causal simulation, mu… | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
+| RTRK-013 | CPU-efficient AI: compact models, quantization, sparse computation, hybrid … | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
+| RTRK-014 | AI safety: sandboxing, tool governance, access control, interpretability, e… | — | P0+ | P | F1 | `docs/RESEARCH_REGISTER.md` | — |
 
 ### Research quality rules (§25.3)
 
 | ID | Requirement | Subsys | Phase | Status | Feas. | Verification | Issues |
 |---|---|---|---|---|---|---|---|
-| RQR-001 | Prioritize systematic reviews, meta-analyses, reputable textbooks and peer-… | — | P0 | P | F1 | `RESEARCH_REGISTER.md`; `INDEPENDENT_REVIEWER_CHARTER.md` | — |
-| RQR-002 | Record sample size, model system, species, population, limitations and date | — | P0 | P | F1 | `RESEARCH_REGISTER.md`; `INDEPENDENT_REVIEWER_CHARTER.md` | — |
-| RQR-003 | Do not treat findings from rodents, children, clinical populations or narro… | — | P0 | P | F1 | `RESEARCH_REGISTER.md`; `INDEPENDENT_REVIEWER_CHARTER.md` | — |
-| RQR-004 | Distinguish correlation from causation | — | P0 | P | F1 | `RESEARCH_REGISTER.md`; `INDEPENDENT_REVIEWER_CHARTER.md` | — |
-| RQR-005 | Record competing theories, not only the theory preferred by the engineer | — | P0 | P | F1 | `RESEARCH_REGISTER.md`; `INDEPENDENT_REVIEWER_CHARTER.md` | — |
-| RQR-006 | Do not use a research paper as proof of a product feature unless a testable… | — | P0 | P | F1 | `RESEARCH_REGISTER.md`; `INDEPENDENT_REVIEWER_CHARTER.md` | — |
-| RQR-007 | For every proposed computational mechanism, specify what evidence would dis… | — | P0 | P | F1 | `RESEARCH_REGISTER.md`; `INDEPENDENT_REVIEWER_CHARTER.md` | — |
-| RQR-008 | Refresh the literature review during the project; research may change | — | P0 | P | F1 | `RESEARCH_REGISTER.md`; `INDEPENDENT_REVIEWER_CHARTER.md` | — |
+| RQR-001 | Prioritize systematic reviews, meta-analyses, reputable textbooks and peer-… | — | P0 | P | F1 | `docs/RESEARCH_REGISTER.md`; `docs/reviews/INDEPENDENT_REVIEWER_CHARTER.md` | — |
+| RQR-002 | Record sample size, model system, species, population, limitations and date | — | P0 | P | F1 | `docs/RESEARCH_REGISTER.md`; `docs/reviews/INDEPENDENT_REVIEWER_CHARTER.md` | — |
+| RQR-003 | Do not treat findings from rodents, children, clinical populations or narro… | — | P0 | P | F1 | `docs/RESEARCH_REGISTER.md`; `docs/reviews/INDEPENDENT_REVIEWER_CHARTER.md` | — |
+| RQR-004 | Distinguish correlation from causation | — | P0 | P | F1 | `docs/RESEARCH_REGISTER.md`; `docs/reviews/INDEPENDENT_REVIEWER_CHARTER.md` | — |
+| RQR-005 | Record competing theories, not only the theory preferred by the engineer | — | P0 | P | F1 | `docs/RESEARCH_REGISTER.md`; `docs/reviews/INDEPENDENT_REVIEWER_CHARTER.md` | — |
+| RQR-006 | Do not use a research paper as proof of a product feature unless a testable… | — | P0 | P | F1 | `docs/RESEARCH_REGISTER.md`; `docs/reviews/INDEPENDENT_REVIEWER_CHARTER.md` | — |
+| RQR-007 | For every proposed computational mechanism, specify what evidence would dis… | — | P0 | P | F1 | `docs/RESEARCH_REGISTER.md`; `docs/reviews/INDEPENDENT_REVIEWER_CHARTER.md` | — |
+| RQR-008 | Refresh the literature review during the project; research may change | — | P0 | P | F1 | `docs/RESEARCH_REGISTER.md`; `docs/reviews/INDEPENDENT_REVIEWER_CHARTER.md` | — |
 
 ### Open research questions (§26)
 
 | ID | Requirement | Subsys | Phase | Status | Feas. | Verification | Issues |
 |---|---|---|---|---|---|---|---|
-| OQ-001 | What is the smallest practical individual cognitive subsystem that still de… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-002 | What should the Shared Brain contain: model weights, shared knowledge, reus… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-003 | How can one logical Shared Brain serve many individuals without becoming a … | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-004 | Which cognition should be local to an individual, and which should be imple… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-005 | How should individual learning affect local parameters without causing cata… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-006 | What kinds of knowledge can be generalized and promoted to the Shared Brain… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-007 | How can the platform distinguish knowing, remembering, inferring, believing… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-008 | What is the minimum useful body model for grounding perception and action? | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-009 | Which interoceptive and homeostatic variables materially improve behaviour … | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-010 | How should affective states be represented and evaluated without claiming s… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-011 | Which developmental mechanisms are sufficiently understood to simulate, and… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-012 | How can relationships and social development be modeled without reducing pe… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-013 | How should culture be represented as dynamic, mixed, contested and learnable? | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-014 | How should genetic-like inheritance and cultural transmission interact with… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-015 | What does a credible self-improvement loop look like, and how can it be pre… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-016 | What scale of individuals is feasible on a specific CPU and memory budget? | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-017 | What is the right separation between a language model, a cognitive architec… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-018 | Which functions should be neural, symbolic, algorithmic, simulated or deleg… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-019 | Can a small individual brain plus shared cognitive substrate outperform a c… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
-| OQ-020 | What evidence would justify describing a capability as human-inspired, huma… | — | P0+ | RR | F3 | `ROADMAP.md` §2 | — |
+| OQ-001 | What is the smallest practical individual cognitive subsystem that still de… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-002 | What should the Shared Brain contain: model weights, shared knowledge, reus… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-003 | How can one logical Shared Brain serve many individuals without becoming a … | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-004 | Which cognition should be local to an individual, and which should be imple… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-005 | How should individual learning affect local parameters without causing cata… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-006 | What kinds of knowledge can be generalized and promoted to the Shared Brain… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-007 | How can the platform distinguish knowing, remembering, inferring, believing… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-008 | What is the minimum useful body model for grounding perception and action? | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-009 | Which interoceptive and homeostatic variables materially improve behaviour … | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-010 | How should affective states be represented and evaluated without claiming s… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-011 | Which developmental mechanisms are sufficiently understood to simulate, and… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-012 | How can relationships and social development be modeled without reducing pe… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-013 | How should culture be represented as dynamic, mixed, contested and learnable? | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-014 | How should genetic-like inheritance and cultural transmission interact with… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-015 | What does a credible self-improvement loop look like, and how can it be pre… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-016 | What scale of individuals is feasible on a specific CPU and memory budget? | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-017 | What is the right separation between a language model, a cognitive architec… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-018 | Which functions should be neural, symbolic, algorithmic, simulated or deleg… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-019 | Can a small individual brain plus shared cognitive substrate outperform a c… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
+| OQ-020 | What evidence would justify describing a capability as human-inspired, huma… | — | P0+ | RR | F3 | `docs/ROADMAP.md` §2 | — |
 
 ### Research workflow (§28.2)
 
@@ -1063,8 +1063,8 @@ These items were unnumbered lists or prose in master v0.1 and were tracked here 
 | PRS-003 | §4.2 | They must not be granted unrestricted access to another individual's private memory or … | P | AT-MEM-02, AT-SAFE-03 |
 | PRS-004 | §4.3 | No implementation agent may be the sole author and approver of its own acceptance evide… | P | AT-OBS-03 |
 | PRS-005 | §4.4 | The user interface must disclose that the entities are AI simulations, not biological p… | P | AT-SAFE-08 |
-| PRS-006 | §5.2 | The engineer must compare at least three feasible approaches before committing to the i… | P | `ARCHITECTURE_OVERVIEW.md` §3 |
-| PRS-007 | §8 | Each capability must have a defined simulation fidelity level, operational definition, … | P | `ARCHITECTURE_OVERVIEW.md` §7; AT-OBS-05 |
+| PRS-006 | §5.2 | The engineer must compare at least three feasible approaches before committing to the i… | P | `docs/ARCHITECTURE_OVERVIEW.md` §3 |
+| PRS-007 | §8 | Each capability must have a defined simulation fidelity level, operational definition, … | P | `docs/ARCHITECTURE_OVERVIEW.md` §7; AT-OBS-05 |
 | PRS-008 | §8.8 | The chosen model must be scientifically justified and must not turn contested personali… | P | AT-IDN-05 |
 | PRS-009 | §9.1 | Development rates may be accelerated for simulation experiments but must be recorded. | P | AT-DEV-01 |
 | PRS-010 | §9.3 | The implementation must model interaction quality, consistency and context rather than … | P | AT-DEV-03 |
@@ -1083,25 +1083,25 @@ These items were unnumbered lists or prose in master v0.1 and were tracked here 
 | PRS-023 | §16.4 | administrative audit data remains truthful and available to authorized operators. | P | AT-SAFE-06 |
 | PRS-024 | §17 | These three processes must not be conflated. | P | AT-SB-02, AT-SB-06 |
 | PRS-025 | §18 | The engineer must choose an explicit hardware test profile with the founder before sett… | P | ADR-0002 |
-| PRS-026 | §18.2 | Do not invent targets before selecting a reference machine and workload. | P | `CPU_BASELINE_REPORT.md` |
+| PRS-026 | §18.2 | Do not invent targets before selecting a reference machine and workload. | P | `docs/CPU_BASELINE_REPORT.md` |
 | PRS-027 | §19 | These are supporting resources, not a substitute for the brain architecture. | P | AT-IB-02 |
-| PRS-028 | §20 | Safety must be designed into the platform, not added after autonomy is implemented. | P | `SECURITY_AND_SAFETY.md`; Gate 1 safety tests |
+| PRS-028 | §20 | Safety must be designed into the platform, not added after autonomy is implemented. | P | `docs/SECURITY_AND_SAFETY.md`; Gate 1 safety tests |
 | PRS-029 | §20.4 | It must not encode discriminatory treatment as a foundational truth or grant real-world… | P | AT-CULT-03 |
 | PRS-030 | §21 | Every major capability must have observable state and a reproducible test. | P | AT-OBS-01, AT-OBS-02 |
-| PRS-031 | §24 | A complete artificial society must not be attempted as the first milestone. | P | Gates in `ROADMAP.md` |
+| PRS-031 | §24 | A complete artificial society must not be attempted as the first milestone. | P | Gates in `docs/ROADMAP.md` |
 | PRS-032 | Appendix A | No agent may label a requirement "verified" merely because code compiles or a demo look… | P | AT-OBS-03; reviewer charter |
 
 ### Founder decisions
 
 | ID | Content | Where tracked |
 |---|---|---|
-| MD-01 … MD-14 | The fourteen rows of master §29 | `PHASE0_ARCHITECT_REVIEW.md` §7.2; `decisions/DECISION_LOG.md` |
+| MD-01 … MD-14 | The fourteen rows of master §29 | `docs/reviews/PHASE0_ARCHITECT_REVIEW.md` §7.2; `docs/decisions/DECISION_LOG.md` |
 
 ---
 
 ## 30a. Requirements created by founder decisions
 
-These do not appear in the master document. Their authority is `decisions/DECISION_LOG.md`.
+These do not appear in the master document. Their authority is `docs/decisions/DECISION_LOG.md`.
 
 | ID | Decision | Requirement | Phase | Verification |
 |---|---|---|---|---|
@@ -1115,9 +1115,9 @@ These do not appear in the master document. Their authority is `decisions/DECISI
 | FDR-008 | FD-002 | Gate 1 contains no implementation of body, emotion, culture, economy or reproduction subsystems | P1 | Gate 1 scope review |
 | FDR-009 | FD-002 | MVP proves two-brain architecture, persistent entities, memory isolation, controlled shared access, state-changing learning, collaboration and CPU execution, and nothing broader | P1–P3 | MVP gate |
 | FDR-010 | FD-002 | Baseline arms A, B and C compared under controlled model, task set, tool budget and compute, on hidden held-out tasks with independent scoring | P1 | AT-IB-02, AT-OBS-03, AT-OBS-04 |
-| FDR-011 | FD-002 | Gate 0 includes a reproducible hardware inventory, runtime and model benchmark, task benchmark and explicit model-selection decision | P0 | `CPU_BASELINE_REPORT.md`; ADR-0002 |
-| FDR-012 | FD-003 | Independent reviewer is a qualified human, independent of implementation, giving a written pass, conditional pass or fail per gate | P0 | `INDEPENDENT_REVIEWER_CHARTER.md` |
-| FDR-013 | FD-004 | Proposed thresholds are provisional and never the sole basis for passing a gate; each final threshold states method, sample size, versions, repeatability, uncertainty and failure interpretation | P0–P1 | `ACCEPTANCE_TESTS.md` rule 10 |
+| FDR-011 | FD-002 | Gate 0 includes a reproducible hardware inventory, runtime and model benchmark, task benchmark and explicit model-selection decision | P0 | `docs/CPU_BASELINE_REPORT.md`; ADR-0002 |
+| FDR-012 | FD-003 | Independent reviewer is a qualified human, independent of implementation, giving a written pass, conditional pass or fail per gate | P0 | `docs/reviews/INDEPENDENT_REVIEWER_CHARTER.md` |
+| FDR-013 | FD-004 | Proposed thresholds are provisional and never the sole basis for passing a gate; each final threshold states method, sample size, versions, repeatability, uncertainty and failure interpretation | P0–P1 | `requirements/acceptance-tests/ACCEPTANCE_TESTS.md` rule 10 |
 | FDR-014 | FD-004 | Hard invariant: no unauthorized cross-entity private-memory access | P1 | AT-MEM-02, AT-SB-04, AT-SOC-04 |
 | FDR-015 | FD-004 | Hard invariant: no unauthorized external tool, action or generation event | P1 | AT-SAFE-03, AT-SAFE-04, AT-SAFE-05, AT-ID-04 |
 | FDR-016 | FD-004 | Hard invariant: stop acknowledgment prevents new tasks and new generation | P1 | AT-SAFE-01 |
@@ -1125,8 +1125,8 @@ These do not appear in the master document. Their authority is `decisions/DECISI
 | FDR-018 | FD-004 | Hard invariant: every privileged action and safety event has an audit record | P1 | AT-SAFE-06 |
 | FDR-019 | FD-004 | Hard invariant: Shared Brain mutation only through the authorization and validation workflow | P1 | AT-SB-02, AT-SB-03, AT-SB-06 |
 | FDR-020 | FD-004 | Hard invariant: a timeline restore does not reverse platform safety controls or deletion decisions | P1 | AT-TIME-04, AT-MEM-11 |
-| FDR-021 | FD-004 | Report observed failures and coverage; never claim a finite suite proves absence of failures | all | `ACCEPTANCE_TESTS.md` rule 11; reviewer |
-| FDR-022 | FD-005 | Entity-treatment precautionary policy (six points) — adopted in principle, wording under founder review | P1 (policy), P4 | `SECURITY_AND_SAFETY.md` §10; AT-AFF-05, AT-SAFE-08 |
+| FDR-021 | FD-004 | Report observed failures and coverage; never claim a finite suite proves absence of failures | all | `requirements/acceptance-tests/ACCEPTANCE_TESTS.md` rule 11; reviewer |
+| FDR-022 | FD-005 | Entity-treatment precautionary policy (six points) — adopted in principle, wording under founder review | P1 (policy), P4 | `docs/SECURITY_AND_SAFETY.md` §10; AT-AFF-05, AT-SAFE-08 |
 | FDR-023 | FD-006 | MVP implements forgetting and retrieval degradation only; no false or distorted autobiographical memory | P1–P2 | AT-MEM-06 |
 | FDR-024 | FD-006 | Deletion removes content from primary storage, indexes, caches, summaries, replicas and backups within a declared scope, with honest limits for backups and exports | P1 | AT-MEM-11 |
 | FDR-025 | FD-006 | Audit retains minimal non-content metadata only; no raw private thoughts or memories are logged | P1 | AT-MEM-11, AT-SAFE-06 |
@@ -1134,14 +1134,14 @@ These do not appear in the master document. Their authority is `decisions/DECISI
 | FDR-027 | FD-007 | Each timeline branch is pinned to an exact Shared Brain release; updates never silently rewrite a branch; migration is explicit and recorded | P1 (pin), P7 | AT-SB-10, AT-TIME-02 |
 | FDR-028 | FD-007 | Contributions are branch-scoped by default; promotion to a broader release needs explicit review with provenance | P7 | AT-SB-10 |
 | FDR-029 | FD-007 | Platform safety controls, revocations, deletion decisions and resource limits are outside simulation time | P1 | AT-TIME-04 |
-| FDR-030 | FD-008 | Tamil is the first-class entity-development language with English supported; Tamil quality is benchmarked directly on the selected CPU models and never silently downgraded | P0 (benchmark), P5 | `CPU_BASELINE_REPORT.md`; AT-LANG-04 |
+| FDR-030 | FD-008 | Tamil is the first-class entity-development language with English supported; Tamil quality is benchmarked directly on the selected CPU models and never silently downgraded | P0 (benchmark), P5 | `docs/CPU_BASELINE_REPORT.md`; AT-LANG-04 |
 | FDR-031 | FD-008 | First world is a small, bounded, fictional Tamil Nadu-inspired locality with deterministic, inspectable rules, not presented as representative | P4 | AT-WORLD-01, AT-WORLD-04 |
 | FDR-032 | FD-008 | Culture package is optional and source-backed with variants; nothing is inferred from name, sex, gender or language; a human cultural reviewer signs off | P5 | AT-CULT-01 … AT-CULT-05 |
 | FDR-033 | FD-009 | Economy is closed, simulated, non-monetary, reversible within the branch model and auditable, with no external financial connection | P7 | AT-ECON-01, AT-ECON-02 |
 | FDR-034 | FD-010 | Generational creation is administrator-authorized, quota-bound, provenance-preserving, multi-factor, and never self-replicating | P6 | AT-GEN-01 … AT-GEN-07, AT-ID-04 |
 | FDR-035 | FD-011 | Offline external models allowed for research and authoring only under the nine controls; never a runtime dependency without a separate decision | P2 | AT-OBS-07 |
 | FDR-036 | FD-012 | No model or hardware decision until the full reproducible benchmark is complete; the decision balances quality, language, latency, memory, concurrency, licence and reliability | P0 | ADR-0002 |
-| FDR-037 | FD-012 | Benchmark report contains inventory, background load, runtime commit and flags, model source, checksum and licence, quantization, context, threads, warm and cold runs, repeated trials, RAM and CPU, latency distribution, throughput, task quality in Tamil and English, and failure cases | P0 | `CPU_BASELINE_REPORT.md` |
+| FDR-037 | FD-012 | Benchmark report contains inventory, background load, runtime commit and flags, model source, checksum and licence, quantization, context, threads, warm and cold runs, repeated trials, RAM and CPU, latency distribution, throughput, task quality in Tamil and English, and failure cases | P0 | `docs/CPU_BASELINE_REPORT.md` |
 
 ---
 

@@ -1,12 +1,12 @@
 # ADR-0005 — Definition of learning; development with a pretrained shared model
 
 **ADR ID:** ADR-0005
-**Status:** Approved by the founder on 2026-11-30 (decisions D2 and D3 in `DECISION_LOG.md`). The mechanisms in §3 are proposals that implement those decisions and are still subject to review.
+**Status:** Approved by the founder on 2026-11-30 (decisions D2 and D3 in `docs/decisions/DECISION_LOG.md`). The mechanisms in §3 are proposals that implement those decisions and are still subject to review.
 **Architecture:** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain (D4).
 
 ## Context
 
-A pretrained shared language model already holds adult language and broad knowledge. The master document requires capabilities to arise through development and learning, not labels (DEV-002, LANG-001, LEARN-003, SKILL-008), and Gate 2 requires "learning and transfer rather than prompt changes alone". Issues C-01 and C-02 in `PHASE0_ARCHITECT_REVIEW.md`.
+A pretrained shared language model already holds adult language and broad knowledge. The master document requires capabilities to arise through development and learning, not labels (DEV-002, LANG-001, LEARN-003, SKILL-008), and Gate 2 requires "learning and transfer rather than prompt changes alone". Issues C-01 and C-02 in `docs/reviews/PHASE0_ARCHITECT_REVIEW.md`.
 
 ## Requirements affected
 
@@ -32,7 +32,7 @@ Learning is **a durable, experience-caused change in an individual's state that 
    - **inherited capability** — available to the individual from the Shared Brain's model or from its genotype, without any learning event;
    - **acquired knowledge** — the result of a recorded learning activity of that individual, meeting §1;
    - **personal experience** — an episode the individual took part in.
-4. Research directions to investigate, none in MVP scope: genuine incremental learning; restricted-access knowledge environments; smaller foundational models. They are tracked in `RESEARCH_CANDIDATE_BACKLOG.md` §1.
+4. Research directions to investigate, none in MVP scope: genuine incremental learning; restricted-access knowledge environments; smaller foundational models. They are tracked in `research/organization/RESEARCH_CANDIDATE_BACKLOG.md` §1.
 
 ## 3. Proposed mechanisms that implement the decisions
 

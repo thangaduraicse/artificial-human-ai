@@ -1,12 +1,12 @@
 # ADR-0006 — Timeline branches and the Shared Brain: branch-pinned versions
 
 **ADR ID:** ADR-0006
-**Status:** Approved by the founder on 2026-11-30 (decision FD-007 in `DECISION_LOG.md`). Branching itself is a Phase 7 feature; the parts that must exist from Phase 1 are marked.
+**Status:** Approved by the founder on 2026-11-30 (decision FD-007 in `docs/decisions/DECISION_LOG.md`). Branching itself is a Phase 7 feature; the parts that must exist from Phase 1 are marked.
 **Architecture:** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain.
 
 ## Context
 
-Rewinding or branching a timeline (TIME-002 … TIME-004, WORLD-006) conflicts with a single Shared Brain if knowledge contributed after a checkpoint remains visible in the earlier state. Issue C-04 in `PHASE0_ARCHITECT_REVIEW.md`.
+Rewinding or branching a timeline (TIME-002 … TIME-004, WORLD-006) conflicts with a single Shared Brain if knowledge contributed after a checkpoint remains visible in the earlier state. Issue C-04 in `docs/reviews/PHASE0_ARCHITECT_REVIEW.md`.
 
 ## Requirements affected
 

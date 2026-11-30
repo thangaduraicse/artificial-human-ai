@@ -138,6 +138,15 @@ benchmarks/.work/
 *.npy
 *.npz
 
+# Local copies of research sources. primary-sources/ holds bibliographic and
+# provenance records only; copyrighted papers and bulk downloads stay out of Git.
+research/**/files/
+research/**/downloads/
+research/**/*.pdf
+research/**/*.epub
+research/**/*.djvu
+research/**/*.zip
+
 # ----------------------------------------------------------------------------
 # 7. Individual AI private memories and runtime state
 #    (private by design - see docs/DATA_AND_MEMORY_MODEL.md sections 2, 12, 15)

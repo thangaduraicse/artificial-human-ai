@@ -1,0 +1,160 @@
+{
+ "model": "gemma-4-E2B-it-Q4_0.gguf",
+ "sha256": "8e30dff3ac4c8434c49a7036fa15564bdbb6044e42bf04550bf1a096ad7e6a52",
+ "size_gb": 2.84,
+ "runtime_commit": [
+  "171527522610996f5f0acf12334e185156ca8f44",
+  "v1.1.0"
+ ],
+ "started": "2026-11-30T17:52:26+0530",
+ "seed": 42,
+ "threads_2": {
+  "load_s": 29.0,
+  "rss_after_load_mb": {
+   "VmHWM": 3896,
+   "VmRSS": 3896
+  },
+  "w600_40": {
+   "latency_s": 13.86,
+   "ttft_s": 6.03,
+   "prompt_n": 601,
+   "prompt_tps": 99.9,
+   "gen_n": 40,
+   "gen_tps": 4.98
+  },
+  "cpu_util_pct": 96.8
+ },
+ "threads_4": {
+  "load_s": 8.2,
+  "rss_after_load_mb": {
+   "VmHWM": 4335,
+   "VmRSS": 4335
+  },
+  "w600_40": {
+   "latency_s": 43.65,
+   "ttft_s": 6.49,
+   "prompt_n": 601,
+   "prompt_tps": 92.7,
+   "gen_n": 40,
+   "gen_tps": 1.05
+  },
+  "cpu_util_pct": 99.4
+ },
+ "best_threads": 2,
+ "warm_load_s": 20.7,
+ "W1_decision_1500in_40out": {
+  "latency_s": 13.06,
+  "ttft_s": 8.76,
+  "prompt_n": 1501,
+  "prompt_tps": 171.5,
+  "gen_n": 40,
+  "gen_tps": 9.07
+ },
+ "W2_dialogue_1500in_150out": {
+  "latency_s": 50.07,
+  "ttft_s": 11.54,
+  "prompt_n": 1501,
+  "prompt_tps": 130.3,
+  "gen_n": 150,
+  "gen_tps": 3.87
+ },
+ "W4_cached_prefix_1200_plus_300in_40out": {
+  "latency_s": 6.32,
+  "ttft_s": 1.49,
+  "prompt_n": 247,
+  "prompt_tps": 167.5,
+  "gen_n": 40,
+  "gen_tps": 8.08
+ },
+ "concurrency_1": {
+  "requests": 1,
+  "wall_s": 8.1,
+  "cpu_util_pct": 87.9,
+  "total_gen_tokens_per_s_wall": 4.96,
+  "requests_per_min": 7.44,
+  "latency_s": [
+   8.06
+  ],
+  "ttft_s": [
+   2.93
+  ]
+ },
+ "cognitive": {
+  "scores": {
+   "decision": {
+    "correct": 5,
+    "n": 12
+   },
+   "memory_answerable": {
+    "correct": 0,
+    "n": 10
+   },
+   "memory_source": {
+    "correct": 1,
+    "n": 10
+   },
+   "memory_unanswerable": {
+    "correct": 5,
+    "n": 10
+   },
+   "plan": {
+    "correct": 7,
+    "n": 8
+   }
+  },
+  "invalid_json": 17,
+  "latency_s": {
+   "p50": 7.0,
+   "p95": 24.4,
+   "max": 27.9
+  },
+  "cpu_util_pct": 93.6
+ },
+ "rss_peak_single_slot_mb": {
+  "VmHWM": 3647,
+  "VmRSS": 1646
+ },
+ "concurrency_2": {
+  "requests": 2,
+  "wall_s": 18.9,
+  "cpu_util_pct": 95.8,
+  "total_gen_tokens_per_s_wall": 4.24,
+  "requests_per_min": 6.36,
+  "latency_s": [
+   18.75,
+   18.86
+  ],
+  "ttft_s": [
+   7.67,
+   8.16
+  ],
+  "rss_mb": {
+   "VmHWM": 4049,
+   "VmRSS": 3509
+  }
+ },
+ "concurrency_4": {
+  "requests": 4,
+  "wall_s": 26.5,
+  "cpu_util_pct": 92.4,
+  "total_gen_tokens_per_s_wall": 6.03,
+  "requests_per_min": 9.04,
+  "latency_s": [
+   26.29,
+   26.29,
+   26.52,
+   26.54
+  ],
+  "ttft_s": [
+   15.55,
+   15.57,
+   17.05,
+   17.07
+  ],
+  "rss_mb": {
+   "VmHWM": 4491,
+   "VmRSS": 2393
+  }
+ },
+ "finished": "2026-11-30T18:03:25+0530"
+}
