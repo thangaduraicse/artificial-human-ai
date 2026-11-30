@@ -25,7 +25,7 @@ Every dataset, corpus, model file and task set the project uses is recorded here
 
 | ID | Name and version | Kind | Source | Licence | Checksum recorded | Sensitive | Location | Used by |
 |---|---|---|---|---|---|---|---|---|
-| DS-001 | Qwen3-4B, Q4_K_M quantization | model weights | Qwen (publisher's own repository) | Apache-2.0 | yes, matches publisher | no | not in git (`benchmarks/.work/models/`) | E-01, E-02 |
+| DS-001 | Qwen3-4B, Q4_K_M quantization | model weights | Qwen (publisher's own repository) | Apache-2.0 | yes, matches publisher | no | not in git (`/tmp/models/`; `benchmarks/.work/models` is a link to it) | E-01, E-02 |
 | DS-002 | Qwen3-1.7B, Q8_0 quantization | model weights | Qwen (publisher's own repository) | Apache-2.0 | yes, matches publisher | no | not in git | E-01, E-02 |
 | DS-003 | Granite 4.0 micro, Q4_K_M quantization | model weights | IBM Granite (publisher's own repository) | Apache-2.0 | yes, matches publisher | no | not in git | E-01, E-02 |
 | DS-004 | Gemma 4 E2B, Q4_0 quantization | model weights | converted by the runtime project (ggml-org) | Apache-2.0 | yes, matches publisher | no | not in git | E-01, E-02 |

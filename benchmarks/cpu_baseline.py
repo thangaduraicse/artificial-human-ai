@@ -6,12 +6,17 @@ SBR-010, ATS-015, master section 18.2. Founder decision D6.
 
 Usage: python3 benchmarks/cpu_baseline.py <model.gguf> [more.gguf ...]
 Writes benchmarks/results/<model>.json. Run with the machine otherwise idle.
+
+Model files live in /tmp/models (override with AHAP_MODELS_DIR), not under /home,
+which is short of space. A bare file name is looked up there. /tmp may be cleared
+on reboot: download again into the same folder and verify against MANIFEST.json.
 """
 import hashlib, json, os, random, subprocess, sys, threading, time
 import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SERVER = os.path.join(HERE, ".work/llama.cpp/build/bin/llama-server")
+MODELS_DIR = os.environ.get("AHAP_MODELS_DIR", "/tmp/models")
 PORT = 8177
 URL = f"http://127.0.0.1:{PORT}"
 SEED = 42
@@ -448,6 +453,8 @@ if __name__ == "__main__":
     self_check()
     supp = "--supplement" in sys.argv
     for m in [a for a in sys.argv[1:] if not a.startswith("--")]:
+        if not os.path.exists(m):  # bare name: look in the models folder
+            m = os.path.join(MODELS_DIR, os.path.basename(m))
         try:
             supplement(m) if supp else bench(m)
         except Exception as e:  # keep going so one bad model does not lose the others

@@ -22,6 +22,7 @@ These rules apply to every coding agent. They are kept here once; the root `AGEN
 - Do not alter safety rules, production permissions or shared model weights without founder approval.
 - Record architectural decisions in `docs/decisions/` and update requirement traceability.
 - Never invent test results or research references.
+- **Model files go in `/tmp/models`**, never under `/home` or in the repository. Download there, record publisher, version, licence and checksum in the manifest file kept beside them, and pass that path to `benchmarks/cpu_baseline.py`. `/tmp` may be cleared on reboot; a model downloaded again is verified against the recorded checksum before use.
 - **Author and evaluator stay separate.** Because one tool now does research, implementation and review, whoever implements a change does not sign off its acceptance evidence: evaluation is done in a separate session or by a different person, and gates need the independent human reviewer.
 
 ## Definition of done
