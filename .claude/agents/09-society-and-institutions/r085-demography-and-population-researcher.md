@@ -3,9 +3,6 @@ name: r085-demography-and-population-researcher
 description: "R085 Demography and Population Researcher. Advise on population structure and growth controls for the simulated population. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R085
-division: "D09 Society and Institutions"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R085 — Demography and Population Researcher

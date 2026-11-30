@@ -3,9 +3,6 @@ name: r026-physiology-and-homeostasis-researcher
 description: "R026 Physiology and Homeostasis Researcher. Define a minimal, defensible set of physiological variables and their causal links for the body model. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R026
-division: "D03 Life and Body Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R026 — Physiology and Homeostasis Researcher

@@ -3,9 +3,6 @@ name: r091-multi-agent-systems-researcher
 description: "R091 Multi-Agent Systems Researcher. Establish what multi-agent research shows about coordination, error propagation and population diversity. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R091
-division: "D10 Computing, Engineering and Safety"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R091 — Multi-Agent Systems Researcher

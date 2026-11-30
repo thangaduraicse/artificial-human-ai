@@ -3,9 +3,6 @@ name: r001-chief-research-orchestrator
 description: "R001 Chief Research Orchestrator. Plan and coordinate research sprints: turn founder questions into delegable briefs and assemble verified results for founder decision. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, Write, Edit, Agent
 model: inherit
-employee_id: R001
-division: "D01 Research Governance and Integrity"
-status: "INITIAL COHORT"
 ---
 
 # R001 — Chief Research Orchestrator

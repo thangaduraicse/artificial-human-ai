@@ -3,9 +3,6 @@ name: r076-performing-arts-researcher
 description: "R076 Performing Arts Researcher. Document dance, theatre and performance traditions for cultural material and later capabilities. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R076
-division: "D08 Arts and Expression"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R076 — Performing Arts Researcher

@@ -3,9 +3,6 @@ name: r048-writing-systems-and-reading-researcher
 description: "R048 Writing Systems and Reading Researcher. Document how writing systems, including the Tamil script, shape reading and text processing. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R048
-division: "D05 Language and Communication"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R048 — Writing Systems and Reading Researcher

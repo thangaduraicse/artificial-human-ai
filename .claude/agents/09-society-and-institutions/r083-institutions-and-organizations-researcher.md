@@ -3,9 +3,6 @@ name: r083-institutions-and-organizations-researcher
 description: "R083 Institutions and Organizations Researcher. Explain how organizations coordinate work so collaboration features rest on evidence. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R083
-division: "D09 Society and Institutions"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R083 — Institutions and Organizations Researcher

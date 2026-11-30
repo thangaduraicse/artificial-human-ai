@@ -3,9 +3,6 @@ name: r064-kinship-and-family-systems-researcher
 description: "R064 Kinship and Family Systems Researcher. Document the range of family and kinship structures so family models are configurable and not assumed. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R064
-division: "D07 History, Culture and Belief"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R064 — Kinship and Family Systems Researcher

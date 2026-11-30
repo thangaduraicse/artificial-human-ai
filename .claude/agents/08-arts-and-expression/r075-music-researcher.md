@@ -3,9 +3,6 @@ name: r075-music-researcher
 description: "R075 Music Researcher. Provide knowledge of music, rhythm and musical traditions for later capabilities. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R075
-division: "D08 Arts and Expression"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R075 — Music Researcher

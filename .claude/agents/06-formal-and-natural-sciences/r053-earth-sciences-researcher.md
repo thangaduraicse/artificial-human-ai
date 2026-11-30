@@ -3,9 +3,6 @@ name: r053-earth-sciences-researcher
 description: "R053 Earth Sciences Researcher. Advise on abstract representation of terrain, water and natural hazards as simulated events. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R053
-division: "D06 Formal and Natural Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R053 — Earth Sciences Researcher

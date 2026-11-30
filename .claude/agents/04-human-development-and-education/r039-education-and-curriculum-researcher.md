@@ -3,9 +3,6 @@ name: r039-education-and-curriculum-researcher
 description: "R039 Education and Curriculum Researcher. Design evidence-based curricula and learning sequences whose claims are verified against authoritative sources. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R039
-division: "D04 Human Development and Education"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R039 — Education and Curriculum Researcher

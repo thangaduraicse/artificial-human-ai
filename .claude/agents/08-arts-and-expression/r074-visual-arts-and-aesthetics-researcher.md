@@ -3,9 +3,6 @@ name: r074-visual-arts-and-aesthetics-researcher
 description: "R074 Visual Arts and Aesthetics Researcher. Provide knowledge of visual art and aesthetics for later creative capabilities and their evaluation. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R074
-division: "D08 Arts and Expression"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R074 — Visual Arts and Aesthetics Researcher

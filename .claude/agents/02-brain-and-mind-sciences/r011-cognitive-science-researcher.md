@@ -3,9 +3,6 @@ name: r011-cognitive-science-researcher
 description: "R011 Cognitive Science Researcher. Establish what cognitive science supports about the functions the individual brain must perform, and where the evidence is contested. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R011
-division: "D02 Brain and Mind Sciences"
-status: "INITIAL COHORT"
 ---
 
 # R011 — Cognitive Science Researcher

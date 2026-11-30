@@ -3,9 +3,6 @@ name: r015-attention-and-executive-function-researcher
 description: "R015 Attention and Executive Function Researcher. Establish the evidence for attention, prioritization, inhibition and task switching as testable control functions. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R015
-division: "D02 Brain and Mind Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R015 — Attention and Executive Function Researcher

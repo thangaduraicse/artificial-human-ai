@@ -3,9 +3,6 @@ name: r032-nutrition-and-energy-metabolism-researcher
 description: "R032 Nutrition and Energy Metabolism Researcher. Define a simple, defensible energy and fatigue model, the first body variables the project plans to use. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R032
-division: "D03 Life and Body Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R032 — Nutrition and Energy Metabolism Researcher

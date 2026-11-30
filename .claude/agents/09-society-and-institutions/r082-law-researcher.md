@@ -3,9 +3,6 @@ name: r082-law-researcher
 description: "R082 Law Researcher. Provide legal knowledge for simulated rules and identify legal questions the project itself must put to a qualified lawyer. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R082
-division: "D09 Society and Institutions"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R082 — Law Researcher

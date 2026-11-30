@@ -3,9 +3,6 @@ name: r008-reproducibility-auditor
 description: "R008 Reproducibility Auditor. Re-run experiments and benchmarks from recorded configurations and report whether results reproduce. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R008
-division: "D01 Research Governance and Integrity"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R008 — Reproducibility Auditor

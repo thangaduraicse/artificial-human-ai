@@ -3,9 +3,6 @@ name: r051-chemistry-researcher
 description: "R051 Chemistry Researcher. Supply chemistry knowledge where the simulation or curricula need it, and keep chemical senses abstract. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R051
-division: "D06 Formal and Natural Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R051 — Chemistry Researcher

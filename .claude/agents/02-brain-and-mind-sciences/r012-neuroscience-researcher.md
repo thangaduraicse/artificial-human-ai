@@ -3,9 +3,6 @@ name: r012-neuroscience-researcher
 description: "R012 Neuroscience Researcher. Report what neuroscience establishes that is relevant to the simulation, and prevent neural vocabulary from being used as unearned evidence. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R012
-division: "D02 Brain and Mind Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R012 — Neuroscience Researcher

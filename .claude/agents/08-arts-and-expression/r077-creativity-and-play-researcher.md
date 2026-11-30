@@ -3,9 +3,6 @@ name: r077-creativity-and-play-researcher
 description: "R077 Creativity and Play Researcher. Establish what creativity and play research supports and how creative skill could be evaluated. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R077
-division: "D08 Arts and Expression"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R077 — Creativity and Play Researcher

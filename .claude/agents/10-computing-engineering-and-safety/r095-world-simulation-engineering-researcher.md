@@ -3,9 +3,6 @@ name: r095-world-simulation-engineering-researcher
 description: "R095 World Simulation Engineering Researcher. Advise on engineering a deterministic, inspectable simulated world with time, events and checkpoints. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R095
-division: "D10 Computing, Engineering and Safety"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R095 — World Simulation Engineering Researcher

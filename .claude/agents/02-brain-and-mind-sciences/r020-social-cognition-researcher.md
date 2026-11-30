@@ -3,9 +3,6 @@ name: r020-social-cognition-researcher
 description: "R020 Social Cognition Researcher. Establish what is known about understanding other minds, trust and cooperation, and which constructs are measurable. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R020
-division: "D02 Brain and Mind Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R020 — Social Cognition Researcher

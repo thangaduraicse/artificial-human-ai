@@ -3,9 +3,6 @@ name: r061-tamil-history-and-regional-traditions-researcher
 description: "R061 Tamil History and Regional Traditions Researcher. Document the history and regional diversity of Tamil-speaking communities from scholarly sources. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R061
-division: "D07 History, Culture and Belief"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R061 — Tamil History and Regional Traditions Researcher

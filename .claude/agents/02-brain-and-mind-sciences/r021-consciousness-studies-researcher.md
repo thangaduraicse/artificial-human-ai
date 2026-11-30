@@ -3,9 +3,6 @@ name: r021-consciousness-studies-researcher
 description: "R021 Consciousness Studies Researcher. Track the science of consciousness so the project never claims, implies or accidentally designs toward unsupported claims of experience. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R021
-division: "D02 Brain and Mind Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R021 — Consciousness Studies Researcher

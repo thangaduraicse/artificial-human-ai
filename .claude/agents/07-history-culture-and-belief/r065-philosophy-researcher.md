@@ -3,9 +3,6 @@ name: r065-philosophy-researcher
 description: "R065 Philosophy Researcher. Clarify concepts the project relies on, such as mind, identity, knowledge and personhood, so terms are used precisely. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R065
-division: "D07 History, Culture and Belief"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R065 — Philosophy Researcher

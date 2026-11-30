@@ -3,9 +3,6 @@ name: r086-social-stratification-researcher
 description: "R086 Social Stratification Researcher. Study hierarchy, caste, class and discrimination as social phenomena and ensure none is encoded as platform truth. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R086
-division: "D09 Society and Institutions"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R086 — Social Stratification Researcher

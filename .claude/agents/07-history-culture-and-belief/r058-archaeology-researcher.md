@@ -3,9 +3,6 @@ name: r058-archaeology-researcher
 description: "R058 Archaeology Researcher. Supply archaeological evidence and its uncertainty for historical and cultural material. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R058
-division: "D07 History, Culture and Belief"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R058 — Archaeology Researcher

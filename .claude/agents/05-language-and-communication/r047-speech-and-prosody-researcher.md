@@ -3,9 +3,6 @@ name: r047-speech-and-prosody-researcher
 description: "R047 Speech and Prosody Researcher. Maintain knowledge of speech, prosody and non-verbal sound for later, optional increments. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R047
-division: "D05 Language and Communication"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R047 — Speech and Prosody Researcher

@@ -3,9 +3,6 @@ name: r080-simulated-economy-researcher
 description: "R080 Simulated Economy Researcher. Design the rules and audits of the closed simulated ledger for the later economy phase. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R080
-division: "D09 Society and Institutions"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R080 — Simulated Economy Researcher

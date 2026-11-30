@@ -3,9 +3,6 @@ name: r045-multilingualism-and-translation-researcher
 description: "R045 Multilingualism and Translation Researcher. Establish how multilingual use and translation should be tested, with Tamil and English first. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R045
-division: "D05 Language and Communication"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R045 — Multilingualism and Translation Researcher

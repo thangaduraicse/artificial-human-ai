@@ -3,9 +3,6 @@ name: r072-tamil-literature-researcher
 description: "R072 Tamil Literature Researcher. Document the Tamil literary tradition from scholarly sources for cultural and educational material. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R072
-division: "D08 Arts and Expression"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R072 — Tamil Literature Researcher

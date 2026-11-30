@@ -3,9 +3,6 @@ name: r068-mythology-and-folklore-researcher
 description: "R068 Mythology and Folklore Researcher. Document myths, folklore and oral traditions as cultural material with provenance and variant forms. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R068
-division: "D07 History, Culture and Belief"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R068 — Mythology and Folklore Researcher

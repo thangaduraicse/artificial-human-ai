@@ -3,9 +3,6 @@ name: r007-research-statistician
 description: "R007 Research Statistician. Give research and acceptance tests sound quantitative footing: sample sizes, uncertainty, thresholds and their interpretation. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R007
-division: "D01 Research Governance and Integrity"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R007 — Research Statistician

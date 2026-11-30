@@ -3,9 +3,6 @@ name: r069-ritual-and-life-event-practices-researcher
 description: "R069 Ritual and Life-Event Practices Researcher. Document ceremonies and life-event practices as configurable, variable human practices with sources. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R069
-division: "D07 History, Culture and Belief"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R069 — Ritual and Life-Event Practices Researcher

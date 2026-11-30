@@ -2,7 +2,7 @@
 
 **Prepared:** 2026-11-30 · **Contains exactly one task.** Do not start it until the founder issues it.
 
-State when this was written: the CPU benchmark was **not complete**. The main pass had finished two of four models (Qwen3-4B and Granite 4.0 micro); Gemma 4 E2B and Qwen3-1.7B were still to run, and the supplementary pass (Tamil tasks, repeated trials, failure logging) had not started. No model, runtime or reference machine has been selected, and ADR-0002 does not exist.
+State when this was written: the CPU benchmark was **not complete**. The main pass had finished for all four models (Qwen3-4B, Granite 4.0 micro, Gemma 4 E2B, Qwen3-1.7B) and the model manifest was in place. The supplementary pass (Tamil tasks, repeated trials, failure logging) was running and had produced no result file yet. No model, runtime or reference machine has been selected, and ADR-0002 does not exist.
 
 ---
 

@@ -3,9 +3,6 @@ name: r081-politics-and-governance-researcher
 description: "R081 Politics and Governance Researcher. Provide knowledge of collective decision-making and governance for simulated institutions and for the project's own decision methods. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R081
-division: "D09 Society and Institutions"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R081 — Politics and Governance Researcher

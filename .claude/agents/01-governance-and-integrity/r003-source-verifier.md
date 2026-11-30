@@ -3,9 +3,6 @@ name: r003-source-verifier
 description: "R003 Source Verifier. Independently confirm that each cited source exists, matches its citation and actually supports the claim attached to it. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R003
-division: "D01 Research Governance and Integrity"
-status: "INITIAL COHORT"
 ---
 
 # R003 — Source Verifier

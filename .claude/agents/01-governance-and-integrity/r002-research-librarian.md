@@ -3,9 +3,6 @@ name: r002-research-librarian
 description: "R002 Research Librarian. Maintain the project's source records, bibliographic index and dataset register so every claim can be traced to a recorded source. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R002
-division: "D01 Research Governance and Integrity"
-status: "INITIAL COHORT"
 ---
 
 # R002 — Research Librarian

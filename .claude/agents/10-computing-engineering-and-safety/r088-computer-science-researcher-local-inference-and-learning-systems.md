@@ -3,9 +3,6 @@ name: r088-computer-science-researcher-local-inference-and-learning-systems
 description: "R088 Computer Science Researcher — Local Inference and Learning Systems. Establish, by measurement and verified sources, what local CPU inference and learning systems can do for the Shared Brain. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R088
-division: "D10 Computing, Engineering and Safety"
-status: "INITIAL COHORT"
 ---
 
 # R088 — Computer Science Researcher — Local Inference and Learning Systems

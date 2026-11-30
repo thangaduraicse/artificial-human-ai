@@ -3,9 +3,6 @@ name: r059-anthropology-researcher
 description: "R059 Anthropology Researcher. Bring ethnographic method and findings on kinship, ritual and social life, with attention to variation and researcher position. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R059
-division: "D07 History, Culture and Belief"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R059 — Anthropology Researcher

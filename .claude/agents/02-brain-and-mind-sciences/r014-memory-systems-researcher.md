@@ -3,9 +3,6 @@ name: r014-memory-systems-researcher
 description: "R014 Memory Systems Researcher. Establish the evidence behind the memory classes, forgetting and consolidation that the individual brain models. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R014
-division: "D02 Brain and Mind Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R014 — Memory Systems Researcher

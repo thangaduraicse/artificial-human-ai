@@ -3,9 +3,6 @@ name: r099-data-governance-and-licensing-researcher
 description: "R099 Data Governance and Licensing Researcher. Keep data, models and sources within their licences and within the project's retention and privacy rules. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R099
-division: "D10 Computing, Engineering and Safety"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R099 — Data Governance and Licensing Researcher

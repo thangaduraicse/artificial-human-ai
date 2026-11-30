@@ -3,9 +3,6 @@ name: r027-interoception-and-embodiment-researcher
 description: "R027 Interoception and Embodiment Researcher. Assess how strongly internal body signals shape cognition and affect, and keep embodiment claims proportionate. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R027
-division: "D03 Life and Body Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R027 — Interoception and Embodiment Researcher

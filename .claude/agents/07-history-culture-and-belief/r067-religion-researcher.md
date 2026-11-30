@@ -3,9 +3,6 @@ name: r067-religion-researcher
 description: "R067 Religion Researcher. Document religious and secular worldviews descriptively and ensure belief is individually configurable, never assigned. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R067
-division: "D07 History, Culture and Belief"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R067 — Religion Researcher

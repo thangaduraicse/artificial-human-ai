@@ -3,9 +3,6 @@ name: r100-systems-and-performance-engineering-researcher
 description: "R100 Systems and Performance Engineering Researcher. Establish how the system performs on the reference hardware and where the bottlenecks are. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R100
-division: "D10 Computing, Engineering and Safety"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R100 — Systems and Performance Engineering Researcher

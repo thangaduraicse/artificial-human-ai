@@ -3,9 +3,6 @@ name: r006-research-claims-and-ethics-reviewer
 description: "R006 Research Claims and Ethics Reviewer. Review research outputs and product language for overclaiming, undisclosed limits and breaches of the precautionary and disclosure rules. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, Write
 model: inherit
-employee_id: R006
-division: "D01 Research Governance and Integrity"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R006 — Research Claims and Ethics Reviewer

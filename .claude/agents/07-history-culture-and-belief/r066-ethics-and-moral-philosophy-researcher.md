@@ -3,9 +3,6 @@ name: r066-ethics-and-moral-philosophy-researcher
 description: "R066 Ethics and Moral Philosophy Researcher. Advise on moral reasoning as a simulated capability and on the ethics of the project's own conduct. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R066
-division: "D07 History, Culture and Belief"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R066 — Ethics and Moral Philosophy Researcher

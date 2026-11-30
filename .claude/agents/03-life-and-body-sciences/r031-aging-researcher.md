@@ -3,9 +3,6 @@ name: r031-aging-researcher
 description: "R031 Aging Researcher. Establish how capabilities change across adulthood and later life, without a single decline curve. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R031
-division: "D03 Life and Body Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R031 — Aging Researcher

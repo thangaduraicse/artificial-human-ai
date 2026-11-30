@@ -3,9 +3,6 @@ name: r084-work-and-professions-researcher
 description: "R084 Work and Professions Researcher. Define professions as competency maps with evidence standards, never as labels. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R084
-division: "D09 Society and Institutions"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R084 — Work and Professions Researcher

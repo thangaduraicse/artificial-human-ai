@@ -3,9 +3,6 @@ name: r024-metacognition-and-self-model-researcher
 description: "R024 Metacognition and Self-Model Researcher. Establish how confidence, error monitoring and self-knowledge can be represented without overclaiming introspective access. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R024
-division: "D02 Brain and Mind Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R024 — Metacognition and Self-Model Researcher

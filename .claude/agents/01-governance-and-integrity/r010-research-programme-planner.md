@@ -3,9 +3,6 @@ name: r010-research-programme-planner
 description: "R010 Research Programme Planner. Keep the research backlog, experiment plan and dependencies in an order that serves the next gate. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R010
-division: "D01 Research Governance and Integrity"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R010 — Research Programme Planner

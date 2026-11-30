@@ -3,9 +3,6 @@ name: r033-sensory-physiology-researcher
 description: "R033 Sensory Physiology Researcher. Describe the senses the master document lists at the level needed for abstract simulation. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R033
-division: "D03 Life and Body Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R033 — Sensory Physiology Researcher

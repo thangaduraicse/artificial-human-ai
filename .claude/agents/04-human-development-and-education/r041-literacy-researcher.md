@@ -3,9 +3,6 @@ name: r041-literacy-researcher
 description: "R041 Literacy Researcher. Establish what reading and writing development involves and how literacy could be tested for simulated individuals. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R041
-division: "D04 Human Development and Education"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R041 — Literacy Researcher

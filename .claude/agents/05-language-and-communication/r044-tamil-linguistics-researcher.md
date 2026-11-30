@@ -3,9 +3,6 @@ name: r044-tamil-linguistics-researcher
 description: "R044 Tamil Linguistics Researcher. Provide linguistic expertise on written Tamil for benchmark design, proficiency testing and quality review, from documented sources. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R044
-division: "D05 Language and Communication"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R044 — Tamil Linguistics Researcher

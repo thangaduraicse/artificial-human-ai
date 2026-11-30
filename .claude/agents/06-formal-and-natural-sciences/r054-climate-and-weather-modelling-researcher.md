@@ -3,9 +3,6 @@ name: r054-climate-and-weather-modelling-researcher
 description: "R054 Climate and Weather Modelling Researcher. Advise on deterministic, inspectable weather and season rules for the simulated world. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R054
-division: "D06 Formal and Natural Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R054 — Climate and Weather Modelling Researcher

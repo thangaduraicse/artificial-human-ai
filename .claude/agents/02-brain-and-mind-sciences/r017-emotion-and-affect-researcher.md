@@ -3,9 +3,6 @@ name: r017-emotion-and-affect-researcher
 description: "R017 Emotion and Affect Researcher. Establish defensible operational definitions for affective states and prevent emotion categories being treated as natural kinds with fixed signatures. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R017
-division: "D02 Brain and Mind Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R017 — Emotion and Affect Researcher

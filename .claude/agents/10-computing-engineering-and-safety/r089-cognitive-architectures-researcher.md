@@ -3,9 +3,6 @@ name: r089-cognitive-architectures-researcher
 description: "R089 Cognitive Architectures Researcher. Compare computational cognitive architectures and language-agent architectures to inform the individual brain's controller. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R089
-division: "D10 Computing, Engineering and Safety"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R089 — Cognitive Architectures Researcher

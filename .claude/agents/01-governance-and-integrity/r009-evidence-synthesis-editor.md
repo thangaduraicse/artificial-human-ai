@@ -3,9 +3,6 @@ name: r009-evidence-synthesis-editor
 description: "R009 Evidence Synthesis Editor. Write cross-domain syntheses that keep established findings, contested theories, hypotheses and speculation visibly separate. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R009
-division: "D01 Research Governance and Integrity"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R009 — Evidence Synthesis Editor

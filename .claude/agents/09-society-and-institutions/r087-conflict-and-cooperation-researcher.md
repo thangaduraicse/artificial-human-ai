@@ -3,9 +3,6 @@ name: r087-conflict-and-cooperation-researcher
 description: "R087 Conflict and Cooperation Researcher. Establish what is known about cooperation, conflict, negotiation and repair. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R087
-division: "D09 Society and Institutions"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R087 — Conflict and Cooperation Researcher

@@ -25,6 +25,7 @@ DOMAINS = ("neuroscience cognitive-science psychology biology human-development 
 DOMAIN_SUBDIRS = {"primary-sources", "notes", "verified-evidence", "conflicting-findings", "hypotheses", "synthesis", "files", "downloads"}
 DOMAIN_HEADINGS = ["## Scope", "## Research questions", "## Evidence requirements", "## Relationship to the product", "## Research employees"]
 TOOLS = {"Read", "Grep", "Glob", "Bash", "Edit", "Write", "WebFetch", "WebSearch", "Agent", "Skill", "TodoWrite", "NotebookEdit"}
+AGENT_FIELDS = {"name", "description", "tools", "model"}   # only fields Claude Code documents; custom metadata goes in the body
 COHORT = {"R001", "R002", "R003", "R004", "R011", "R034", "R060", "R088"}
 HISTORICAL = re.compile(r"superseded|formerly|historical|earlier wording|C-08|U-1\b|twice says|three-brain terminology|Does \"three-brain\"", re.I)
 SECRET = re.compile(r"hf_[A-Za-z0-9]{30,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----|ghp_[A-Za-z0-9]{30,}")
@@ -73,9 +74,11 @@ at_used = {}
 for f in current_md:
     for t in re.findall(r"\bAT-[A-Z]+-\d{2}\b", read(f)):
         at_used.setdefault(t, f)
+AT_EXPECTED = 131   # raise deliberately when tests are added
 check("all acceptance-test references resolve; no duplicate test IDs",
       [f"{t} (used in {f}) is not defined" for t, f in sorted(at_used.items()) if t not in at_defs] + [f"{t} defined twice" for t in set(at_defs) if at_defs.count(t) > 1],
       f"{len(set(at_defs))} tests defined")
+check("acceptance-test count is the recorded baseline", [] if len(set(at_defs)) == AT_EXPECTED else [f"{len(set(at_defs))} tests, recorded baseline {AT_EXPECTED}"])
 
 # ---- 5. issue codes
 issue_defs = set(re.findall(r"^(?:### |\| )([CUG]-\d{2})", read(REVIEW), re.M))
@@ -154,10 +157,16 @@ for p in sorted(glob.glob(".claude/agents/**/*.md", recursive=True)):
     fm, body = frontmatter(p)
     if fm is None:
         bad.append(f"{p}: frontmatter does not parse"); continue
-    for k in ("name", "description", "tools", "employee_id", "division", "status"):
+    for k in ("name", "description", "tools"):
         if not fm.get(k):
             bad.append(f"{p}: missing {k}")
-    name, eid = fm.get("name", ""), fm.get("employee_id", "")
+    bad += [f"{p}: unsupported frontmatter field {k}" for k in fm if k not in AGENT_FIELDS]
+    def cell(label):          # employee ID, division and status live in the body table, not in frontmatter
+        m = re.search(r"^\| " + label + r" \| (.+?) \|$", body, re.M)
+        return m.group(1) if m else ""
+    name, eid = fm.get("name", ""), cell("Employee ID")
+    if not re.fullmatch(r"R\d{3}", eid) or not cell("Division"):
+        bad.append(f"{p}: body lacks employee ID or division")
     if ":" in name or name.startswith("-") or len(name) > 256 or not name.startswith(eid.lower() + "-"):
         bad.append(f"{p}: invalid name {name!r}")
     if os.path.basename(p) != name + ".md":
@@ -165,8 +174,8 @@ for p in sorted(glob.glob(".claude/agents/**/*.md", recursive=True)):
     bad += [f"{p}: unknown tool {t}" for t in map(str.strip, fm.get("tools", "").split(",")) if t not in TOOLS]
     bad += [f"{p}: missing section {s}" for s in SECTIONS if s not in body]
     want = "INITIAL COHORT" if eid in COHORT else "DEFINED — NOT IN INITIAL COHORT"
-    if fm.get("status") != want:
-        bad.append(f"{p}: status {fm.get('status')!r}, expected {want!r}")
+    if cell("Status") != want:
+        bad.append(f"{p}: status {cell('Status')!r}, expected {want!r}")
     bad += [f"{p}: cites unknown requirement {i}" for i in set(re.findall(ID, body)) if i not in known_ids and not i.startswith(("ATS-", "AHAP-"))]
     agents.append((eid, name, fm.get("description", ""), p))
 ids = [a[0] for a in agents]
@@ -176,6 +185,7 @@ desc_chars = sum(len(a[2]) for a in agents)
 if desc_chars / 3 > 15000:
     bad.append(f"combined descriptions about {desc_chars // 3} tokens, over the 15,000 warning level")
 bad += [f"{a[3]}: description longer than 300 characters" for a in agents if len(a[2]) > 300]
+bad += [] if len(agents) == 100 else [f"{len(agents)} definition files, expected exactly 100"]
 check("100 unique research-employee definitions with valid frontmatter, names, descriptions, tools and required sections", bad,
       f"{len(agents)} files; combined descriptions {desc_chars} characters, at most about {desc_chars // 3} tokens")
 reg = read(REGISTRY)
@@ -196,6 +206,7 @@ rules = sorted(glob.glob(".claude/rules/**/*.md", recursive=True))
 bad += [f"{r}: empty" for r in rules if len(read(r).strip()) < 100]
 if not rules or not glob.glob(".claude/skills/*/SKILL.md"):
     bad.append("no rules or no skills found")
+bad += [] if len(rules) == 4 and len(glob.glob(".claude/skills/*/SKILL.md")) == 4 else ["expected exactly four rules files and four skills"]
 check("skills and project rules are well formed", bad, f"{len(glob.glob('.claude/skills/*/SKILL.md'))} skills, {len(rules)} rules")
 try:
     s = json.load(open(".claude/settings.json"))
@@ -280,6 +291,7 @@ bad = [f for f in files if not f.startswith("benchmarks/.work") and os.path.gets
 bad += [f"tracked but ignored: {f}" for f in git("ls-files", "-ci", "--exclude-standard").split("\n") if f]
 bad += [f"sensitive-looking tracked file: {f}" for f in git("ls-files").split("\n") if re.search(r"(^|/)\.env($|\.)|\.pem$|\.key$|credential|secret", f, re.I) and not f.endswith(".example")]
 check("no secrets in tracked or trackable files", bad)
+check("no model binaries or other large files are tracked", [f for f in git("ls-files").split("\n") if f and (f.lower().endswith((".gguf", ".safetensors", ".onnx", ".bin", ".pt", ".pth", ".ckpt")) or os.path.getsize(f) > 5_000_000)])
 check("benchmark harness and raw results are in place", [p for p in ("benchmarks/cpu_baseline.py", "benchmarks/results") if not os.path.exists(p)],
       f"{len(glob.glob('benchmarks/results/*.json'))} raw result files")
 

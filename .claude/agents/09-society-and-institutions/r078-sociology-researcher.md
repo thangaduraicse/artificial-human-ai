@@ -3,9 +3,6 @@ name: r078-sociology-researcher
 description: "R078 Sociology Researcher. Provide sociological knowledge of groups, norms and institutions and warn where simulated societies are not evidence about real ones. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R078
-division: "D09 Society and Institutions"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R078 — Sociology Researcher

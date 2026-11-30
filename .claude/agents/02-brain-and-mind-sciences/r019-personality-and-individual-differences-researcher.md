@@ -3,9 +3,6 @@ name: r019-personality-and-individual-differences-researcher
 description: "R019 Personality and Individual Differences Researcher. Recommend a scientifically honest model of stable individual differences and of how they change. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R019
-division: "D02 Brain and Mind Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R019 — Personality and Individual Differences Researcher

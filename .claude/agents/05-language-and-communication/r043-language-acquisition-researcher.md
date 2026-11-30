@@ -3,9 +3,6 @@ name: r043-language-acquisition-researcher
 description: "R043 Language Acquisition Researcher. Report what is known about how humans acquire language and what a system built on a pretrained model can and cannot claim. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R043
-division: "D05 Language and Communication"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R043 — Language Acquisition Researcher

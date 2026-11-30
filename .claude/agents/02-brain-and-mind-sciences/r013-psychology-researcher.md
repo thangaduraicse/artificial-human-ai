@@ -3,9 +3,6 @@ name: r013-psychology-researcher
 description: "R013 Psychology Researcher. Supply well-replicated psychological findings for the simulation and screen out effects that failed replication. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R013
-division: "D02 Brain and Mind Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R013 — Psychology Researcher

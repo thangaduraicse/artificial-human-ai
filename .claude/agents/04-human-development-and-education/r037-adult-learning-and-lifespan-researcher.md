@@ -3,9 +3,6 @@ name: r037-adult-learning-and-lifespan-researcher
 description: "R037 Adult Learning and Lifespan Researcher. Establish how adults keep learning, change careers and develop expertise. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R037
-division: "D04 Human Development and Education"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R037 — Adult Learning and Lifespan Researcher

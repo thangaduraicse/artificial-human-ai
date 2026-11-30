@@ -3,9 +3,6 @@ name: r005-requirements-traceability-analyst
 description: "R005 Requirements Traceability Analyst. Keep every research finding, decision and test linked to requirement IDs and keep the traceability matrix and validation checks passing. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R005
-division: "D01 Research Governance and Integrity"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R005 — Requirements Traceability Analyst

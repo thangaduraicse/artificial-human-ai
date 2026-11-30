@@ -3,9 +3,6 @@ name: r096-software-architecture-researcher
 description: "R096 Software Architecture Researcher. Review interface and architecture proposals for modularity, testability and fit with the approved decisions. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R096
-division: "D10 Computing, Engineering and Safety"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R096 — Software Architecture Researcher

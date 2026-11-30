@@ -3,9 +3,6 @@ name: r023-judgement-and-decision-making-researcher
 description: "R023 Judgement and Decision-Making Researcher. Establish how people actually decide under uncertainty so simulated decisions are neither idealized nor arbitrarily biased. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R023
-division: "D02 Brain and Mind Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R023 — Judgement and Decision-Making Researcher

@@ -146,7 +146,7 @@ Tooling: `tools/validate_repo.py`.
 
 ## 3. Inventory of the 100 AI research employees
 
-Each employee is defined by its own file with YAML frontmatter (`name`, `description`, `tools`, `model`, plus `employee_id`, `division`, `status`) and an individual body with mission, responsibilities, research questions, methodology, evidence and citation requirements, deliverables, tool permissions, reporting and collaboration, evaluation criteria and escalation conditions.
+Each employee is defined by its own file with YAML frontmatter limited to the fields Claude Code documents (`name`, `description`, `tools`, `model`) and an individual body that opens with a table giving employee ID, division, status, home and reporting line, followed by with mission, responsibilities, research questions, methodology, evidence and citation requirements, deliverables, tool permissions, reporting and collaboration, evaluation criteria and escalation conditions.
 
 **No roster or division list was supplied.** The ten divisions and one hundred roles were drafted by the architect to cover the 31 approved domains and are open to founder amendment.
 
@@ -278,7 +278,7 @@ Method: a one-turn non-interactive session of Claude Code 2.1.332 was started in
 | Employee definitions discovered | **100 of 100**, all names unique, found recursively in ten division subfolders |
 | Project skills discovered | 4 of 4 (`verify-source`, `research-note`, `domain-synthesis`, `traceability-check`) |
 | Combined description size | 20507 characters, at most about 6835 tokens — under the 15,000-token warning level; no size warning appeared in the debug log |
-| Unrecognized-field notices | 300, all for the three custom fields `employee_id`, `division`, `status`. The documentation states unrecognized fields are ignored without error. They can be moved into the body if the notices are unwanted |
+| Unrecognized-field notices | **0** for this project's agent files. Employee ID, division and status were moved from frontmatter into each definition's body, and discovery was re-run: still 100 of 100. (279 notices in the log concern agents installed at user level, outside this repository) |
 | Instruction files loaded | **Not verified.** The test session was not logged in, so it produced no answer, and its start-up report does not list instruction files. To confirm, run `/memory` in an interactive session: it should list `CLAUDE.md` and the four files in `.claude/rules/` |
 
 Documentation facts relied on (checked against the official pages on 2026-11-30): agent folders are scanned recursively and the subfolder does not affect an agent's name; `name` and `description` are the only required fields; rules in `.claude/rules/` load at start with the same priority as project instructions.
@@ -312,6 +312,7 @@ PASS  every master requirement ID has exactly one traceability row  [708 master 
 PASS  every founder-decision requirement has exactly one traceability row, numbered without gaps  [37 FDR IDs]
 PASS  no duplicate or unknown rows in the traceability matrix
 PASS  all acceptance-test references resolve; no duplicate test IDs  [131 tests defined]
+PASS  acceptance-test count is the recorded baseline
 PASS  all issue references (C-, U-, G-) resolve  [46 issues defined]
 PASS  all ADR references resolve; no blocked ADR has been created  [4 ADR files; not yet due: ADR-0002, ADR-0003, ADR-0004, ADR-0008]
 PASS  all documentation paths and relative Markdown links resolve from the repository root  [pending by decision: ADR-0002-shared-brain-model-and-runtime.md, CPU_BASELINE_REPORT.md, models_manifest.json]
@@ -332,9 +333,10 @@ PASS  privacy, security and safety requirements each have an acceptance test; ha
 PASS  provisional thresholds are still marked provisional  [19 markers]
 PASS  no orphaned documents
 PASS  no secrets in tracked or trackable files
+PASS  no model binaries or other large files are tracked
 PASS  benchmark harness and raw results are in place  [5 raw result files]
 
-25 of 25 checks passed
+27 of 27 checks passed
 ```
 
 What the validator does not prove: that any test in the acceptance-test document passes (none has been implemented); that the content of any research document is correct; or that Claude Code loads the instruction files.
@@ -345,11 +347,11 @@ What the validator does not prove: that any test in the acceptance-test document
 - `.claude/settings.json` denies reading of environment files, key files, `secrets/`, `data/`, and held-out evaluation folders, and denies editing of `docs/archive/`. Read-deny rules are best-effort for shell commands, so they are a second line of defence, not a guarantee.
 - Research employees without a need for it have no shell. None has permission to commit, push or change safety policy.
 - Copyrighted research downloads are excluded by scoped ignore rules.
-- Residual: the custom frontmatter fields rely on documented tolerance of unknown keys; the ten divisions and the roster have not been reviewed by the founder; nothing here has been reviewed by an independent human.
+- Residual: the ten divisions and the roster have not been reviewed by the founder; nothing here has been reviewed by an independent human.
 
 ## 9. Benchmark status (not a result)
 
-The benchmark was running throughout and was not moved, overwritten or interrupted. Raw result files present: Qwen3-4B-Q4_K_M.gguf.json, gemma-4-E2B-it-Q4_0.gguf.json, granite-4.0-micro-Q4_K_M.gguf.json. The main pass covers four models; the supplementary pass (Tamil tasks, repeated trials, failure logging) follows it. **No conclusion has been drawn and no model has been selected.**
+The benchmark was not moved, overwritten or regenerated. The main pass finished for all four models; its raw results and the model download manifest are in `benchmarks/results/`. The supplementary pass (Tamil tasks, repeated trials, item-level failure logging) is running. One process was stopped during this work: a wait loop written by the architect that could never finish, which was replaced by starting the supplementary pass directly; no benchmark run was interrupted and no result was lost. **No conclusion has been drawn and no model or reference hardware has been selected.**
 
 ## 10. Remaining blockers
 
@@ -366,3 +368,13 @@ The benchmark was running throughout and was not moved, overwritten or interrupt
 ## 11. Recommended next research tasks
 
 The single next task is in `docs/planning/NEXT_EXECUTION_PROMPT.md`. After it: the learning-headroom check (E-06); a fluent-speaker review of the Tamil benchmark items; the first research sprint by the initial cohort on the sources that ADRs rely on but that were verified only at abstract or metadata level.
+
+## 12. Instructions that conflict with later founder decisions
+
+The founder's approval document received after the first three commits repeats the original approval and differs from later, specific decisions on three points. The later decisions were left in force and nothing was reversed; each needs the founder's confirmation.
+
+| Point in the approval | Later decision in force | State of the repository |
+|---|---|---|
+| CLAUDE.md is to import the Codex instruction file | RO-13: the whole project is done with Claude Code; that file was removed and its rules kept in `.claude/rules/engineering.md` | No such file; no import |
+| Restore the archived v0.1 line to its original wording | RO-14: the current ADR-0001 file name is used everywhere, including that line | Archive line carries the current name |
+| Do not commit | The founder later asked for commits with a specific author | Three local commits exist; the changes made after them are uncommitted |

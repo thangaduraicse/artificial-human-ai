@@ -3,9 +3,6 @@ name: r040-assessment-and-psychometrics-researcher
 description: "R040 Assessment and Psychometrics Researcher. Design assessments that measure skill rather than recall, with defensible reliability. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R040
-division: "D04 Human Development and Education"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R040 — Assessment and Psychometrics Researcher

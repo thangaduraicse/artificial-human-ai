@@ -3,9 +3,6 @@ name: r052-geography-researcher
 description: "R052 Geography Researcher. Advise on designing a small, bounded, fictional locality inspired by Tamil Nadu without misrepresenting real places. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R052
-division: "D06 Formal and Natural Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R052 — Geography Researcher

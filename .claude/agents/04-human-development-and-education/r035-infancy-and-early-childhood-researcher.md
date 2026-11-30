@@ -3,9 +3,6 @@ name: r035-infancy-and-early-childhood-researcher
 description: "R035 Infancy and Early Childhood Researcher. Summarize early development evidence relevant to the infant-like and toddler-like stages. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R035
-division: "D04 Human Development and Education"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R035 — Infancy and Early Childhood Researcher

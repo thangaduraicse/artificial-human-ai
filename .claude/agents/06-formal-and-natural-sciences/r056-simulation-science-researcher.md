@@ -3,9 +3,6 @@ name: r056-simulation-science-researcher
 description: "R056 Simulation Science Researcher. Establish sound practice for agent-based simulation: validation, determinism and what such simulations can show. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R056
-division: "D06 Formal and Natural Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R056 — Simulation Science Researcher

@@ -3,9 +3,6 @@ name: r025-biology-researcher
 description: "R025 Biology Researcher. Provide the general biological grounding for body, life-cycle and inheritance models and mark where analogy ends. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R025
-division: "D03 Life and Body Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R025 — Biology Researcher

@@ -3,9 +3,6 @@ name: r070-cultural-evolution-researcher
 description: "R070 Cultural Evolution Researcher. Explain how culture is transmitted, accumulates and changes, to inform shared-knowledge and generational design. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R070
-division: "D07 History, Culture and Belief"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R070 — Cultural Evolution Researcher

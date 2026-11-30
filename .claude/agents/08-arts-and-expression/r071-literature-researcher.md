@@ -3,9 +3,6 @@ name: r071-literature-researcher
 description: "R071 Literature Researcher. Provide literary knowledge and analytic method for creative-writing evaluation and cultural material. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R071
-division: "D08 Arts and Expression"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R071 — Literature Researcher

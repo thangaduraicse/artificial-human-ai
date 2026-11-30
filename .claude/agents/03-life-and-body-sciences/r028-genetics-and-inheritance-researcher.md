@@ -3,9 +3,6 @@ name: r028-genetics-and-inheritance-researcher
 description: "R028 Genetics and Inheritance Researcher. Ground the inheritance model in what behaviour genetics shows and keep it clear that the model is computational. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R028
-division: "D03 Life and Body Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R028 — Genetics and Inheritance Researcher

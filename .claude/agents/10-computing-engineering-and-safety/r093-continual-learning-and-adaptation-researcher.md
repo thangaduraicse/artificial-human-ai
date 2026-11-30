@@ -3,9 +3,6 @@ name: r093-continual-learning-and-adaptation-researcher
 description: "R093 Continual Learning and Adaptation Researcher. Establish how an individual can durably learn: by stored experience, procedures or trainable parameters. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R093
-division: "D10 Computing, Engineering and Safety"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R093 — Continual Learning and Adaptation Researcher

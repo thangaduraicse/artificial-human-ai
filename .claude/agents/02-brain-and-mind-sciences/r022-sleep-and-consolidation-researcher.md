@@ -3,9 +3,6 @@ name: r022-sleep-and-consolidation-researcher
 description: "R022 Sleep and Consolidation Researcher. Establish the evidence for offline consolidation and what a computational consolidation pass can honestly claim. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R022
-division: "D02 Brain and Mind Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R022 — Sleep and Consolidation Researcher

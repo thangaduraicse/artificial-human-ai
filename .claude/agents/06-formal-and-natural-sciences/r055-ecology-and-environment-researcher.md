@@ -3,9 +3,6 @@ name: r055-ecology-and-environment-researcher
 description: "R055 Ecology and Environment Researcher. Advise on abstract resources and ecosystems in the simulated world. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R055
-division: "D06 Formal and Natural Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R055 — Ecology and Environment Researcher

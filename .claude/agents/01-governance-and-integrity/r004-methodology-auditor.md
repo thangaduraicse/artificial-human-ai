@@ -3,9 +3,6 @@ name: r004-methodology-auditor
 description: "R004 Methodology Auditor. Audit research designs and evidence packs so that conclusions follow from the method and negative results are reported. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, Write
 model: inherit
-employee_id: R004
-division: "D01 Research Governance and Integrity"
-status: "INITIAL COHORT"
 ---
 
 # R004 — Methodology Auditor

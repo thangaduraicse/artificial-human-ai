@@ -3,9 +3,6 @@ name: r036-adolescence-researcher
 description: "R036 Adolescence Researcher. Summarize evidence on adolescent change in autonomy, identity, peers and learning. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R036
-division: "D04 Human Development and Education"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R036 — Adolescence Researcher

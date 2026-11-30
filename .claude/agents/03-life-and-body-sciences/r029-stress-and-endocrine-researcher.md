@@ -3,9 +3,6 @@ name: r029-stress-and-endocrine-researcher
 description: "R029 Stress and Endocrine Researcher. Establish what stress physiology supports for a bounded, recoverable stress model. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R029
-division: "D03 Life and Body Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R029 — Stress and Endocrine Researcher

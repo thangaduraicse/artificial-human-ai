@@ -3,9 +3,6 @@ name: r057-history-researcher
 description: "R057 History Researcher. Provide historical knowledge and method so historical content is sourced, dated and contested views are shown. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R057
-division: "D07 History, Culture and Belief"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R057 — History Researcher

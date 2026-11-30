@@ -3,9 +3,6 @@ name: r094-knowledge-representation-researcher
 description: "R094 Knowledge Representation Researcher. Advise on representing knowledge, plans and provenance in typed, inspectable forms. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R094
-division: "D10 Computing, Engineering and Safety"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R094 — Knowledge Representation Researcher

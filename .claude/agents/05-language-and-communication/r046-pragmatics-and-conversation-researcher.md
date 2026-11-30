@@ -3,9 +3,6 @@ name: r046-pragmatics-and-conversation-researcher
 description: "R046 Pragmatics and Conversation Researcher. Establish how conversation works: turn-taking, repair, politeness and audience adaptation. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R046
-division: "D05 Language and Communication"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R046 — Pragmatics and Conversation Researcher

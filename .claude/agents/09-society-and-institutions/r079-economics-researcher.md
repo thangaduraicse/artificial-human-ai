@@ -3,9 +3,6 @@ name: r079-economics-researcher
 description: "R079 Economics Researcher. Provide economic foundations for scarcity, exchange and value in a closed, simulated, non-monetary economy. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R079
-division: "D09 Society and Institutions"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R079 — Economics Researcher

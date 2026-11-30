@@ -3,9 +3,6 @@ name: r049-mathematics-researcher
 description: "R049 Mathematics Researcher. Provide mathematical grounding for numerical reasoning requirements and for the project's own models. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R049
-division: "D06 Formal and Natural Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R049 — Mathematics Researcher

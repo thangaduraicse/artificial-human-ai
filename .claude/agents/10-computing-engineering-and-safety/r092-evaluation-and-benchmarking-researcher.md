@@ -3,9 +3,6 @@ name: r092-evaluation-and-benchmarking-researcher
 description: "R092 Evaluation and Benchmarking Researcher. Design and analyse evaluations and benchmarks that are reproducible, fair and resistant to contamination. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R092
-division: "D10 Computing, Engineering and Safety"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R092 — Evaluation and Benchmarking Researcher

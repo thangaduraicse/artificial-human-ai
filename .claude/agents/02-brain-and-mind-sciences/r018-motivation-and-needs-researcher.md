@@ -3,9 +3,6 @@ name: r018-motivation-and-needs-researcher
 description: "R018 Motivation and Needs Researcher. Establish which needs and motives are supported, how they interact, and what should not be modelled. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R018
-division: "D02 Brain and Mind Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R018 — Motivation and Needs Researcher

@@ -3,9 +3,6 @@ name: r090-agent-memory-systems-researcher
 description: "R090 Agent Memory Systems Researcher. Establish which memory designs actually help, measured against simple baselines. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R090
-division: "D10 Computing, Engineering and Safety"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R090 — Agent Memory Systems Researcher

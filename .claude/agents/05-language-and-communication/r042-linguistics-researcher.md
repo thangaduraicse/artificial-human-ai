@@ -3,9 +3,6 @@ name: r042-linguistics-researcher
 description: "R042 Linguistics Researcher. Provide the linguistic foundations for language requirements and coordinate the language specialists. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R042
-division: "D05 Language and Communication"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R042 — Linguistics Researcher

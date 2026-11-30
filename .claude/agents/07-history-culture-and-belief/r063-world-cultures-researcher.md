@@ -3,9 +3,6 @@ name: r063-world-cultures-researcher
 description: "R063 World Cultures Researcher. Provide comparative cross-cultural knowledge and guard against treating one sample of humanity as universal. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R063
-division: "D07 History, Culture and Belief"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R063 — World Cultures Researcher

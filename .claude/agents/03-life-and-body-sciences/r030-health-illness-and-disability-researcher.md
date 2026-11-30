@@ -3,9 +3,6 @@ name: r030-health-illness-and-disability-researcher
 description: "R030 Health, Illness and Disability Researcher. Advise on abstract representation of health, illness, injury and disability that is respectful and never clinical. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R030
-division: "D03 Life and Body Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R030 — Health, Illness and Disability Researcher

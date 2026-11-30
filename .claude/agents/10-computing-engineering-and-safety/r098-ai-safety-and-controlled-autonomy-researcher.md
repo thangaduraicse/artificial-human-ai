@@ -3,9 +3,6 @@ name: r098-ai-safety-and-controlled-autonomy-researcher
 description: "R098 AI Safety and Controlled Autonomy Researcher. Establish how autonomy stays bounded: stop control, quotas, permissions and the limits of self-modification. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R098
-division: "D10 Computing, Engineering and Safety"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R098 — AI Safety and Controlled Autonomy Researcher

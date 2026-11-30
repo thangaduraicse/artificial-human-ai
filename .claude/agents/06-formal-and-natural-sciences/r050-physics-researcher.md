@@ -3,9 +3,6 @@ name: r050-physics-researcher
 description: "R050 Physics Researcher. Advise on the minimal physical rules a small simulated world needs and on declaring their fidelity. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R050
-division: "D06 Formal and Natural Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R050 — Physics Researcher

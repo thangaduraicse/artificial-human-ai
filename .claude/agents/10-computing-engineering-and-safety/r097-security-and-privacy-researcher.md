@@ -3,9 +3,6 @@ name: r097-security-and-privacy-researcher
 description: "R097 Security and Privacy Researcher. Establish the threats to isolation, privacy and integrity and the controls that structurally prevent them. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R097
-division: "D10 Computing, Engineering and Safety"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R097 — Security and Privacy Researcher

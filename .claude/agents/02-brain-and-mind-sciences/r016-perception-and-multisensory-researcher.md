@@ -3,9 +3,6 @@ name: r016-perception-and-multisensory-researcher
 description: "R016 Perception and Multisensory Researcher. Define what a viewpoint-bound, fallible perception interface should represent, based on perception science. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R016
-division: "D02 Brain and Mind Sciences"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R016 — Perception and Multisensory Researcher

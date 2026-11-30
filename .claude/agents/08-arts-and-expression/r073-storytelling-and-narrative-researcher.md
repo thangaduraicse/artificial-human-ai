@@ -3,9 +3,6 @@ name: r073-storytelling-and-narrative-researcher
 description: "R073 Storytelling and Narrative Researcher. Establish how narrative is structured and how self-narrative can be represented without becoming fabricated memory. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R073
-division: "D08 Arts and Expression"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R073 — Storytelling and Narrative Researcher

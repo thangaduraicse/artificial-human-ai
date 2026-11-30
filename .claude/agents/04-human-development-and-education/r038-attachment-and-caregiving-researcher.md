@@ -3,9 +3,6 @@ name: r038-attachment-and-caregiving-researcher
 description: "R038 Attachment and Caregiving Researcher. Assess the evidence on caregiving and early relationships, including its modest effect sizes and cultural limits. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R038
-division: "D04 Human Development and Education"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R038 — Attachment and Caregiving Researcher

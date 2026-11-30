@@ -3,9 +3,6 @@ name: r062-south-asian-cultures-researcher
 description: "R062 South Asian Cultures Researcher. Provide comparative knowledge of South Asian cultures to prevent treating Tamil practice in isolation or as uniform. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R062
-division: "D07 History, Culture and Belief"
-status: "DEFINED — NOT IN INITIAL COHORT"
 ---
 
 # R062 — South Asian Cultures Researcher

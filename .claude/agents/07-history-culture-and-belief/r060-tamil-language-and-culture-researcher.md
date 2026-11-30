@@ -3,9 +3,6 @@ name: r060-tamil-language-and-culture-researcher
 description: "R060 Tamil Language and Culture Researcher. Discover, document and verify human sources on Tamil language and cultural practice, and prepare evidence for qualified human cultural review. Use for research in this specialty; not for implementation."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Write, Edit
 model: inherit
-employee_id: R060
-division: "D07 History, Culture and Belief"
-status: "INITIAL COHORT"
 ---
 
 # R060 — Tamil Language and Culture Researcher
