@@ -270,8 +270,8 @@ Source: founder's document "FOUNDER APPROVAL — PROCEED WITH PHASES 3–6". Ent
 ### Notes recorded with this entry
 
 1. **No roster was supplied.** The founder's instruction refers to approved research divisions and a prior instruction to establish 100 employees. No division list or roster had been given to the architect, so the ten divisions and one hundred roles were drafted by the architect to cover the 31 approved domains. They are open to founder amendment; IDs are stable once approved.
-2. **Archive restoration (RO-7).** The founder asked for the original line to be taken from Git history. Git history has one commit, and that commit already contains the altered line, so history could not supply it. The original text was taken instead from this project's recorded tool output of the first read of the file, made before any change: line 1583 read `│       ├── ADR-0001-three-brain-boundaries.md`. It was not reconstructed from memory. After restoration the archive differs from the current master, with IDs stripped, only by the four lines that master v0.2 and v0.3 deliberately changed and by this historical file name.
-3. **The restoration was undone once during the work** by something other than the architect's commands, and was re-applied. The validator now checks the archive line on every run.
+2. **Archive restoration (RO-7) — superseded by RO-14.** The altered ADR file-name line in the archived v0.1 master was restored during the reorganization and then, by the founder's later decision, set to the current file name again. See RO-14.
+3. **Automatic renaming.** The ADR-0001 rename was propagated into other files several times during the work by a rename-following text replacement. This is now the intended state (RO-14).
 4. **Entity-treatment policy (FD-005)** remains conditional on the founder reading `docs/SECURITY_AND_SAFETY.md` §10; the founder's later list of open decisions does not include it, so it is recorded here as awaiting confirmation rather than as open or closed.
 5. **Correction made during validation:** two prose-requirement references in the safety specification pointed to the wrong numbers (PRS-029/030 instead of PRS-028/029) and were corrected. No requirement changed.
 
@@ -286,4 +286,14 @@ Source: founder's document "FOUNDER APPROVAL — PROCEED WITH PHASES 3–6". Ent
 - No other document was removed: every remaining document is referenced and in use, and the archive is kept as evidence.
 - **Master document:** v0.3 still names OpenAI Codex as the implementation tool and asks for a root file of Codex instructions (its header, §0 and §28). The master was required to stay byte-identical during this work, so it was not edited. Its tooling statements are superseded by this decision and should be corrected in the next founder-approved, versioned amendment.
 - **Separation of author and evaluator** (master §4.3) no longer follows from using two tools. It is kept by rule: whoever implements a change does not sign off its evidence, evaluation runs in a separate session, and gates need the independent human reviewer.
+
+### RO-14 — the current ADR-0001 file name is used everywhere, including the archive (founder decision, 2026-11-30)
+
+**Decision.** The founder renamed the ADR-0001 file to `docs/decisions/ADR-0001-two-brain-boundaries.md` and chose to use that name everywhere, including in the archived v0.1 master, in preference to keeping the archive's original line.
+
+**Effect.**
+
+- In `docs/archive/ARTIFICIAL_HUMAN_AI_MASTER_REQUIREMENTS_v0.1.md`, line 1583 (the ADR file name in the §28.1 folder tree) carries the current file name. This is the only line in which the archived copy differs from the original v0.1; the original line named the file with the earlier, superseded wording.
+- This supersedes RO-7 and Phase 3 item 11 of the reorganization approval for that one line. The rest of the archive is unchanged and remains historical evidence.
+- `tools/validate_repo.py` checks that the archive carries version 0.1 and this file name.
 

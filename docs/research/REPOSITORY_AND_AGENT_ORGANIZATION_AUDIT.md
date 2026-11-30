@@ -117,7 +117,7 @@ The master requirements (byte-identical, v0.3), the traceability matrix, the arc
 
 | File | Change |
 |---|---|
-| `docs/archive/ARTIFICIAL_HUMAN_AI_MASTER_REQUIREMENTS_v0.1.md` | One line restored to its original text (section 2.5) |
+| `docs/archive/ARTIFICIAL_HUMAN_AI_MASTER_REQUIREMENTS_v0.1.md` | One line carries the current ADR-0001 file name, by founder decision RO-14 (section 2.5) |
 | `docs/decisions/DECISION_LOG.md` | Entry for this reorganization appended (RO-1 … RO-13) |
 | `docs/SECURITY_AND_SAFETY.md` | Two wrong prose-requirement numbers corrected; one path reference updated |
 | `docs/RISKS_AND_DEPENDENCIES.md` | One sentence on author/evaluator separation updated |
@@ -133,9 +133,9 @@ The master requirements (byte-identical, v0.3), the traceability matrix, the arc
 
 No other document was removed. Every remaining document is referenced by at least one other file (validation check "no orphaned documents").
 
-### 2.5 Archive restoration
+### 2.5 Archived v0.1 master
 
-The archived v0.1 master had one altered line (line 1583, an ADR file name in the §28.1 tree). Git history has a single commit that already contains the altered line, so the original could not come from history. It was taken from the recorded output of the first read of the file in this project's session log, which shows the original, historical file name `│       ├── ADR-0001-three-brain-boundaries.md`. It was not reconstructed from memory. The restoration was undone once during the work by something other than the architect's commands and was re-applied; the validator checks the line on every run.
+One line of the archived v0.1 master differs from the original: line 1583, the ADR file name in the §28.1 folder tree, carries the current file name `docs/decisions/ADR-0001-two-brain-boundaries.md`. It was restored to its original wording during the reorganization and then set to the current name by the founder's decision RO-14, which supersedes RO-7 for that line. Everything else in the archive is unchanged.
 
 ### 2.6 New files
 
@@ -318,7 +318,7 @@ PASS  all documentation paths and relative Markdown links resolve from the repos
 PASS  no three-brain terminology outside the archive and labelled historical references
 PASS  canonical ADR-0001 file is the two-brain one
 PASS  master requirements are byte-identical to the last commit and are version 0.3
-PASS  archived v0.1 master carries its original wording
+PASS  archived v0.1 master is version 0.1 and names the current ADR-0001 file (founder decision RO-14)
 PASS  100 unique research-employee definitions with valid frontmatter, names, descriptions, tools and required sections  [100 files; combined descriptions 20507 characters, at most about 6835 tokens]
 PASS  agent registry agrees with the definition files
 PASS  skills and project rules are well formed  [4 skills, 4 rules]
@@ -332,7 +332,7 @@ PASS  privacy, security and safety requirements each have an acceptance test; ha
 PASS  provisional thresholds are still marked provisional  [19 markers]
 PASS  no orphaned documents
 PASS  no secrets in tracked or trackable files
-PASS  benchmark harness and raw results are in place  [3 raw result files]
+PASS  benchmark harness and raw results are in place  [5 raw result files]
 
 25 of 25 checks passed
 ```

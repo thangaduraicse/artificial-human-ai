@@ -1,0 +1,70 @@
+[
+ {
+  "repo": "Qwen/Qwen3-4B-GGUF",
+  "file": "Qwen3-4B-Q4_K_M.gguf",
+  "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+  "publisher": "Qwen",
+  "licence_tag": [
+   "license:apache-2.0"
+  ],
+  "gated": false,
+  "size_bytes": 2497280256,
+  "sha256_expected": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "sha256_actual": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "sha256_match": true,
+  "url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf",
+  "curl_exit": 0,
+  "download_seconds": 56
+ },
+ {
+  "repo": "Qwen/Qwen3-1.7B-GGUF",
+  "file": "Qwen3-1.7B-Q8_0.gguf",
+  "revision": "90862c4b9d2787eaed51d12237eafdfe7c5f6077",
+  "publisher": "Qwen",
+  "licence_tag": [
+   "license:apache-2.0"
+  ],
+  "gated": false,
+  "size_bytes": 1834426016,
+  "sha256_expected": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a",
+  "sha256_actual": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a",
+  "sha256_match": true,
+  "url": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/resolve/90862c4b9d2787eaed51d12237eafdfe7c5f6077/Qwen3-1.7B-Q8_0.gguf",
+  "curl_exit": 0,
+  "download_seconds": 36
+ },
+ {
+  "repo": "ibm-granite/granite-4.0-micro-GGUF",
+  "file": "granite-4.0-micro-Q4_K_M.gguf",
+  "revision": "55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61",
+  "publisher": "ibm-granite",
+  "licence_tag": [
+   "license:apache-2.0"
+  ],
+  "gated": false,
+  "size_bytes": 2099502528,
+  "sha256_expected": "97c417dcc0534b0737c74016fb2af083cb17c3b51eaac621192d23961b7024eb",
+  "sha256_actual": "97c417dcc0534b0737c74016fb2af083cb17c3b51eaac621192d23961b7024eb",
+  "sha256_match": true,
+  "url": "https://huggingface.co/ibm-granite/granite-4.0-micro-GGUF/resolve/55cded3dcb8ab9f0fdd5373f4e960ffb7fda1c61/granite-4.0-micro-Q4_K_M.gguf",
+  "curl_exit": 0,
+  "download_seconds": 33
+ },
+ {
+  "repo": "ggml-org/gemma-4-E2B-it-GGUF",
+  "file": "gemma-4-E2B-it-Q4_0.gguf",
+  "revision": "2a8538c2e2d4687953a86c422c7c623cfd022880",
+  "publisher": "ggml-org",
+  "licence_tag": [
+   "license:apache-2.0"
+  ],
+  "gated": false,
+  "size_bytes": 2841481184,
+  "sha256_expected": "8e30dff3ac4c8434c49a7036fa15564bdbb6044e42bf04550bf1a096ad7e6a52",
+  "sha256_actual": "8e30dff3ac4c8434c49a7036fa15564bdbb6044e42bf04550bf1a096ad7e6a52",
+  "sha256_match": true,
+  "url": "https://huggingface.co/ggml-org/gemma-4-E2B-it-GGUF/resolve/2a8538c2e2d4687953a86c422c7c623cfd022880/gemma-4-E2B-it-Q4_0.gguf",
+  "curl_exit": 0,
+  "download_seconds": 52
+ }
+]

@@ -131,8 +131,8 @@ check("master requirements are byte-identical to the last commit and are version
       ([] if hashlib.sha256(head_master).hexdigest() == hashlib.sha256(open(MASTER, "rb").read()).hexdigest() else ["differs from HEAD"])
       + ([] if "**Version:** 0.3" in master else ["version line is not 0.3"]))
 arch = read("docs/archive/ARTIFICIAL_HUMAN_AI_MASTER_REQUIREMENTS_v0.1.md")
-check("archived v0.1 master carries its original wording",
-      ([] if "**Version:** 0.1" in arch else ["version line"]) + ([] if "ADR-0001-three-brain-boundaries.md" in arch and "two-brain" not in arch else ["ADR file-name line was altered"]))
+check("archived v0.1 master is version 0.1 and names the current ADR-0001 file (founder decision RO-14)",
+      ([] if "**Version:** 0.1" in arch else ["version line"]) + ([] if "ADR-0001-two-brain-boundaries.md" in arch else ["ADR file-name line"]))
 
 # ---- 10. agents
 def frontmatter(p):
