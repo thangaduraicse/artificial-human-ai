@@ -33,6 +33,9 @@ Copyrighted papers and bulk downloads are never committed. Local copies go in a 
 - `research/hypotheses/` — cross-domain hypotheses and index.
 - `research/experiments/` — cross-domain experiment records.
 - `research/datasets-register.md` — central dataset registry.
-- `research/organization/` — the employee registry and the research backlog.
+- `research/organization/` — the research organization: registry, protocols, workflows, governance, matrices, queue.
+- `research/templates/` — templates for every research output.
+- `research/assignments/` — one folder per authorized assignment.
+- `research/programs/` — long-term research programmes.
 
 The existing literature map from Phase 0 is `docs/RESEARCH_REGISTER.md`.

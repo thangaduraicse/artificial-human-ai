@@ -297,3 +297,27 @@ Source: founder's document "FOUNDER APPROVAL — PROCEED WITH PHASES 3–6". Ent
 - This supersedes RO-7 and Phase 3 item 11 of the reorganization approval for that one line. The rest of the archive is unchanged and remains historical evidence.
 - `tools/validate_repo.py` checks that the archive carries version 0.1 and this file name.
 
+---
+
+## 2026-11-30 — Research-readiness directive and the generational inheritance vision
+
+Sources: the founder's directive "Generational Artificial Model Inheritance", followed by the founder's "Final Phase 0 task — research company readiness and collaborative organization". The second is later and governs where the two differ.
+
+| ID | Subject | Decision | Where applied |
+|---|---|---|---|
+| GI-1 | Long-term vision: Model A + Model B → Model C | Recorded as a research hypothesis and long-term objective. The programme is prepared and marked **NOT STARTED — RESEARCH PENDING**. No inheritance mechanism is researched or recommended, and no model is trained or merged | `research/programs/generational-model-inheritance/README.md`; draft framework `docs/specifications/GENERATIONAL_MODEL_INHERITANCE_SPECIFICATION.md` |
+| RR-1 | No research today | No scientific research, literature search, research assignment, model development, model download or new benchmark. This task is repository, organization, governance and validation only | whole repository |
+| RR-2 | One collaborating organization | All 100 employees belong to one organization with a formal consultation, review, disagreement and approval system; participation is by expertise, never all 100 by default | `research/organization/EMPLOYEE_COLLABORATION_PROTOCOL.md` and the documents it names; every definition under `.claude/agents/` |
+| RR-3 | Separation of roles | Author, collaborator, source verifier, methodology auditor, independent reviewer and founder are distinct for any piece of work | `research/organization/RESEARCH_REVIEW_PROTOCOL.md` |
+| RR-4 | Research-to-product governance | Research findings never become requirements or Shared Brain knowledge automatically; ten traceable stages, with founder approval | `research/organization/RESEARCH_GOVERNANCE.md` §4 |
+| RR-5 | Instruction files for both tools | A root instruction file for other coding agents is kept, as a pointer to the shared rules | `AGENTS.md`; see RO-15 |
+| RR-6 | First assignment | Exactly one proposed, not executed | `docs/planning/NEXT_EXECUTION_PROMPT.md` |
+
+### RO-15 — root AGENTS.md kept as a tool-neutral pointer
+
+RO-13 recorded the founder's instruction that the whole project is done with Claude Code, and the Codex instruction file was removed. The readiness directive asks that instruction files for both tools be maintained and that the file not be deleted "if Codex remains an approved implementation tool". These are reconciled without reversing either: **RO-13 remains the tooling decision in force**, and `AGENTS.md` is restored as a short pointer to the rules in `.claude/rules/`, so that any tool reading it follows the same text and no rule is duplicated. `CLAUDE.md` imports it. **Open for the founder:** whether Codex remains an approved implementation tool. The master document still says it is.
+
+### Disclosure — literature work started and stopped
+
+Under the first of the two directives, which asked for research into inheritance mechanisms, four research employees (R028, R088, R089, R093) were started on literature reviews. The second directive, prohibiting research today, arrived while they were running. Two had already finished and two were stopped. **None of their output was used, and none is in this repository.** The programme is recorded as not started. If the founder later authorizes the programme, that work is to be redone or independently verified under the research workflow, not taken on trust.
+

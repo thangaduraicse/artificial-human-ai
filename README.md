@@ -31,21 +31,27 @@ Every human-inspired capability is to be grounded in verified scientific evidenc
 | `docs/specifications/` | Term registry and the Phase 1 interface specification |
 | `docs/ROADMAP.md`, `docs/RISKS_AND_DEPENDENCIES.md` | Phases, gates, experiments, risks |
 | `docs/reviews/` | Phase 0 architect review and the independent reviewer charter |
+| `docs/research/` | Audits: `docs/research/RESEARCH_PLATFORM_READINESS_AUDIT.md` (current) and the earlier reorganization audit |
 | `docs/RESEARCH_REGISTER.md` | Phase 0 literature map with verification levels |
 | `docs/archive/` | Historical versions, kept unchanged as evidence |
 | `requirements/acceptance-tests/` | Acceptance tests; numeric thresholds are provisional |
-| `research/organization/` | Employee registry and research backlog |
+| `research/organization/` | The research organization: registry, chart, collaboration and consultation protocols, workflows, governance, matrices, queue |
+| `research/templates/` | Templates for every research output |
+| `research/assignments/` | One folder per founder-authorized assignment (none yet) |
+| `research/programs/` | Long-term research programmes (generational model inheritance: not started) |
+| `docs/planning/` | `docs/planning/RESEARCH_STARTUP_GUIDE.md` and the next proposed assignment, `docs/planning/NEXT_EXECUTION_PROMPT.md` |
 | `research/domains/` | The 31 research domains |
 | `research/literature-notes/`, `research/hypotheses/`, `research/experiments/` | Cross-domain research |
 | `research/datasets-register.md` | Every dataset, model file and task set in use |
 | `benchmarks/` | CPU benchmark harness and raw results |
-| `tools/validate_repo.py` | Repository consistency checks |
+| `tools/validate_repo.py`, `tools/validate_research_readiness.py` | Repository consistency checks; research-organization readiness checks |
 | `.claude/` | Claude Code configuration: research employees, rules, skills, settings |
-| `CLAUDE.md` | Project instructions for Claude Code, the tool used for the whole project |
+| `CLAUDE.md`, `AGENTS.md` | Project instructions for Claude Code, and a tool-neutral pointer to the same rules for any other coding agent |
 
 ## Current state
 
 - Architecture direction, the definition of learning, timeline and deletion rules are approved by the founder (ADR-0001, 0005, 0006, 0007).
+- The research organization is prepared and **no research has been authorized**.
 - The CPU benchmark is in progress. No model, runtime or reference machine has been selected.
 - Acceptance thresholds are provisional. No independent reviewer has been appointed yet.
 - Open items are listed at the end of `docs/decisions/DECISION_LOG.md`.

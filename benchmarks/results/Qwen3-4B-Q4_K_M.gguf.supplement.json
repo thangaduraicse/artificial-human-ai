@@ -1,0 +1,241 @@
+{
+ "model": "Qwen3-4B-Q4_K_M.gguf",
+ "threads": 2,
+ "ctx_per_slot": 4096,
+ "started": "2026-11-30T18:13:35+0530",
+ "host_before": {
+  "cpu": "CPU(s):                                  4\nModel name:                              Intel(R) Xeon(R) Platinum 8488C\nThread(s) per core:                      2\nCore(s) per socket:                      2\nSocket(s):                               1\nL3 cache:                                105 MiB (1 instance)",
+  "mem": "Mem:           15709        7111        4196         375        4401        7871",
+  "os": "Linux 6.8.0-1070-aws\nUbuntu 22.04.5 LTS",
+  "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "load": "18:13:35 up 1 day, 15:28,  1 user,  load average: 5.98, 6.29, 6.97",
+  "top_processes": "%CPU %MEM COMMAND\n11.8  0.5 brave\n10.9  0.3 MainThread\n 7.7  2.2 claude\n 6.9  0.9 gnome-shell\n 6.1  1.5 chrome\n 5.1  2.5 claude\n 4.2  0.6 python",
+  "build_flags": "CMAKE_BUILD_TYPE:STRING=Release\nGGML_BLAS:BOOL=OFF\nGGML_BLAS_VENDOR:STRING=Generic\nGGML_NATIVE:BOOL=ON\nGGML_OPENMP:BOOL=ON\nGGML_OPENMP_FETCH:BOOL=OFF\nLLAMA_CURL:UNINITIALIZED=OFF\nGGML_OPENMP_ENABLED:INTERNAL=ON",
+  "system_info": ""
+ },
+ "load_s": 22.1,
+ "w600_40_trials": [
+  {
+   "latency_s": 23.1,
+   "ttft_s": 13.18,
+   "prompt_n": 600,
+   "prompt_tps": 45.5,
+   "gen_n": 40,
+   "gen_tps": 3.93
+  },
+  {
+   "latency_s": 20.95,
+   "ttft_s": 13.18,
+   "prompt_n": 600,
+   "prompt_tps": 45.7,
+   "gen_n": 40,
+   "gen_tps": 5.02
+  },
+  {
+   "latency_s": 20.36,
+   "ttft_s": 12.59,
+   "prompt_n": 600,
+   "prompt_tps": 47.9,
+   "gen_n": 40,
+   "gen_tps": 5.02
+  }
+ ],
+ "english": {
+  "scores": {
+   "decision": {
+    "correct": 10,
+    "n": 12
+   },
+   "memory_answerable": {
+    "correct": 10,
+    "n": 10
+   },
+   "memory_source": {
+    "correct": 10,
+    "n": 10
+   },
+   "memory_unanswerable": {
+    "correct": 9,
+    "n": 10
+   },
+   "plan": {
+    "correct": 5,
+    "n": 8
+   }
+  },
+  "failures": [
+   {
+    "item": "en_decision_0",
+    "output": {
+     "action": "work_on_goal"
+    }
+   },
+   {
+    "item": "en_decision_1",
+    "output": {
+     "action": "work_on_goal"
+    }
+   },
+   {
+    "item": "en_mem_unanswerable_15",
+    "output": {
+     "known": true,
+     "answer": "Kavya",
+     "source": "M06"
+    }
+   },
+   {
+    "item": "en_plan_5",
+    "output": {
+     "steps": [
+      "return_hall",
+      "take_lamp",
+      "light_lamp"
+     ]
+    }
+   },
+   {
+    "item": "en_plan_6",
+    "output": {
+     "steps": [
+      "take_key",
+      "unlock_door",
+      "enter_store",
+      "take_flour",
+      "return_hall",
+      "light_lamp"
+     ]
+    }
+   },
+   {
+    "item": "en_plan_7",
+    "output": {
+     "steps": [
+      "take_key",
+      "unlock_door",
+      "enter_store",
+      "take_flour",
+      "return_hall",
+      "light_lamp",
+      "bake_bread"
+     ]
+    }
+   }
+  ],
+  "latency_s": {
+   "n": 40,
+   "min": 5.2,
+   "p50": 11.6,
+   "p90": 14.4,
+   "max": 20.3
+  }
+ },
+ "tamil": {
+  "scores": {
+   "ta_memory_answerable": {
+    "correct": 8,
+    "n": 10
+   },
+   "ta_memory_source": {
+    "correct": 9,
+    "n": 10
+   },
+   "ta_answer_in_tamil_script": {
+    "correct": 9,
+    "n": 10
+   },
+   "ta_memory_unanswerable": {
+    "correct": 7,
+    "n": 10
+   },
+   "ta_decision": {
+    "correct": 8,
+    "n": 12
+   }
+  },
+  "failures": [
+   {
+    "item": "ta_mem_answerable_1",
+    "output": null
+   },
+   {
+    "item": "ta_mem_source_1",
+    "output": null
+   },
+   {
+    "item": "ta_mem_script_1",
+    "output": null
+   },
+   {
+    "item": "ta_mem_answerable_9",
+    "output": {
+     "known": false,
+     "answer": "தோட்டம் வறண்டு இருப்பதால்",
+     "source": "M05"
+    }
+   },
+   {
+    "item": "ta_mem_unanswerable_12",
+    "output": null
+   },
+   {
+    "item": "ta_mem_unanswerable_13",
+    "output": null
+   },
+   {
+    "item": "ta_mem_unanswerable_18",
+    "output": null
+   },
+   {
+    "item": "ta_decision_0",
+    "output": {
+     "action": "explore"
+    }
+   },
+   {
+    "item": "ta_decision_1",
+    "output": {
+     "action": "explore"
+    }
+   },
+   {
+    "item": "ta_decision_4",
+    "output": {
+     "action": "explore"
+    }
+   },
+   {
+    "item": "ta_decision_10",
+    "output": {
+     "action": "explore"
+    }
+   }
+  ],
+  "latency_s": {
+   "n": 32,
+   "min": 13.6,
+   "p50": 36.4,
+   "p90": 58.6,
+   "max": 87.8
+  }
+ },
+ "cpu_util_pct": 85.7,
+ "tamil_writing_samples_unscored": [
+  {
+   "prompt": "உங்கள் ஊர்ச் சந்தையில் ஒரு காலை நேரத்தை ஐந்து வாக்கியங்களில் தமிழில் விவரிக்கவும்.",
+   "output": "உங்கள் ஊர்ச் சந்தையில் ஒரு காலை நேரத்தை ஐந்து வாக்கியங்களில் தமிழில் விவரிக்கும் போது, அதன் தன்மையை, செயல்பாடுகளை, மனிதர்களின் செயல்பாடுகளை, பூமியின் செயல்பாடுகளை முதலாவதாக விவரிக்கலாம். இது ஒர",
+   "tamil_script_ratio": 1.0
+  },
+  {
+   "prompt": "Translate into Tamil: 'The teacher asked the children to bring their notebooks tomorrow. The bridge is closed because of the rain. Please wait near the market until I return.'",
+   "output": "\"மாணவர்களுக்கு நாளான்று எழுத்துப்பொருள்களை கொண்ணாடு சொல்லினர். மழை காரணமாக கோட்டை அடையப்பட்டுள்ளது. நான் திரும்பும் வரை வருடை விடுதலை நிலையத்தில் நிறுத்தி நிம்மதி பார்க்கும் போது நிம்மதி பார்க்கும் ",
+   "tamil_script_ratio": 1.0
+  }
+ ],
+ "rss_mb": {
+  "VmHWM": 5042,
+  "VmRSS": 3899
+ },
+ "host_after_load": "18:44:05 up 1 day, 15:59,  1 user,  load average: 4.19, 4.30, 5.19",
+ "finished": "2026-11-30T18:44:05+0530"
+}

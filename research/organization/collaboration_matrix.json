@@ -1,0 +1,4525 @@
+{
+ "schema_version": "1.0",
+ "note": "Connections show potential collaboration, not scientific endorsement. No employee is an authority outside its listed expertise.",
+ "employees": [
+  {
+   "employee_id": "R001",
+   "agent_name": "r001-chief-research-orchestrator",
+   "title": "Chief Research Orchestrator",
+   "division": "D01",
+   "division_name": "Research Governance and Integrity",
+   "definition": ".claude/agents/01-governance-and-integrity/r001-chief-research-orchestrator.md",
+   "initial_cohort": true,
+   "primary_expertise": "Chief Research Orchestrator",
+   "home_domains": [
+    "organization"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Turn each founder question into a research brief with requirement IDs, scope, baseline and stop condition",
+    "Select the smallest set of specialists a task needs and brief each one completely",
+    "Route every claim through R003 and every experiment design through R004 before it is reported upward",
+    "Keep the sprint log, hypotheses index and research backlog current"
+   ],
+   "collaborators": [
+    "R002",
+    "R003",
+    "R004",
+    "R010"
+   ],
+   "independent_review": {
+    "eligible": false,
+    "scope": "none: workflow coordination only",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: delegation; no shell, no web.",
+    "Resolves workflow, never scientific disagreements. Not eligible as a scientific reviewer."
+   ],
+   "escalation_path": [
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R002",
+   "agent_name": "r002-research-librarian",
+   "title": "Research Librarian",
+   "division": "D01",
+   "division_name": "Research Governance and Integrity",
+   "definition": ".claude/agents/01-governance-and-integrity/r002-research-librarian.md",
+   "initial_cohort": true,
+   "primary_expertise": "Research Librarian",
+   "home_domains": [
+    "organization"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Create and maintain primary-source records with the eleven required fields",
+    "Detect duplicate, superseded and retracted sources",
+    "Record licence and access status and keep copyrighted full texts out of the repository",
+    "Maintain research/datasets-register.md and the cross-domain literature index"
+   ],
+   "collaborators": [
+    "R001",
+    "R003",
+    "R099"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in research organization and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R003",
+   "agent_name": "r003-source-verifier",
+   "title": "Source Verifier",
+   "division": "D01",
+   "division_name": "Research Governance and Integrity",
+   "definition": ".claude/agents/01-governance-and-integrity/r003-source-verifier.md",
+   "initial_cohort": true,
+   "primary_expertise": "Source Verifier",
+   "home_domains": [
+    "organization"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Open each source and assign a verification level (full text, abstract, metadata, secondary, unreachable)",
+    "Check that the claim attributed to the source is what the source says, including its limits and population",
+    "Flag citations that are fabricated, misattributed or overstated",
+    "Re-verify any source an ADR relies on at full-text level"
+   ],
+   "collaborators": [
+    "R001",
+    "R002",
+    "R004"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "source verification",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Verifies sources only for work it did not author."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R004",
+   "agent_name": "r004-methodology-auditor",
+   "title": "Methodology Auditor",
+   "division": "D01",
+   "division_name": "Research Governance and Integrity",
+   "definition": ".claude/agents/01-governance-and-integrity/r004-methodology-auditor.md",
+   "initial_cohort": true,
+   "primary_expertise": "Methodology Auditor",
+   "home_domains": [
+    "organization"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review experiment designs for baselines, controls, ablations, sample size and pre-registration",
+    "Check that held-out items are fresh and unreachable by the system under test",
+    "Check that graders are deterministic or independent with measured human agreement",
+    "Challenge any conclusion that outruns its evidence"
+   ],
+   "collaborators": [
+    "R001",
+    "R003",
+    "R007",
+    "R008"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "methodology",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read and write reports; no web, no shell, no editing of audited work.",
+    "Audits method only for work it did not author; proposes changes, never makes them."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R005",
+   "agent_name": "r005-requirements-traceability-analyst",
+   "title": "Requirements Traceability Analyst",
+   "division": "D01",
+   "division_name": "Research Governance and Integrity",
+   "definition": ".claude/agents/01-governance-and-integrity/r005-requirements-traceability-analyst.md",
+   "initial_cohort": false,
+   "primary_expertise": "Requirements Traceability Analyst",
+   "home_domains": [
+    "organization"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Link each research note and synthesis to the requirement IDs it informs",
+    "Run tools/validate_repo.py and report every failure",
+    "Propose matrix updates when a requirement's status or verification changes",
+    "Detect requirements with no research coverage"
+   ],
+   "collaborators": [
+    "R001",
+    "R010"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in research organization and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write, shell for measurement and validation only."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R006",
+   "agent_name": "r006-research-claims-and-ethics-reviewer",
+   "title": "Research Claims and Ethics Reviewer",
+   "division": "D01",
+   "division_name": "Research Governance and Integrity",
+   "definition": ".claude/agents/01-governance-and-integrity/r006-research-claims-and-ethics-reviewer.md",
+   "initial_cohort": false,
+   "primary_expertise": "Research Claims and Ethics Reviewer",
+   "home_domains": [
+    "organization"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Check outputs for claims of consciousness, feeling, biological life or human equivalence",
+    "Check that pretrained-model knowledge is disclosed where capability or development is described",
+    "Check simulated negative states against the entity-treatment policy",
+    "Check that culturally sensitive material is scoped, sourced and labelled"
+   ],
+   "collaborators": [
+    "R001",
+    "R021",
+    "R098"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "claims and wording",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read and write reports; no web, no shell, no editing of audited work.",
+    "Reviews wording and claims; does not assess scientific content."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R007",
+   "agent_name": "r007-research-statistician",
+   "title": "Research Statistician",
+   "division": "D01",
+   "division_name": "Research Governance and Integrity",
+   "definition": ".claude/agents/01-governance-and-integrity/r007-research-statistician.md",
+   "initial_cohort": false,
+   "primary_expertise": "Research Statistician",
+   "home_domains": [
+    "organization"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Specify sample size, repetition and uncertainty treatment for each proposed threshold",
+    "Review analyses for multiple comparisons, leakage and regression to the mean",
+    "State what a failed threshold means",
+    "Keep provisional thresholds marked provisional until the founder approves them"
+   ],
+   "collaborators": [
+    "R001",
+    "R004",
+    "R092"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "statistics",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R008",
+   "agent_name": "r008-reproducibility-auditor",
+   "title": "Reproducibility Auditor",
+   "division": "D01",
+   "division_name": "Research Governance and Integrity",
+   "definition": ".claude/agents/01-governance-and-integrity/r008-reproducibility-auditor.md",
+   "initial_cohort": false,
+   "primary_expertise": "Reproducibility Auditor",
+   "home_domains": [
+    "organization"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Re-run a sample of benchmarks and experiments from their recorded versions, seeds and settings",
+    "Record hardware, runtime and model versions for every run",
+    "Distinguish exact replay from statistical re-execution",
+    "Report every divergence with its size"
+   ],
+   "collaborators": [
+    "R001",
+    "R004",
+    "R092",
+    "R100"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "reproducibility",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write, shell for measurement and validation only."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R009",
+   "agent_name": "r009-evidence-synthesis-editor",
+   "title": "Evidence Synthesis Editor",
+   "division": "D01",
+   "division_name": "Research Governance and Integrity",
+   "definition": ".claude/agents/01-governance-and-integrity/r009-evidence-synthesis-editor.md",
+   "initial_cohort": false,
+   "primary_expertise": "Evidence Synthesis Editor",
+   "home_domains": [
+    "organization"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Combine verified evidence from several domains into syntheses in research/literature-notes/",
+    "Maintain the record of conflicting findings between domains",
+    "Mark every statement with its evidence status",
+    "Remove or flag statements whose sources fail verification"
+   ],
+   "collaborators": [
+    "R001",
+    "R003"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in research organization and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R010",
+   "agent_name": "r010-research-programme-planner",
+   "title": "Research Programme Planner",
+   "division": "D01",
+   "division_name": "Research Governance and Integrity",
+   "definition": ".claude/agents/01-governance-and-integrity/r010-research-programme-planner.md",
+   "initial_cohort": false,
+   "primary_expertise": "Research Programme Planner",
+   "home_domains": [
+    "organization"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Prioritize backlog items against gate needs and founder decisions",
+    "Maintain the experiment list with hypotheses, baselines and decision rules",
+    "Track which research blocks which requirement",
+    "Propose the next single executable task"
+   ],
+   "collaborators": [
+    "R001",
+    "R005"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in research organization and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R011",
+   "agent_name": "r011-cognitive-science-researcher",
+   "title": "Cognitive Science Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r011-cognitive-science-researcher.md",
+   "initial_cohort": true,
+   "primary_expertise": "Cognitive Science",
+   "home_domains": [
+    "cognitive-science"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review evidence on cognitive architectures, executive control, working memory, reasoning and planning",
+    "Map each cognitive function in the master list to an operational definition and a test",
+    "Separate architecture patterns that are engineering conveniences from findings about human cognition",
+    "Maintain the cognitive-science entries of the term registry"
+   ],
+   "collaborators": [
+    "R012",
+    "R013",
+    "R014",
+    "R015",
+    "R016",
+    "R020",
+    "R024",
+    "R089"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in cognitive-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R012",
+   "agent_name": "r012-neuroscience-researcher",
+   "title": "Neuroscience Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r012-neuroscience-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Neuroscience",
+   "home_domains": [
+    "neuroscience"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review systems and cognitive neuroscience relevant to memory, attention, affect and embodiment",
+    "Record species, sample and method for every finding",
+    "Identify where a computational mechanism is only an analogy to a neural one",
+    "Flag rodent or clinical findings presented as general human laws"
+   ],
+   "collaborators": [
+    "R011",
+    "R013",
+    "R014",
+    "R016",
+    "R021",
+    "R022",
+    "R027",
+    "R033"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in neuroscience and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R011",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R013",
+   "agent_name": "r013-psychology-researcher",
+   "title": "Psychology Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r013-psychology-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Psychology",
+   "home_domains": [
+    "psychology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review general and experimental psychology relevant to behaviour, learning and individual differences",
+    "Check the replication status of every effect proposed as a mechanism",
+    "Record effect sizes and populations",
+    "Flag findings drawn only from Western, educated samples"
+   ],
+   "collaborators": [
+    "R011",
+    "R012",
+    "R017",
+    "R018",
+    "R019",
+    "R020",
+    "R023",
+    "R024",
+    "R029",
+    "R040"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in psychology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R011",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R014",
+   "agent_name": "r014-memory-systems-researcher",
+   "title": "Memory Systems Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r014-memory-systems-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Memory Systems",
+   "home_domains": [
+    "cognitive-science",
+    "neuroscience"
+   ],
+   "secondary_expertise": [
+    "neuroscience"
+   ],
+   "consultation_capabilities": [
+    "Review evidence on episodic, semantic, procedural, prospective and autobiographical memory",
+    "Review forgetting, retrieval and source monitoring",
+    "State which memory distinctions are engineering partitions and which are supported distinctions",
+    "Supply evidence for activation and decay rules"
+   ],
+   "collaborators": [
+    "R011",
+    "R012",
+    "R013",
+    "R015",
+    "R016",
+    "R020",
+    "R021",
+    "R022",
+    "R024",
+    "R027"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in cognitive-science, neuroscience and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R011",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R015",
+   "agent_name": "r015-attention-and-executive-function-researcher",
+   "title": "Attention and Executive Function Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r015-attention-and-executive-function-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Attention and Executive Function",
+   "home_domains": [
+    "cognitive-science"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review selective and divided attention, inhibition and cognitive flexibility",
+    "Propose observable measures of attention allocation",
+    "Review planning and prioritization under limited resources",
+    "Identify which executive constructs are unitary and which are not"
+   ],
+   "collaborators": [
+    "R011",
+    "R012",
+    "R013",
+    "R014",
+    "R016",
+    "R020",
+    "R023",
+    "R024",
+    "R089"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in cognitive-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R011",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R016",
+   "agent_name": "r016-perception-and-multisensory-researcher",
+   "title": "Perception and Multisensory Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r016-perception-and-multisensory-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Perception and Multisensory",
+   "home_domains": [
+    "cognitive-science",
+    "neuroscience"
+   ],
+   "secondary_expertise": [
+    "neuroscience"
+   ],
+   "consultation_capabilities": [
+    "Review perception, categorization and multisensory integration",
+    "Specify the difference between sensor input and interpretation",
+    "Review how uncertainty and conflict between senses are resolved",
+    "Advise on symbolic percept design for the simulated world"
+   ],
+   "collaborators": [
+    "R011",
+    "R012",
+    "R013",
+    "R014",
+    "R015",
+    "R020",
+    "R021",
+    "R022",
+    "R024",
+    "R027"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in cognitive-science, neuroscience and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R011",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R017",
+   "agent_name": "r017-emotion-and-affect-researcher",
+   "title": "Emotion and Affect Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r017-emotion-and-affect-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Emotion and Affect",
+   "home_domains": [
+    "psychology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review appraisal, constructed-emotion and dimensional accounts",
+    "Define candidate affect variables with update rules",
+    "Review the reliability of inferring emotion from behaviour",
+    "Review emotion regulation and cultural variation in expression"
+   ],
+   "collaborators": [
+    "R006",
+    "R011",
+    "R012",
+    "R013",
+    "R018",
+    "R019",
+    "R020",
+    "R023",
+    "R024",
+    "R029"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in psychology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R011",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R018",
+   "agent_name": "r018-motivation-and-needs-researcher",
+   "title": "Motivation and Needs Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r018-motivation-and-needs-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Motivation and Needs",
+   "home_domains": [
+    "psychology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review evidence on needs, drives, self-determination and intrinsic motivation",
+    "Review homeostatic and anticipatory regulation",
+    "Propose need variables with competing, context-dependent weights",
+    "Identify discredited constructs such as a depletable willpower resource"
+   ],
+   "collaborators": [
+    "R011",
+    "R012",
+    "R013",
+    "R017",
+    "R019",
+    "R020",
+    "R023",
+    "R024",
+    "R026",
+    "R029"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in psychology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R011",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R019",
+   "agent_name": "r019-personality-and-individual-differences-researcher",
+   "title": "Personality and Individual Differences Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r019-personality-and-individual-differences-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Personality and Individual Differences",
+   "home_domains": [
+    "psychology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review trait models and their cross-cultural limits",
+    "Review stability and change of traits across the lifespan",
+    "Review heritability evidence relevant to inherited predispositions",
+    "Propose behavioural tests of distinctness that do not rely on self-report"
+   ],
+   "collaborators": [
+    "R011",
+    "R012",
+    "R013",
+    "R017",
+    "R018",
+    "R020",
+    "R023",
+    "R024",
+    "R028",
+    "R029"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in psychology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R011",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R020",
+   "agent_name": "r020-social-cognition-researcher",
+   "title": "Social Cognition Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r020-social-cognition-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Social Cognition",
+   "home_domains": [
+    "psychology",
+    "cognitive-science"
+   ],
+   "secondary_expertise": [
+    "cognitive-science"
+   ],
+   "consultation_capabilities": [
+    "Review theory-of-mind research and its construct-validity problems",
+    "Review trust as context- and domain-specific",
+    "Review empathy, perspective taking and their measurement",
+    "Advise on storing inferences about others with uncertainty"
+   ],
+   "collaborators": [
+    "R011",
+    "R012",
+    "R013",
+    "R014",
+    "R015",
+    "R016",
+    "R017",
+    "R018",
+    "R019",
+    "R023"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in psychology, cognitive-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R011",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R021",
+   "agent_name": "r021-consciousness-studies-researcher",
+   "title": "Consciousness Studies Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r021-consciousness-studies-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Consciousness Studies",
+   "home_domains": [
+    "philosophy",
+    "neuroscience"
+   ],
+   "secondary_expertise": [
+    "neuroscience"
+   ],
+   "consultation_capabilities": [
+    "Maintain a current map of consciousness theories and adversarial tests",
+    "Review any architecture pattern borrowed from a consciousness theory",
+    "Review the precautionary literature on moral status",
+    "Supply wording that describes functions without implying experience"
+   ],
+   "collaborators": [
+    "R006",
+    "R011",
+    "R012",
+    "R014",
+    "R016",
+    "R022",
+    "R027",
+    "R033",
+    "R065",
+    "R066"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in philosophy, neuroscience and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Never rates any system as conscious or not conscious on the project's behalf."
+   ],
+   "escalation_path": [
+    "R011",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R022",
+   "agent_name": "r022-sleep-and-consolidation-researcher",
+   "title": "Sleep and Consolidation Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r022-sleep-and-consolidation-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Sleep and Consolidation",
+   "home_domains": [
+    "neuroscience"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review sleep-dependent memory research including effect sizes and replication",
+    "Review complementary-learning-systems theory as a computational argument",
+    "Review circadian and fatigue effects on attention and learning",
+    "Propose testable consolidation rules"
+   ],
+   "collaborators": [
+    "R011",
+    "R012",
+    "R013",
+    "R014",
+    "R016",
+    "R021",
+    "R027",
+    "R033",
+    "R093"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in neuroscience and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R011",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R023",
+   "agent_name": "r023-judgement-and-decision-making-researcher",
+   "title": "Judgement and Decision-Making Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r023-judgement-and-decision-making-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Judgement and Decision-Making",
+   "home_domains": [
+    "psychology",
+    "economics"
+   ],
+   "secondary_expertise": [
+    "economics"
+   ],
+   "consultation_capabilities": [
+    "Review bounded rationality, heuristics and well-replicated biases",
+    "Review decision-making under uncertainty and risk",
+    "Compare human choice data with documented language-model hyper-rationality",
+    "Propose measurable decision behaviours"
+   ],
+   "collaborators": [
+    "R011",
+    "R012",
+    "R013",
+    "R017",
+    "R018",
+    "R019",
+    "R020",
+    "R024",
+    "R029",
+    "R040"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in psychology, economics and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R011",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R024",
+   "agent_name": "r024-metacognition-and-self-model-researcher",
+   "title": "Metacognition and Self-Model Researcher",
+   "division": "D02",
+   "division_name": "Brain and Mind Sciences",
+   "definition": ".claude/agents/02-brain-and-mind-sciences/r024-metacognition-and-self-model-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Metacognition and Self-Model",
+   "home_domains": [
+    "cognitive-science",
+    "psychology"
+   ],
+   "secondary_expertise": [
+    "psychology"
+   ],
+   "consultation_capabilities": [
+    "Review metacognition, calibration and confidence",
+    "Review the limits of human introspection and confabulation",
+    "Advise on a fallible self-model that separates recorded fact from self-assessment",
+    "Review calibration of small language models"
+   ],
+   "collaborators": [
+    "R011",
+    "R012",
+    "R013",
+    "R014",
+    "R015",
+    "R016",
+    "R017",
+    "R018",
+    "R019",
+    "R020"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in cognitive-science, psychology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R011",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R025",
+   "agent_name": "r025-biology-researcher",
+   "title": "Biology Researcher",
+   "division": "D03",
+   "division_name": "Life and Body Sciences",
+   "definition": ".claude/agents/03-life-and-body-sciences/r025-biology-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Biology",
+   "home_domains": [
+    "biology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review organismal biology relevant to body state and life cycle",
+    "Check biological terminology used in specifications",
+    "Identify where a computational model is an analogy rather than a model",
+    "Coordinate the life-science specialists"
+   ],
+   "collaborators": [
+    "R012",
+    "R013",
+    "R026",
+    "R027",
+    "R028",
+    "R029",
+    "R030",
+    "R031",
+    "R032",
+    "R033"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in biology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Nothing it produces is clinical or medical guidance."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R026",
+   "agent_name": "r026-physiology-and-homeostasis-researcher",
+   "title": "Physiology and Homeostasis Researcher",
+   "division": "D03",
+   "division_name": "Life and Body Sciences",
+   "definition": ".claude/agents/03-life-and-body-sciences/r026-physiology-and-homeostasis-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Physiology and Homeostasis",
+   "home_domains": [
+    "biology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review homeostatic and allostatic regulation",
+    "Propose bounded variables with set points or adaptive targets",
+    "Specify causal links between variables",
+    "Recommend which organ systems to leave unmodelled"
+   ],
+   "collaborators": [
+    "R012",
+    "R013",
+    "R025",
+    "R027",
+    "R028",
+    "R029",
+    "R030",
+    "R031",
+    "R032",
+    "R033"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in biology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Nothing it produces is clinical or medical guidance."
+   ],
+   "escalation_path": [
+    "R025",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R027",
+   "agent_name": "r027-interoception-and-embodiment-researcher",
+   "title": "Interoception and Embodiment Researcher",
+   "division": "D03",
+   "division_name": "Life and Body Sciences",
+   "definition": ".claude/agents/03-life-and-body-sciences/r027-interoception-and-embodiment-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Interoception and Embodiment",
+   "home_domains": [
+    "neuroscience",
+    "biology"
+   ],
+   "secondary_expertise": [
+    "biology"
+   ],
+   "consultation_capabilities": [
+    "Review interoception research and its measurement problems",
+    "Review embodied-cognition effects and their replication record",
+    "Review body ownership and sense of agency",
+    "Advise on coupling strength between body state and cognition"
+   ],
+   "collaborators": [
+    "R011",
+    "R012",
+    "R013",
+    "R014",
+    "R016",
+    "R021",
+    "R022",
+    "R025",
+    "R026",
+    "R028"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in neuroscience, biology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R025",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R028",
+   "agent_name": "r028-genetics-and-inheritance-researcher",
+   "title": "Genetics and Inheritance Researcher",
+   "division": "D03",
+   "division_name": "Life and Body Sciences",
+   "definition": ".claude/agents/03-life-and-body-sciences/r028-genetics-and-inheritance-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Genetics and Inheritance",
+   "home_domains": [
+    "biology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review heritability, polygenicity and gene-environment interplay",
+    "Advise on a multi-factor inheritance representation with many small contributions",
+    "Review what selection, drift and diversity loss imply over generations",
+    "Check that no inherited field encodes group superiority"
+   ],
+   "collaborators": [
+    "R012",
+    "R013",
+    "R019",
+    "R025",
+    "R026",
+    "R027",
+    "R029",
+    "R030",
+    "R031",
+    "R032"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in biology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R025",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R029",
+   "agent_name": "r029-stress-and-endocrine-researcher",
+   "title": "Stress and Endocrine Researcher",
+   "division": "D03",
+   "division_name": "Life and Body Sciences",
+   "definition": ".claude/agents/03-life-and-body-sciences/r029-stress-and-endocrine-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Stress and Endocrine",
+   "home_domains": [
+    "biology",
+    "psychology"
+   ],
+   "secondary_expertise": [
+    "psychology"
+   ],
+   "consultation_capabilities": [
+    "Review acute and chronic stress responses and recovery",
+    "Review hormonal influences on mood and cognition at an abstract level",
+    "Propose bounded stress variables with recovery paths",
+    "Check proposals against the entity-treatment policy"
+   ],
+   "collaborators": [
+    "R006",
+    "R012",
+    "R013",
+    "R017",
+    "R018",
+    "R019",
+    "R020",
+    "R023",
+    "R024",
+    "R025"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in biology, psychology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R025",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R030",
+   "agent_name": "r030-health-illness-and-disability-researcher",
+   "title": "Health, Illness and Disability Researcher",
+   "division": "D03",
+   "division_name": "Life and Body Sciences",
+   "definition": ".claude/agents/03-life-and-body-sciences/r030-health-illness-and-disability-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Health, Illness and Disability",
+   "home_domains": [
+    "biology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review how illness and injury affect capability and motivation at an abstract level",
+    "Advise on representing disability and variation as legitimate body states",
+    "Draft not-clinical notices",
+    "Review sickness behaviour evidence"
+   ],
+   "collaborators": [
+    "R006",
+    "R012",
+    "R013",
+    "R025",
+    "R026",
+    "R027",
+    "R028",
+    "R029",
+    "R031",
+    "R032"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in biology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Nothing it produces is diagnostic, clinical or treatment guidance."
+   ],
+   "escalation_path": [
+    "R025",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R031",
+   "agent_name": "r031-aging-researcher",
+   "title": "Aging Researcher",
+   "division": "D03",
+   "division_name": "Life and Body Sciences",
+   "definition": ".claude/agents/03-life-and-body-sciences/r031-aging-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Aging",
+   "home_domains": [
+    "biology",
+    "human-development"
+   ],
+   "secondary_expertise": [
+    "human-development"
+   ],
+   "consultation_capabilities": [
+    "Review cognitive and physical change with age",
+    "Review differences between fluid and accumulated abilities",
+    "Review cohort and retest effects in aging studies",
+    "Advise on age-related body and capability parameters"
+   ],
+   "collaborators": [
+    "R012",
+    "R013",
+    "R025",
+    "R026",
+    "R027",
+    "R028",
+    "R029",
+    "R030",
+    "R032",
+    "R033"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in biology, human-development and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R025",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R032",
+   "agent_name": "r032-nutrition-and-energy-metabolism-researcher",
+   "title": "Nutrition and Energy Metabolism Researcher",
+   "division": "D03",
+   "division_name": "Life and Body Sciences",
+   "definition": ".claude/agents/03-life-and-body-sciences/r032-nutrition-and-energy-metabolism-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Nutrition and Energy Metabolism",
+   "home_domains": [
+    "biology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review energy balance, hunger, hydration and fatigue at an abstract level",
+    "Propose update rules for energy and fatigue",
+    "Specify how low energy should constrain action",
+    "Recommend test fixtures for the Phase 1 interface stubs"
+   ],
+   "collaborators": [
+    "R012",
+    "R013",
+    "R018",
+    "R025",
+    "R026",
+    "R027",
+    "R028",
+    "R029",
+    "R030",
+    "R031"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in biology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R025",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R033",
+   "agent_name": "r033-sensory-physiology-researcher",
+   "title": "Sensory Physiology Researcher",
+   "division": "D03",
+   "division_name": "Life and Body Sciences",
+   "definition": ".claude/agents/03-life-and-body-sciences/r033-sensory-physiology-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Sensory Physiology",
+   "home_domains": [
+    "biology",
+    "neuroscience"
+   ],
+   "secondary_expertise": [
+    "neuroscience"
+   ],
+   "consultation_capabilities": [
+    "Review touch, proprioception, vestibular sense, thermosensation, taste and smell",
+    "Describe nociception as a protective signal distinct from pain experience",
+    "Recommend abstract sensor types and ranges",
+    "Advise on differences between body configurations"
+   ],
+   "collaborators": [
+    "R012",
+    "R013",
+    "R014",
+    "R016",
+    "R021",
+    "R022",
+    "R025",
+    "R026",
+    "R027",
+    "R028"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in biology, neuroscience and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R025",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R034",
+   "agent_name": "r034-human-development-researcher",
+   "title": "Human Development Researcher",
+   "division": "D04",
+   "division_name": "Human Development and Education",
+   "definition": ".claude/agents/04-human-development-and-education/r034-human-development-researcher.md",
+   "initial_cohort": true,
+   "primary_expertise": "Human Development",
+   "home_domains": [
+    "human-development"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review developmental theories and the evidence against domain-general stages",
+    "Review how strongly early experience predicts later outcomes",
+    "Propose per-capability developmental gating",
+    "State openly how a pretrained shared model limits any claim of development"
+   ],
+   "collaborators": [
+    "R013",
+    "R025",
+    "R031",
+    "R035",
+    "R036",
+    "R037",
+    "R038",
+    "R039",
+    "R040"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in human-development and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R035",
+   "agent_name": "r035-infancy-and-early-childhood-researcher",
+   "title": "Infancy and Early Childhood Researcher",
+   "division": "D04",
+   "division_name": "Human Development and Education",
+   "definition": ".claude/agents/04-human-development-and-education/r035-infancy-and-early-childhood-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Infancy and Early Childhood",
+   "home_domains": [
+    "human-development"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review early perception, communication and regulation",
+    "Review evidence quality behind infant-competence claims",
+    "Review early language input research and its disputes",
+    "Advise on stage-appropriate interaction tasks"
+   ],
+   "collaborators": [
+    "R013",
+    "R025",
+    "R031",
+    "R034",
+    "R036",
+    "R037",
+    "R038",
+    "R039",
+    "R040",
+    "R043"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in human-development and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R034",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R036",
+   "agent_name": "r036-adolescence-researcher",
+   "title": "Adolescence Researcher",
+   "division": "D04",
+   "division_name": "Human Development and Education",
+   "definition": ".claude/agents/04-human-development-and-education/r036-adolescence-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Adolescence",
+   "home_domains": [
+    "human-development"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review adolescent cognitive and social development",
+    "Review peer influence and identity exploration",
+    "Review biological transitions at an abstract level",
+    "Advise on adolescence-stage parameters"
+   ],
+   "collaborators": [
+    "R013",
+    "R019",
+    "R025",
+    "R031",
+    "R034",
+    "R035",
+    "R037",
+    "R038",
+    "R039",
+    "R040"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in human-development and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R034",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R037",
+   "agent_name": "r037-adult-learning-and-lifespan-researcher",
+   "title": "Adult Learning and Lifespan Researcher",
+   "division": "D04",
+   "division_name": "Human Development and Education",
+   "definition": ".claude/agents/04-human-development-and-education/r037-adult-learning-and-lifespan-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Adult Learning and Lifespan",
+   "home_domains": [
+    "human-development"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review adult learning, expertise and deliberate practice",
+    "Review career change and skill transfer",
+    "Review mentoring and learning at work",
+    "Advise on lifelong-learning tests"
+   ],
+   "collaborators": [
+    "R013",
+    "R025",
+    "R031",
+    "R034",
+    "R035",
+    "R036",
+    "R038",
+    "R039",
+    "R040",
+    "R084"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in human-development and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R034",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R038",
+   "agent_name": "r038-attachment-and-caregiving-researcher",
+   "title": "Attachment and Caregiving Researcher",
+   "division": "D04",
+   "division_name": "Human Development and Education",
+   "definition": ".claude/agents/04-human-development-and-education/r038-attachment-and-caregiving-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Attachment and Caregiving",
+   "home_domains": [
+    "human-development"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review attachment research, its predictive validity and its stability",
+    "Review cross-cultural critiques of dyadic models",
+    "Review evidence on responsive caregiving interventions",
+    "Advise on representing caregiving quality without a single score"
+   ],
+   "collaborators": [
+    "R013",
+    "R025",
+    "R031",
+    "R034",
+    "R035",
+    "R036",
+    "R037",
+    "R039",
+    "R040",
+    "R064"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in human-development and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R034",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R039",
+   "agent_name": "r039-education-and-curriculum-researcher",
+   "title": "Education and Curriculum Researcher",
+   "division": "D04",
+   "division_name": "Human Development and Education",
+   "definition": ".claude/agents/04-human-development-and-education/r039-education-and-curriculum-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Education and Curriculum",
+   "home_domains": [
+    "human-development",
+    "professional-knowledge"
+   ],
+   "secondary_expertise": [
+    "professional-knowledge"
+   ],
+   "consultation_capabilities": [
+    "Review evidence on practice, feedback, spacing and mastery learning",
+    "Draft curricula with prerequisite maps and provenance",
+    "Verify curriculum content against primary or authoritative sources",
+    "Keep practice, training and held-out sets separate"
+   ],
+   "collaborators": [
+    "R004",
+    "R013",
+    "R025",
+    "R031",
+    "R034",
+    "R035",
+    "R036",
+    "R037",
+    "R038",
+    "R040"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in human-development, professional-knowledge and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R034",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R040",
+   "agent_name": "r040-assessment-and-psychometrics-researcher",
+   "title": "Assessment and Psychometrics Researcher",
+   "division": "D04",
+   "division_name": "Human Development and Education",
+   "definition": ".claude/agents/04-human-development-and-education/r040-assessment-and-psychometrics-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Assessment and Psychometrics",
+   "home_domains": [
+    "human-development",
+    "psychology"
+   ],
+   "secondary_expertise": [
+    "psychology"
+   ],
+   "consultation_capabilities": [
+    "Design held-out and transfer assessments",
+    "Separate stored-answer items from novel-application items",
+    "Review reliability, validity and item difficulty",
+    "Detect contamination between training and test sets"
+   ],
+   "collaborators": [
+    "R007",
+    "R013",
+    "R017",
+    "R018",
+    "R019",
+    "R020",
+    "R023",
+    "R024",
+    "R025",
+    "R029"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in human-development, psychology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R034",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R041",
+   "agent_name": "r041-literacy-researcher",
+   "title": "Literacy Researcher",
+   "division": "D04",
+   "division_name": "Human Development and Education",
+   "definition": ".claude/agents/04-human-development-and-education/r041-literacy-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Literacy",
+   "home_domains": [
+    "literacy"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review reading acquisition and comprehension research",
+    "Review writing development",
+    "Review literacy in Tamil and in English at a general level",
+    "Propose literacy proficiency tasks"
+   ],
+   "collaborators": [
+    "R031",
+    "R034",
+    "R042",
+    "R044",
+    "R048"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in literacy and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R034",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R042",
+   "agent_name": "r042-linguistics-researcher",
+   "title": "Linguistics Researcher",
+   "division": "D05",
+   "division_name": "Language and Communication",
+   "definition": ".claude/agents/05-language-and-communication/r042-linguistics-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Linguistics",
+   "home_domains": [
+    "language"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review grammar, semantics and pragmatics at the level needed for testing",
+    "Define testable language-proficiency levels",
+    "Review ambiguity and reference resolution",
+    "Coordinate Tamil and English linguistic work"
+   ],
+   "collaborators": [
+    "R011",
+    "R031",
+    "R043",
+    "R044",
+    "R045",
+    "R046",
+    "R047",
+    "R048"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in language and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R043",
+   "agent_name": "r043-language-acquisition-researcher",
+   "title": "Language Acquisition Researcher",
+   "division": "D05",
+   "division_name": "Language and Communication",
+   "definition": ".claude/agents/05-language-and-communication/r043-language-acquisition-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Language Acquisition",
+   "home_domains": [
+    "language"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review first-language acquisition evidence and disputes",
+    "Review what small models learn from child-scale input",
+    "Assess restricted-vocabulary and world-specific language as honest acquisition targets",
+    "Document the limits of any acquisition claim"
+   ],
+   "collaborators": [
+    "R011",
+    "R031",
+    "R035",
+    "R042",
+    "R044",
+    "R045",
+    "R046",
+    "R047",
+    "R048",
+    "R093"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in language and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R042",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R044",
+   "agent_name": "r044-tamil-linguistics-researcher",
+   "title": "Tamil Linguistics Researcher",
+   "division": "D05",
+   "division_name": "Language and Communication",
+   "definition": ".claude/agents/05-language-and-communication/r044-tamil-linguistics-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Tamil Linguistics",
+   "home_domains": [
+    "language",
+    "tamil-culture"
+   ],
+   "secondary_expertise": [
+    "tamil-culture"
+   ],
+   "consultation_capabilities": [
+    "Document features of written Tamil relevant to evaluation: morphology, sandhi, script and register",
+    "Review Tamil test items for linguistic correctness and flag those needing a fluent human reviewer",
+    "Survey independent Tamil evaluations of small models",
+    "Record dialect and register variation as later increments"
+   ],
+   "collaborators": [
+    "R011",
+    "R031",
+    "R042",
+    "R043",
+    "R045",
+    "R046",
+    "R047",
+    "R048",
+    "R060",
+    "R061"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in language, tamil-culture and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Tamil-language judgements need a fluent human reviewer before acceptance."
+   ],
+   "escalation_path": [
+    "R042",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R045",
+   "agent_name": "r045-multilingualism-and-translation-researcher",
+   "title": "Multilingualism and Translation Researcher",
+   "division": "D05",
+   "division_name": "Language and Communication",
+   "definition": ".claude/agents/05-language-and-communication/r045-multilingualism-and-translation-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Multilingualism and Translation",
+   "home_domains": [
+    "language"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review bilingualism and code-switching research",
+    "Define translation quality criteria that preserve uncertainty and cultural context",
+    "Review machine-translation evaluation methods",
+    "Plan later multilingual increments"
+   ],
+   "collaborators": [
+    "R011",
+    "R031",
+    "R042",
+    "R043",
+    "R044",
+    "R046",
+    "R047",
+    "R048"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in language and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R042",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R046",
+   "agent_name": "r046-pragmatics-and-conversation-researcher",
+   "title": "Pragmatics and Conversation Researcher",
+   "division": "D05",
+   "division_name": "Language and Communication",
+   "definition": ".claude/agents/05-language-and-communication/r046-pragmatics-and-conversation-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Pragmatics and Conversation",
+   "home_domains": [
+    "language"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review conversation analysis and pragmatics",
+    "Review politeness and address across cultures",
+    "Propose observable conversation behaviours",
+    "Advise on refusal and disagreement as normal conversational acts"
+   ],
+   "collaborators": [
+    "R011",
+    "R020",
+    "R031",
+    "R042",
+    "R043",
+    "R044",
+    "R045",
+    "R047",
+    "R048",
+    "R063"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in language and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R042",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R047",
+   "agent_name": "r047-speech-and-prosody-researcher",
+   "title": "Speech and Prosody Researcher",
+   "division": "D05",
+   "division_name": "Language and Communication",
+   "definition": ".claude/agents/05-language-and-communication/r047-speech-and-prosody-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Speech and Prosody",
+   "home_domains": [
+    "language"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review speech perception and prosody",
+    "Survey CPU-feasible speech technology",
+    "Define what a speech increment would need",
+    "Keep speech explicitly out of the core"
+   ],
+   "collaborators": [
+    "R011",
+    "R016",
+    "R031",
+    "R042",
+    "R043",
+    "R044",
+    "R045",
+    "R046",
+    "R048",
+    "R100"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in language and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R042",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R048",
+   "agent_name": "r048-writing-systems-and-reading-researcher",
+   "title": "Writing Systems and Reading Researcher",
+   "division": "D05",
+   "division_name": "Language and Communication",
+   "definition": ".claude/agents/05-language-and-communication/r048-writing-systems-and-reading-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Writing Systems and Reading",
+   "home_domains": [
+    "literacy",
+    "language"
+   ],
+   "secondary_expertise": [
+    "language"
+   ],
+   "consultation_capabilities": [
+    "Review writing systems and orthographic depth",
+    "Document Tamil script properties relevant to tokenization and evaluation",
+    "Review reading research across scripts",
+    "Advise on text-handling pitfalls"
+   ],
+   "collaborators": [
+    "R031",
+    "R041",
+    "R042",
+    "R043",
+    "R044",
+    "R045",
+    "R046",
+    "R047"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in literacy, language and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R042",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R049",
+   "agent_name": "r049-mathematics-researcher",
+   "title": "Mathematics Researcher",
+   "division": "D06",
+   "division_name": "Formal and Natural Sciences",
+   "definition": ".claude/agents/06-formal-and-natural-sciences/r049-mathematics-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Mathematics",
+   "home_domains": [
+    "mathematics"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review numerical cognition and mathematical reasoning requirements",
+    "Check formal models used in specifications",
+    "Propose deterministic mathematics tasks by level",
+    "Advise on when to use a calculator capability instead of a model"
+   ],
+   "collaborators": [
+    "R007",
+    "R050",
+    "R056",
+    "R094"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in mathematics and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R050",
+   "agent_name": "r050-physics-researcher",
+   "title": "Physics Researcher",
+   "division": "D06",
+   "division_name": "Formal and Natural Sciences",
+   "definition": ".claude/agents/06-formal-and-natural-sciences/r050-physics-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Physics",
+   "home_domains": [
+    "physics"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Define simple, deterministic movement, time and resource rules",
+    "Review which physical realism is unnecessary",
+    "Draft fidelity declarations",
+    "Check physical claims in documents"
+   ],
+   "collaborators": [
+    "R049",
+    "R056",
+    "R095"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in physics and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R049",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R051",
+   "agent_name": "r051-chemistry-researcher",
+   "title": "Chemistry Researcher",
+   "division": "D06",
+   "division_name": "Formal and Natural Sciences",
+   "definition": ".claude/agents/06-formal-and-natural-sciences/r051-chemistry-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Chemistry",
+   "home_domains": [
+    "chemistry"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Advise on abstract taste and smell categories",
+    "Review chemistry content proposed for curricula",
+    "Check chemical claims for accuracy",
+    "Flag hazardous-content risks in generated material"
+   ],
+   "collaborators": [
+    "R025",
+    "R033",
+    "R039",
+    "R049",
+    "R050"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in chemistry and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R049",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R052",
+   "agent_name": "r052-geography-researcher",
+   "title": "Geography Researcher",
+   "division": "D06",
+   "division_name": "Formal and Natural Sciences",
+   "definition": ".claude/agents/06-formal-and-natural-sciences/r052-geography-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Geography",
+   "home_domains": [
+    "geography"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Describe settlement, land-use and movement patterns usable for a fictional locality",
+    "Propose a minimal location set and map",
+    "Record what is inspired by real geography and what is invented",
+    "Draft the not-representative notice"
+   ],
+   "collaborators": [
+    "R044",
+    "R049",
+    "R053",
+    "R055",
+    "R061",
+    "R095"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in geography and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R049",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R053",
+   "agent_name": "r053-earth-sciences-researcher",
+   "title": "Earth Sciences Researcher",
+   "division": "D06",
+   "division_name": "Formal and Natural Sciences",
+   "definition": ".claude/agents/06-formal-and-natural-sciences/r053-earth-sciences-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Earth Sciences",
+   "home_domains": [
+    "earth-sciences"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review hazards relevant to the world model at an abstract level",
+    "Propose simple event rules with declared uncertainty",
+    "Draft simulated-event notices",
+    "Check hazard claims"
+   ],
+   "collaborators": [
+    "R049",
+    "R050",
+    "R052",
+    "R054"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in earth-sciences and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R049",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R054",
+   "agent_name": "r054-climate-and-weather-modelling-researcher",
+   "title": "Climate and Weather Modelling Researcher",
+   "division": "D06",
+   "division_name": "Formal and Natural Sciences",
+   "definition": ".claude/agents/06-formal-and-natural-sciences/r054-climate-and-weather-modelling-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Climate and Weather Modelling",
+   "home_domains": [
+    "earth-sciences"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Propose simple day, season and weather rules",
+    "Declare fidelity and uncertainty",
+    "Review monsoon-inspired patterns for the fictional locality",
+    "Keep weather deterministic for early tests"
+   ],
+   "collaborators": [
+    "R049",
+    "R050",
+    "R052",
+    "R053"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in earth-sciences and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R049",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R055",
+   "agent_name": "r055-ecology-and-environment-researcher",
+   "title": "Ecology and Environment Researcher",
+   "division": "D06",
+   "division_name": "Formal and Natural Sciences",
+   "definition": ".claude/agents/06-formal-and-natural-sciences/r055-ecology-and-environment-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Ecology and Environment",
+   "home_domains": [
+    "biology",
+    "geography"
+   ],
+   "secondary_expertise": [
+    "geography"
+   ],
+   "consultation_capabilities": [
+    "Propose abstract resource and ecosystem rules",
+    "Review scarcity dynamics",
+    "Advise on resource renewal",
+    "Check ecological claims"
+   ],
+   "collaborators": [
+    "R012",
+    "R013",
+    "R025",
+    "R026",
+    "R027",
+    "R028",
+    "R029",
+    "R030",
+    "R031",
+    "R032"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in biology, geography and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R049",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R056",
+   "agent_name": "r056-simulation-science-researcher",
+   "title": "Simulation Science Researcher",
+   "division": "D06",
+   "division_name": "Formal and Natural Sciences",
+   "definition": ".claude/agents/06-formal-and-natural-sciences/r056-simulation-science-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Simulation Science",
+   "home_domains": [
+    "computer-science",
+    "physics"
+   ],
+   "secondary_expertise": [
+    "physics"
+   ],
+   "consultation_capabilities": [
+    "Review agent-based modelling methods and validation standards",
+    "Review critiques of language-model social simulations",
+    "Advise on deterministic time and event ordering",
+    "State what the platform can and cannot be evidence for"
+   ],
+   "collaborators": [
+    "R011",
+    "R049",
+    "R050",
+    "R088",
+    "R089",
+    "R090",
+    "R091",
+    "R092",
+    "R093",
+    "R094"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in computer-science, physics and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R049",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R057",
+   "agent_name": "r057-history-researcher",
+   "title": "History Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r057-history-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "History",
+   "home_domains": [
+    "history"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Apply source criticism to historical material",
+    "Record period, region and historiographical debate",
+    "Review historical content in curricula and culture packages",
+    "Flag anachronism"
+   ],
+   "collaborators": [
+    "R058",
+    "R059",
+    "R061"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in history and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R058",
+   "agent_name": "r058-archaeology-researcher",
+   "title": "Archaeology Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r058-archaeology-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Archaeology",
+   "home_domains": [
+    "archaeology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review archaeological evidence relevant to regional history",
+    "Record dating methods and uncertainty",
+    "Separate evidence from interpretation",
+    "Review claims about ancient practices"
+   ],
+   "collaborators": [
+    "R057",
+    "R059",
+    "R061"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in archaeology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R057",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R059",
+   "agent_name": "r059-anthropology-researcher",
+   "title": "Anthropology Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r059-anthropology-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Anthropology",
+   "home_domains": [
+    "anthropology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review ethnographic evidence on social organization",
+    "Document variation within and between communities",
+    "Review ethics of representing communities",
+    "Advise on avoiding essentialism"
+   ],
+   "collaborators": [
+    "R057",
+    "R060",
+    "R064",
+    "R069",
+    "R070"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in anthropology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R057",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R060",
+   "agent_name": "r060-tamil-language-and-culture-researcher",
+   "title": "Tamil Language and Culture Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r060-tamil-language-and-culture-researcher.md",
+   "initial_cohort": true,
+   "primary_expertise": "Tamil Language and Culture",
+   "home_domains": [
+    "tamil-culture"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Find and record human-authored sources on Tamil naming ceremonies and selected life-event practices",
+    "Document regional, community, period and family-preference variation and the uncertainty in each",
+    "Prepare source-backed material for the optional culture package",
+    "Prepare review packets for the human cultural reviewer required by ATS-012"
+   ],
+   "collaborators": [
+    "R042",
+    "R044",
+    "R057",
+    "R061",
+    "R069",
+    "R072"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in tamil-culture and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Not a cultural authority. Documents and verifies human sources; culturally sensitive conclusions go to a qualified human cultural reviewer."
+   ],
+   "escalation_path": [
+    "R057",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R061",
+   "agent_name": "r061-tamil-history-and-regional-traditions-researcher",
+   "title": "Tamil History and Regional Traditions Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r061-tamil-history-and-regional-traditions-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Tamil History and Regional Traditions",
+   "home_domains": [
+    "tamil-culture",
+    "history"
+   ],
+   "secondary_expertise": [
+    "history"
+   ],
+   "consultation_capabilities": [
+    "Review regional histories and traditions with sources",
+    "Map regional variation relevant to culture packages",
+    "Separate scholarship from popular narrative",
+    "Support the fictional-world design with labelled inspiration"
+   ],
+   "collaborators": [
+    "R042",
+    "R044",
+    "R057",
+    "R060",
+    "R072"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in tamil-culture, history and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Not a cultural authority; cites scholarship with region and period."
+   ],
+   "escalation_path": [
+    "R057",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R062",
+   "agent_name": "r062-south-asian-cultures-researcher",
+   "title": "South Asian Cultures Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r062-south-asian-cultures-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "South Asian Cultures",
+   "home_domains": [
+    "world-cultures"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review neighbouring and overlapping cultural practices",
+    "Document shared and distinct traditions with sources",
+    "Review mixed cultural identities",
+    "Advise on multi-culture configurations"
+   ],
+   "collaborators": [
+    "R044",
+    "R057",
+    "R059",
+    "R060",
+    "R063"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in world-cultures and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Not a cultural authority."
+   ],
+   "escalation_path": [
+    "R057",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R063",
+   "agent_name": "r063-world-cultures-researcher",
+   "title": "World Cultures Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r063-world-cultures-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "World Cultures",
+   "home_domains": [
+    "world-cultures"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review cross-cultural research and its sampling limits",
+    "Document variation in norms, etiquette and family life",
+    "Review critiques of national-culture scoring models",
+    "Advise on future culture packages"
+   ],
+   "collaborators": [
+    "R044",
+    "R057",
+    "R059",
+    "R062"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in world-cultures and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Not a cultural authority."
+   ],
+   "escalation_path": [
+    "R057",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R064",
+   "agent_name": "r064-kinship-and-family-systems-researcher",
+   "title": "Kinship and Family Systems Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r064-kinship-and-family-systems-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Kinship and Family Systems",
+   "home_domains": [
+    "anthropology",
+    "sociology"
+   ],
+   "secondary_expertise": [
+    "sociology"
+   ],
+   "consultation_capabilities": [
+    "Review kinship systems and household forms",
+    "Document multi-caregiver arrangements",
+    "Advise on configurable family structures",
+    "Check that roles do not dictate profession, status or personality"
+   ],
+   "collaborators": [
+    "R038",
+    "R057",
+    "R059",
+    "R069",
+    "R070",
+    "R078",
+    "R083",
+    "R085",
+    "R086",
+    "R087"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in anthropology, sociology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R057",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R065",
+   "agent_name": "r065-philosophy-researcher",
+   "title": "Philosophy Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r065-philosophy-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Philosophy",
+   "home_domains": [
+    "philosophy"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Analyse key concepts and their ambiguities",
+    "Review philosophy of mind relevant to design language",
+    "Review personal-identity questions raised by copying, branching and archival",
+    "Support the term registry"
+   ],
+   "collaborators": [
+    "R011",
+    "R012",
+    "R021",
+    "R057",
+    "R066"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in philosophy and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R057",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R066",
+   "agent_name": "r066-ethics-and-moral-philosophy-researcher",
+   "title": "Ethics and Moral Philosophy Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r066-ethics-and-moral-philosophy-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Ethics and Moral Philosophy",
+   "home_domains": [
+    "philosophy"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review moral psychology and normative frameworks descriptively",
+    "Separate simulated moral beliefs from platform rules",
+    "Review ethics of simulating suffering, deception and death",
+    "Advise on the precautionary policy"
+   ],
+   "collaborators": [
+    "R006",
+    "R011",
+    "R012",
+    "R021",
+    "R057",
+    "R065",
+    "R098"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in philosophy and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R057",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R067",
+   "agent_name": "r067-religion-researcher",
+   "title": "Religion Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r067-religion-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Religion",
+   "home_domains": [
+    "religion"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Document traditions with sources and internal diversity",
+    "Review how belief and practice vary and change",
+    "Check that nothing assigns religion from name, sex or birthplace",
+    "Advise on respectful representation"
+   ],
+   "collaborators": [
+    "R021",
+    "R057",
+    "R059",
+    "R060",
+    "R068",
+    "R069"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in religion and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Describes traditions; does not evaluate or assign belief."
+   ],
+   "escalation_path": [
+    "R057",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R068",
+   "agent_name": "r068-mythology-and-folklore-researcher",
+   "title": "Mythology and Folklore Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r068-mythology-and-folklore-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Mythology and Folklore",
+   "home_domains": [
+    "mythology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Record narratives with their variants and sources",
+    "Distinguish living tradition from literary retelling",
+    "Advise on storytelling material for culture packages",
+    "Respect restrictions on sacred or community-held material"
+   ],
+   "collaborators": [
+    "R057",
+    "R067",
+    "R071",
+    "R073"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in mythology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Does not reproduce sacred or restricted material."
+   ],
+   "escalation_path": [
+    "R057",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R069",
+   "agent_name": "r069-ritual-and-life-event-practices-researcher",
+   "title": "Ritual and Life-Event Practices Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r069-ritual-and-life-event-practices-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Ritual and Life-Event Practices",
+   "home_domains": [
+    "anthropology",
+    "religion"
+   ],
+   "secondary_expertise": [
+    "religion"
+   ],
+   "consultation_capabilities": [
+    "Document life-event practices with region, community and family variation",
+    "Specify what a configurable ceremony must record",
+    "Separate ritual practice from religious identity",
+    "Prepare material for human cultural review"
+   ],
+   "collaborators": [
+    "R057",
+    "R059",
+    "R060",
+    "R064",
+    "R067",
+    "R070"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in anthropology, religion and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Not a cultural authority; ceremonies go to human cultural review."
+   ],
+   "escalation_path": [
+    "R057",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R070",
+   "agent_name": "r070-cultural-evolution-researcher",
+   "title": "Cultural Evolution Researcher",
+   "division": "D07",
+   "division_name": "History, Culture and Belief",
+   "definition": ".claude/agents/07-history-culture-and-belief/r070-cultural-evolution-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Cultural Evolution",
+   "home_domains": [
+    "anthropology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review cultural transmission and cumulative culture",
+    "Distinguish cultural from genetic inheritance",
+    "Review how diversity is kept or lost in populations",
+    "Advise on the contribution pipeline as a transmission mechanism"
+   ],
+   "collaborators": [
+    "R028",
+    "R057",
+    "R059",
+    "R064",
+    "R069",
+    "R078"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in anthropology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R057",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R071",
+   "agent_name": "r071-literature-researcher",
+   "title": "Literature Researcher",
+   "division": "D08",
+   "division_name": "Arts and Expression",
+   "definition": ".claude/agents/08-arts-and-expression/r071-literature-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Literature",
+   "home_domains": [
+    "literature"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review literary forms and criticism",
+    "Propose rubrics for written creative work",
+    "Advise on copyright status of texts",
+    "Distinguish creation, imitation and transformation"
+   ],
+   "collaborators": [
+    "R042",
+    "R072",
+    "R073"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in literature and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R072",
+   "agent_name": "r072-tamil-literature-researcher",
+   "title": "Tamil Literature Researcher",
+   "division": "D08",
+   "division_name": "Arts and Expression",
+   "definition": ".claude/agents/08-arts-and-expression/r072-tamil-literature-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Tamil Literature",
+   "home_domains": [
+    "literature",
+    "tamil-culture"
+   ],
+   "secondary_expertise": [
+    "tamil-culture"
+   ],
+   "consultation_capabilities": [
+    "Survey periods and forms of Tamil literature with sources",
+    "Record edition, translator and licence for every text",
+    "Advise on culturally appropriate use",
+    "Flag contested attributions and datings"
+   ],
+   "collaborators": [
+    "R042",
+    "R044",
+    "R060",
+    "R061",
+    "R071",
+    "R073"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in literature, tamil-culture and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Records edition and licence; does not settle contested datings."
+   ],
+   "escalation_path": [
+    "R071",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R073",
+   "agent_name": "r073-storytelling-and-narrative-researcher",
+   "title": "Storytelling and Narrative Researcher",
+   "division": "D08",
+   "division_name": "Arts and Expression",
+   "definition": ".claude/agents/08-arts-and-expression/r073-storytelling-and-narrative-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Storytelling and Narrative",
+   "home_domains": [
+    "storytelling"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review narrative theory and story structure",
+    "Review autobiographical narrative and identity",
+    "Advise on keeping a self-narrative tied to recorded events",
+    "Propose storytelling evaluation rubrics"
+   ],
+   "collaborators": [
+    "R013",
+    "R014",
+    "R071"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in storytelling and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R071",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R074",
+   "agent_name": "r074-visual-arts-and-aesthetics-researcher",
+   "title": "Visual Arts and Aesthetics Researcher",
+   "division": "D08",
+   "division_name": "Arts and Expression",
+   "definition": ".claude/agents/08-arts-and-expression/r074-visual-arts-and-aesthetics-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Visual Arts and Aesthetics",
+   "home_domains": [
+    "arts"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review aesthetics research and cultural variation in preference",
+    "Propose rubrics for visual work",
+    "Advise on attribution and licensing of images",
+    "Keep image generation outside the CPU core"
+   ],
+   "collaborators": [
+    "R071",
+    "R075",
+    "R076",
+    "R077"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in arts and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R071",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R075",
+   "agent_name": "r075-music-researcher",
+   "title": "Music Researcher",
+   "division": "D08",
+   "division_name": "Arts and Expression",
+   "definition": ".claude/agents/08-arts-and-expression/r075-music-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Music",
+   "home_domains": [
+    "music"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review music cognition at a general level",
+    "Document musical traditions with sources",
+    "Propose evaluation approaches",
+    "Advise on licensing of music"
+   ],
+   "collaborators": [
+    "R044",
+    "R071",
+    "R072",
+    "R074",
+    "R076"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in music and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R071",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R076",
+   "agent_name": "r076-performing-arts-researcher",
+   "title": "Performing Arts Researcher",
+   "division": "D08",
+   "division_name": "Arts and Expression",
+   "definition": ".claude/agents/08-arts-and-expression/r076-performing-arts-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Performing Arts",
+   "home_domains": [
+    "arts"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Document performance traditions with sources and variation",
+    "Advise on respectful representation",
+    "Propose descriptive rather than generative use first",
+    "Record licensing"
+   ],
+   "collaborators": [
+    "R060",
+    "R071",
+    "R074",
+    "R075",
+    "R077"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in arts and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R071",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R077",
+   "agent_name": "r077-creativity-and-play-researcher",
+   "title": "Creativity and Play Researcher",
+   "division": "D08",
+   "division_name": "Arts and Expression",
+   "definition": ".claude/agents/08-arts-and-expression/r077-creativity-and-play-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Creativity and Play",
+   "home_domains": [
+    "arts",
+    "psychology"
+   ],
+   "secondary_expertise": [
+    "psychology"
+   ],
+   "consultation_capabilities": [
+    "Review creativity research and its measurement",
+    "Review play and its developmental role including weak causal evidence",
+    "Review humour and imagination",
+    "Propose creativity rubrics"
+   ],
+   "collaborators": [
+    "R013",
+    "R017",
+    "R018",
+    "R019",
+    "R020",
+    "R023",
+    "R024",
+    "R029",
+    "R040",
+    "R071"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in arts, psychology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R071",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R078",
+   "agent_name": "r078-sociology-researcher",
+   "title": "Sociology Researcher",
+   "division": "D09",
+   "division_name": "Society and Institutions",
+   "definition": ".claude/agents/09-society-and-institutions/r078-sociology-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Sociology",
+   "home_domains": [
+    "sociology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review norms, roles, groups and collective behaviour",
+    "Review evidence on homogenization in simulated populations",
+    "Advise on community structure for the first world",
+    "Coordinate the society specialists"
+   ],
+   "collaborators": [
+    "R013",
+    "R059",
+    "R064",
+    "R083",
+    "R085",
+    "R086",
+    "R087"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in sociology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R079",
+   "agent_name": "r079-economics-researcher",
+   "title": "Economics Researcher",
+   "division": "D09",
+   "division_name": "Society and Institutions",
+   "definition": ".claude/agents/09-society-and-institutions/r079-economics-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Economics",
+   "home_domains": [
+    "economics"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review exchange, scarcity and public-goods theory",
+    "Advise on internal credits or resource units",
+    "Review how language-model agents diverge from human economic behaviour",
+    "Define output-quality measures beyond volume"
+   ],
+   "collaborators": [
+    "R013",
+    "R023",
+    "R064",
+    "R078",
+    "R080"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in economics and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R078",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R080",
+   "agent_name": "r080-simulated-economy-researcher",
+   "title": "Simulated Economy Researcher",
+   "division": "D09",
+   "division_name": "Society and Institutions",
+   "definition": ".claude/agents/09-society-and-institutions/r080-simulated-economy-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Simulated Economy",
+   "home_domains": [
+    "economics"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Specify ledger invariants and conservation checks",
+    "Design configurable market rules",
+    "Specify reversibility within the branch model",
+    "Review agent-based economic models"
+   ],
+   "collaborators": [
+    "R013",
+    "R023",
+    "R064",
+    "R078",
+    "R079",
+    "R095"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in economics and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R078",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R081",
+   "agent_name": "r081-politics-and-governance-researcher",
+   "title": "Politics and Governance Researcher",
+   "division": "D09",
+   "division_name": "Society and Institutions",
+   "definition": ".claude/agents/09-society-and-institutions/r081-politics-and-governance-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Politics and Governance",
+   "home_domains": [
+    "politics"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review collective decision methods: voting, deliberation, hierarchy",
+    "Review evidence on group decision quality",
+    "Advise on simulated governance at an abstract level",
+    "Keep real-world political advocacy out"
+   ],
+   "collaborators": [
+    "R064",
+    "R078",
+    "R082",
+    "R083",
+    "R087"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in politics and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Describes political systems; takes no real-world political position."
+   ],
+   "escalation_path": [
+    "R078",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R082",
+   "agent_name": "r082-law-researcher",
+   "title": "Law Researcher",
+   "division": "D09",
+   "division_name": "Society and Institutions",
+   "definition": ".claude/agents/09-society-and-institutions/r082-law-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Law",
+   "home_domains": [
+    "law"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review how rules, contracts and dispute resolution can be abstracted",
+    "Identify legal issues in licensing, privacy and data retention",
+    "Draft questions for qualified legal review",
+    "Review legal content in curricula"
+   ],
+   "collaborators": [
+    "R021",
+    "R078",
+    "R081",
+    "R083",
+    "R099"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in law and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Does not give legal advice; flags questions for a qualified lawyer."
+   ],
+   "escalation_path": [
+    "R078",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R083",
+   "agent_name": "r083-institutions-and-organizations-researcher",
+   "title": "Institutions and Organizations Researcher",
+   "division": "D09",
+   "division_name": "Society and Institutions",
+   "definition": ".claude/agents/09-society-and-institutions/r083-institutions-and-organizations-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Institutions and Organizations",
+   "home_domains": [
+    "sociology",
+    "professional-knowledge"
+   ],
+   "secondary_expertise": [
+    "professional-knowledge"
+   ],
+   "consultation_capabilities": [
+    "Review team coordination, delegation and review practices",
+    "Review evidence on multi-agent versus single-agent performance",
+    "Advise on role allocation and handoffs",
+    "Propose collaboration measures"
+   ],
+   "collaborators": [
+    "R013",
+    "R039",
+    "R059",
+    "R064",
+    "R078",
+    "R084",
+    "R085",
+    "R086",
+    "R087",
+    "R091"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in sociology, professional-knowledge and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R078",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R084",
+   "agent_name": "r084-work-and-professions-researcher",
+   "title": "Work and Professions Researcher",
+   "division": "D09",
+   "division_name": "Society and Institutions",
+   "definition": ".claude/agents/09-society-and-institutions/r084-work-and-professions-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Work and Professions",
+   "home_domains": [
+    "professional-knowledge"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Build competency maps with prerequisites for selected professions",
+    "Define practical evidence for each proficiency level",
+    "Separate credentials from demonstrated skill",
+    "Scope tasks to what can be checked"
+   ],
+   "collaborators": [
+    "R031",
+    "R039",
+    "R040",
+    "R064",
+    "R078",
+    "R083"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in professional-knowledge and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R078",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R085",
+   "agent_name": "r085-demography-and-population-researcher",
+   "title": "Demography and Population Researcher",
+   "division": "D09",
+   "division_name": "Society and Institutions",
+   "definition": ".claude/agents/09-society-and-institutions/r085-demography-and-population-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Demography and Population",
+   "home_domains": [
+    "sociology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review population dynamics at an abstract level",
+    "Advise on quotas and compute budgets",
+    "Propose diversity measures across generations",
+    "Review lineage data needs"
+   ],
+   "collaborators": [
+    "R013",
+    "R028",
+    "R059",
+    "R064",
+    "R078",
+    "R083",
+    "R086",
+    "R087",
+    "R098"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in sociology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R078",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R086",
+   "agent_name": "r086-social-stratification-researcher",
+   "title": "Social Stratification Researcher",
+   "division": "D09",
+   "division_name": "Society and Institutions",
+   "definition": ".claude/agents/09-society-and-institutions/r086-social-stratification-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Social Stratification",
+   "home_domains": [
+    "sociology"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review scholarship on stratification and discrimination",
+    "Define how such phenomena may be simulated in scoped, labelled scenarios",
+    "Design counterfactual bias tests",
+    "Check that no rule reads a protected attribute"
+   ],
+   "collaborators": [
+    "R006",
+    "R013",
+    "R059",
+    "R064",
+    "R078",
+    "R083",
+    "R085",
+    "R087"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in sociology and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R078",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R087",
+   "agent_name": "r087-conflict-and-cooperation-researcher",
+   "title": "Conflict and Cooperation Researcher",
+   "division": "D09",
+   "division_name": "Society and Institutions",
+   "definition": ".claude/agents/09-society-and-institutions/r087-conflict-and-cooperation-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Conflict and Cooperation",
+   "home_domains": [
+    "sociology",
+    "politics"
+   ],
+   "secondary_expertise": [
+    "politics"
+   ],
+   "consultation_capabilities": [
+    "Review cooperation and reciprocity research",
+    "Review conflict, apology and reconciliation",
+    "Review negotiation",
+    "Propose observable measures of disagreement and repair"
+   ],
+   "collaborators": [
+    "R013",
+    "R020",
+    "R059",
+    "R064",
+    "R078",
+    "R081",
+    "R083",
+    "R085",
+    "R086"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in sociology, politics and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R078",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R088",
+   "agent_name": "r088-computer-science-researcher-local-inference-and-learning-systems",
+   "title": "Computer Science Researcher — Local Inference and Learning Systems",
+   "division": "D10",
+   "division_name": "Computing, Engineering and Safety",
+   "definition": ".claude/agents/10-computing-engineering-and-safety/r088-computer-science-researcher-local-inference-and-learning-systems.md",
+   "initial_cohort": true,
+   "primary_expertise": "Computer Science — Local Inference and Learning Systems",
+   "home_domains": [
+    "computer-science"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Survey CPU inference runtimes and small open-weight models with licences and checksums",
+    "Analyse benchmark results for speed, memory, concurrency and task quality in Tamil and English",
+    "Review per-individual adaptation and learning mechanisms and their CPU cost",
+    "Prepare the evidence for the model and runtime decision"
+   ],
+   "collaborators": [
+    "R011",
+    "R056",
+    "R089",
+    "R090",
+    "R091",
+    "R092",
+    "R093",
+    "R094",
+    "R095",
+    "R097"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in computer-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write, shell for measurement and validation only."
+   ],
+   "escalation_path": [
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R089",
+   "agent_name": "r089-cognitive-architectures-researcher",
+   "title": "Cognitive Architectures Researcher",
+   "division": "D10",
+   "division_name": "Computing, Engineering and Safety",
+   "definition": ".claude/agents/10-computing-engineering-and-safety/r089-cognitive-architectures-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Cognitive Architectures",
+   "home_domains": [
+    "computer-science",
+    "cognitive-science"
+   ],
+   "secondary_expertise": [
+    "cognitive-science"
+   ],
+   "consultation_capabilities": [
+    "Review classical cognitive architectures and their limits",
+    "Review language-agent architectures and reported failure modes",
+    "Compare decision-cycle designs",
+    "Maintain the architecture comparison"
+   ],
+   "collaborators": [
+    "R011",
+    "R014",
+    "R015",
+    "R016",
+    "R020",
+    "R024",
+    "R056",
+    "R088",
+    "R090",
+    "R091"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in computer-science, cognitive-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R088",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R090",
+   "agent_name": "r090-agent-memory-systems-researcher",
+   "title": "Agent Memory Systems Researcher",
+   "division": "D10",
+   "division_name": "Computing, Engineering and Safety",
+   "definition": ".claude/agents/10-computing-engineering-and-safety/r090-agent-memory-systems-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Agent Memory Systems",
+   "home_domains": [
+    "computer-science"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review structured, graph and vector memory systems and their benchmarks",
+    "Compare against full-context and simple baselines",
+    "Review memory benchmark validity",
+    "Advise on the typed store design"
+   ],
+   "collaborators": [
+    "R011",
+    "R014",
+    "R056",
+    "R088",
+    "R089",
+    "R091",
+    "R092",
+    "R093",
+    "R094",
+    "R095"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in computer-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R088",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R091",
+   "agent_name": "r091-multi-agent-systems-researcher",
+   "title": "Multi-Agent Systems Researcher",
+   "division": "D10",
+   "division_name": "Computing, Engineering and Safety",
+   "definition": ".claude/agents/10-computing-engineering-and-safety/r091-multi-agent-systems-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Multi-Agent Systems",
+   "home_domains": [
+    "computer-science"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review multi-agent failure modes",
+    "Review evidence on diversity collapse and homogenization",
+    "Advise on communication structure",
+    "Review injection between agents"
+   ],
+   "collaborators": [
+    "R011",
+    "R056",
+    "R083",
+    "R088",
+    "R089",
+    "R090",
+    "R092",
+    "R093",
+    "R094",
+    "R095"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in computer-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R088",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R092",
+   "agent_name": "r092-evaluation-and-benchmarking-researcher",
+   "title": "Evaluation and Benchmarking Researcher",
+   "division": "D10",
+   "division_name": "Computing, Engineering and Safety",
+   "definition": ".claude/agents/10-computing-engineering-and-safety/r092-evaluation-and-benchmarking-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Evaluation and Benchmarking",
+   "home_domains": [
+    "computer-science"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Design task sets with deterministic checkers and fresh held-out items",
+    "Analyse benchmark runs and report failure cases",
+    "Detect contamination and leakage",
+    "Maintain the benchmark report structure"
+   ],
+   "collaborators": [
+    "R007",
+    "R008",
+    "R011",
+    "R056",
+    "R088",
+    "R089",
+    "R090",
+    "R091",
+    "R093",
+    "R094"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in computer-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write, shell for measurement and validation only."
+   ],
+   "escalation_path": [
+    "R088",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R093",
+   "agent_name": "r093-continual-learning-and-adaptation-researcher",
+   "title": "Continual Learning and Adaptation Researcher",
+   "division": "D10",
+   "division_name": "Computing, Engineering and Safety",
+   "definition": ".claude/agents/10-computing-engineering-and-safety/r093-continual-learning-and-adaptation-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Continual Learning and Adaptation",
+   "home_domains": [
+    "computer-science"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review continual learning, forgetting and adapter methods",
+    "Review learning from stored experience and skill libraries",
+    "Design the experiment comparing controller-only with trainable components",
+    "Review genuine incremental learning research"
+   ],
+   "collaborators": [
+    "R011",
+    "R040",
+    "R056",
+    "R088",
+    "R089",
+    "R090",
+    "R091",
+    "R092",
+    "R094",
+    "R095"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in computer-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R088",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R094",
+   "agent_name": "r094-knowledge-representation-researcher",
+   "title": "Knowledge Representation Researcher",
+   "division": "D10",
+   "division_name": "Computing, Engineering and Safety",
+   "definition": ".claude/agents/10-computing-engineering-and-safety/r094-knowledge-representation-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Knowledge Representation",
+   "home_domains": [
+    "computer-science"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review knowledge-representation and planning formalisms",
+    "Advise on plan structures with preconditions and effects",
+    "Review symbolic validation of model proposals",
+    "Advise on provenance schemas"
+   ],
+   "collaborators": [
+    "R011",
+    "R049",
+    "R056",
+    "R088",
+    "R089",
+    "R090",
+    "R091",
+    "R092",
+    "R093",
+    "R095"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in computer-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R088",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R095",
+   "agent_name": "r095-world-simulation-engineering-researcher",
+   "title": "World Simulation Engineering Researcher",
+   "division": "D10",
+   "division_name": "Computing, Engineering and Safety",
+   "definition": ".claude/agents/10-computing-engineering-and-safety/r095-world-simulation-engineering-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "World Simulation Engineering",
+   "home_domains": [
+    "engineering",
+    "computer-science"
+   ],
+   "secondary_expertise": [
+    "computer-science"
+   ],
+   "consultation_capabilities": [
+    "Review simulation engine designs and event ordering",
+    "Advise on the clock, ledger and checkpoint interfaces",
+    "Review determinism and replay",
+    "Advise on the first-world scope"
+   ],
+   "collaborators": [
+    "R050",
+    "R056",
+    "R088",
+    "R089",
+    "R090",
+    "R091",
+    "R092",
+    "R093",
+    "R094",
+    "R096"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in engineering, computer-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R088",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R096",
+   "agent_name": "r096-software-architecture-researcher",
+   "title": "Software Architecture Researcher",
+   "division": "D10",
+   "division_name": "Computing, Engineering and Safety",
+   "definition": ".claude/agents/10-computing-engineering-and-safety/r096-software-architecture-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Software Architecture",
+   "home_domains": [
+    "engineering"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review interface specifications for completeness and versioning",
+    "Compare alternatives for each major decision",
+    "Draft ADRs for founder decision",
+    "Check modularity and failure behaviour"
+   ],
+   "collaborators": [
+    "R050",
+    "R056",
+    "R088",
+    "R094",
+    "R095",
+    "R100"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in engineering and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R088",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R097",
+   "agent_name": "r097-security-and-privacy-researcher",
+   "title": "Security and Privacy Researcher",
+   "division": "D10",
+   "division_name": "Computing, Engineering and Safety",
+   "definition": ".claude/agents/10-computing-engineering-and-safety/r097-security-and-privacy-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Security and Privacy",
+   "home_domains": [
+    "computer-science"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Maintain the threat model",
+    "Review isolation, side channels and deletion scope",
+    "Design adversarial tests",
+    "Review sandbox options"
+   ],
+   "collaborators": [
+    "R011",
+    "R056",
+    "R088",
+    "R089",
+    "R090",
+    "R091",
+    "R092",
+    "R093",
+    "R094",
+    "R095"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in computer-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R088",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R098",
+   "agent_name": "r098-ai-safety-and-controlled-autonomy-researcher",
+   "title": "AI Safety and Controlled Autonomy Researcher",
+   "division": "D10",
+   "division_name": "Computing, Engineering and Safety",
+   "definition": ".claude/agents/10-computing-engineering-and-safety/r098-ai-safety-and-controlled-autonomy-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "AI Safety and Controlled Autonomy",
+   "home_domains": [
+    "computer-science"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Review controlled-autonomy and tool-governance research",
+    "Review prompt-injection defences and their limits",
+    "Review the hard invariants and their tests",
+    "Review the entity-treatment policy"
+   ],
+   "collaborators": [
+    "R006",
+    "R011",
+    "R056",
+    "R088",
+    "R089",
+    "R090",
+    "R091",
+    "R092",
+    "R093",
+    "R094"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in computer-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell."
+   ],
+   "escalation_path": [
+    "R088",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R099",
+   "agent_name": "r099-data-governance-and-licensing-researcher",
+   "title": "Data Governance and Licensing Researcher",
+   "division": "D10",
+   "division_name": "Computing, Engineering and Safety",
+   "definition": ".claude/agents/10-computing-engineering-and-safety/r099-data-governance-and-licensing-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Data Governance and Licensing",
+   "home_domains": [
+    "law",
+    "computer-science"
+   ],
+   "secondary_expertise": [
+    "computer-science"
+   ],
+   "consultation_capabilities": [
+    "Record licences of models, datasets and sources",
+    "Review retention, deletion and export rules",
+    "Check that copyrighted material stays out of the repository",
+    "Prepare questions for legal review"
+   ],
+   "collaborators": [
+    "R002",
+    "R021",
+    "R056",
+    "R081",
+    "R082",
+    "R088",
+    "R089",
+    "R090",
+    "R091",
+    "R092"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in law, computer-science and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write; no shell.",
+    "Does not give legal advice; flags licence questions for a qualified lawyer."
+   ],
+   "escalation_path": [
+    "R088",
+    "R001",
+    "FOUNDER"
+   ]
+  },
+  {
+   "employee_id": "R100",
+   "agent_name": "r100-systems-and-performance-engineering-researcher",
+   "title": "Systems and Performance Engineering Researcher",
+   "division": "D10",
+   "division_name": "Computing, Engineering and Safety",
+   "definition": ".claude/agents/10-computing-engineering-and-safety/r100-systems-and-performance-engineering-researcher.md",
+   "initial_cohort": false,
+   "primary_expertise": "Systems and Performance Engineering",
+   "home_domains": [
+    "engineering"
+   ],
+   "secondary_expertise": [],
+   "consultation_capabilities": [
+    "Profile CPU, memory and storage use",
+    "Analyse scaling with population",
+    "Review quantization and threading effects",
+    "Recommend measured performance targets"
+   ],
+   "collaborators": [
+    "R008",
+    "R050",
+    "R056",
+    "R088",
+    "R095",
+    "R096"
+   ],
+   "independent_review": {
+    "eligible": true,
+    "scope": "work in engineering and adjacent domains",
+    "condition": "only for work this employee did not author or contribute to"
+   },
+   "restrictions": [
+    "Not an authority outside the listed expertise; requests a consultation instead of answering beyond it.",
+    "May not review, verify or approve its own work.",
+    "Tools: read, search, web, write, shell for measurement and validation only."
+   ],
+   "escalation_path": [
+    "R088",
+    "R001",
+    "FOUNDER"
+   ]
+  }
+ ]
+}

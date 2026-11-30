@@ -8,6 +8,7 @@ This registry is an index. **Each employee's role is defined by its own file und
 - **IDs** R001–R100 are stable and are never reused.
 - **Initial cohort** (8): the first research sprint. The other 92 are fully defined and available for delegation, with status `DEFINED — NOT IN INITIAL COHORT`.
 - **Do not launch all 100 at once.** The orchestrator works in sprints of at most eight active specialists.
+- **One organization.** How employees consult, review and disagree: `research/organization/EMPLOYEE_COLLABORATION_PROTOCOL.md`. Who can work with whom: `research/organization/collaboration_matrix.json` and `research/organization/COLLABORATION_MATRIX.md`. Structure: `research/organization/ORGANIZATION_CHART.md`.
 - No roster or division list was supplied to the architect; the ten divisions and one hundred roles below were drafted to cover the 31 approved research domains and are open to founder amendment.
 
 ## Divisions

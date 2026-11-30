@@ -1,0 +1,478 @@
+{
+ "schema_version": "1.0",
+ "note": "Domain-level research dependencies: questions in a domain usually need input from the listed domains. Potential dependencies, to be confirmed per assignment.",
+ "domains": {
+  "neuroscience": {
+   "name": "Neuroscience",
+   "depends_on": [
+    "cognitive-science",
+    "psychology",
+    "biology",
+    "philosophy"
+   ],
+   "employees": [
+    "R012",
+    "R014",
+    "R016",
+    "R021",
+    "R022",
+    "R027",
+    "R033"
+   ]
+  },
+  "cognitive-science": {
+   "name": "Cognitive Science",
+   "depends_on": [
+    "neuroscience",
+    "psychology",
+    "computer-science",
+    "language",
+    "philosophy"
+   ],
+   "employees": [
+    "R011",
+    "R014",
+    "R015",
+    "R016",
+    "R020",
+    "R024",
+    "R089"
+   ]
+  },
+  "psychology": {
+   "name": "Psychology",
+   "depends_on": [
+    "cognitive-science",
+    "neuroscience",
+    "human-development",
+    "sociology",
+    "biology"
+   ],
+   "employees": [
+    "R013",
+    "R017",
+    "R018",
+    "R019",
+    "R020",
+    "R023",
+    "R024",
+    "R029",
+    "R040",
+    "R077"
+   ]
+  },
+  "biology": {
+   "name": "Biology",
+   "depends_on": [
+    "neuroscience",
+    "psychology",
+    "human-development",
+    "chemistry"
+   ],
+   "employees": [
+    "R025",
+    "R026",
+    "R027",
+    "R028",
+    "R029",
+    "R030",
+    "R031",
+    "R032",
+    "R033",
+    "R055"
+   ]
+  },
+  "human-development": {
+   "name": "Human Development",
+   "depends_on": [
+    "psychology",
+    "biology",
+    "language",
+    "literacy",
+    "anthropology",
+    "professional-knowledge"
+   ],
+   "employees": [
+    "R031",
+    "R034",
+    "R035",
+    "R036",
+    "R037",
+    "R038",
+    "R039",
+    "R040"
+   ]
+  },
+  "language": {
+   "name": "Language",
+   "depends_on": [
+    "cognitive-science",
+    "human-development",
+    "literacy",
+    "tamil-culture",
+    "computer-science"
+   ],
+   "employees": [
+    "R042",
+    "R043",
+    "R044",
+    "R045",
+    "R046",
+    "R047",
+    "R048"
+   ]
+  },
+  "literacy": {
+   "name": "Literacy",
+   "depends_on": [
+    "language",
+    "human-development",
+    "tamil-culture"
+   ],
+   "employees": [
+    "R041",
+    "R048"
+   ]
+  },
+  "mathematics": {
+   "name": "Mathematics",
+   "depends_on": [
+    "computer-science",
+    "physics",
+    "cognitive-science",
+    "economics"
+   ],
+   "employees": [
+    "R049"
+   ]
+  },
+  "physics": {
+   "name": "Physics",
+   "depends_on": [
+    "mathematics",
+    "engineering",
+    "earth-sciences"
+   ],
+   "employees": [
+    "R050",
+    "R056"
+   ]
+  },
+  "chemistry": {
+   "name": "Chemistry",
+   "depends_on": [
+    "biology",
+    "physics",
+    "human-development"
+   ],
+   "employees": [
+    "R051"
+   ]
+  },
+  "geography": {
+   "name": "Geography",
+   "depends_on": [
+    "earth-sciences",
+    "tamil-culture",
+    "history",
+    "engineering",
+    "sociology"
+   ],
+   "employees": [
+    "R052",
+    "R055"
+   ]
+  },
+  "earth-sciences": {
+   "name": "Earth Sciences",
+   "depends_on": [
+    "geography",
+    "physics",
+    "biology"
+   ],
+   "employees": [
+    "R053",
+    "R054"
+   ]
+  },
+  "history": {
+   "name": "History",
+   "depends_on": [
+    "archaeology",
+    "anthropology",
+    "tamil-culture",
+    "religion",
+    "politics"
+   ],
+   "employees": [
+    "R057",
+    "R061"
+   ]
+  },
+  "archaeology": {
+   "name": "Archaeology",
+   "depends_on": [
+    "history",
+    "anthropology",
+    "tamil-culture"
+   ],
+   "employees": [
+    "R058"
+   ]
+  },
+  "anthropology": {
+   "name": "Anthropology",
+   "depends_on": [
+    "sociology",
+    "history",
+    "religion",
+    "tamil-culture",
+    "world-cultures",
+    "human-development"
+   ],
+   "employees": [
+    "R059",
+    "R064",
+    "R069",
+    "R070"
+   ]
+  },
+  "tamil-culture": {
+   "name": "Tamil Culture",
+   "depends_on": [
+    "language",
+    "history",
+    "anthropology",
+    "religion",
+    "literature",
+    "world-cultures",
+    "literacy"
+   ],
+   "employees": [
+    "R044",
+    "R060",
+    "R061",
+    "R072"
+   ]
+  },
+  "world-cultures": {
+   "name": "World Cultures",
+   "depends_on": [
+    "anthropology",
+    "tamil-culture",
+    "religion",
+    "sociology",
+    "history"
+   ],
+   "employees": [
+    "R062",
+    "R063"
+   ]
+  },
+  "philosophy": {
+   "name": "Philosophy",
+   "depends_on": [
+    "cognitive-science",
+    "neuroscience",
+    "religion",
+    "law",
+    "computer-science"
+   ],
+   "employees": [
+    "R021",
+    "R065",
+    "R066"
+   ]
+  },
+  "religion": {
+   "name": "Religion",
+   "depends_on": [
+    "anthropology",
+    "philosophy",
+    "mythology",
+    "history",
+    "tamil-culture"
+   ],
+   "employees": [
+    "R067",
+    "R069"
+   ]
+  },
+  "mythology": {
+   "name": "Mythology",
+   "depends_on": [
+    "religion",
+    "literature",
+    "storytelling",
+    "anthropology",
+    "tamil-culture"
+   ],
+   "employees": [
+    "R068"
+   ]
+  },
+  "literature": {
+   "name": "Literature",
+   "depends_on": [
+    "storytelling",
+    "language",
+    "tamil-culture",
+    "history",
+    "arts"
+   ],
+   "employees": [
+    "R071",
+    "R072"
+   ]
+  },
+  "storytelling": {
+   "name": "Storytelling",
+   "depends_on": [
+    "literature",
+    "psychology",
+    "cognitive-science",
+    "mythology"
+   ],
+   "employees": [
+    "R073"
+   ]
+  },
+  "arts": {
+   "name": "Arts",
+   "depends_on": [
+    "music",
+    "literature",
+    "psychology",
+    "tamil-culture",
+    "world-cultures"
+   ],
+   "employees": [
+    "R074",
+    "R076",
+    "R077"
+   ]
+  },
+  "music": {
+   "name": "Music",
+   "depends_on": [
+    "arts",
+    "tamil-culture",
+    "psychology"
+   ],
+   "employees": [
+    "R075"
+   ]
+  },
+  "sociology": {
+   "name": "Sociology",
+   "depends_on": [
+    "anthropology",
+    "psychology",
+    "economics",
+    "politics",
+    "computer-science"
+   ],
+   "employees": [
+    "R064",
+    "R078",
+    "R083",
+    "R085",
+    "R086",
+    "R087"
+   ]
+  },
+  "economics": {
+   "name": "Economics",
+   "depends_on": [
+    "sociology",
+    "psychology",
+    "politics",
+    "mathematics",
+    "engineering"
+   ],
+   "employees": [
+    "R023",
+    "R079",
+    "R080"
+   ]
+  },
+  "politics": {
+   "name": "Politics",
+   "depends_on": [
+    "sociology",
+    "law",
+    "economics",
+    "history"
+   ],
+   "employees": [
+    "R081",
+    "R087"
+   ]
+  },
+  "law": {
+   "name": "Law",
+   "depends_on": [
+    "politics",
+    "philosophy",
+    "computer-science",
+    "professional-knowledge"
+   ],
+   "employees": [
+    "R082",
+    "R099"
+   ]
+  },
+  "computer-science": {
+   "name": "Computer Science",
+   "depends_on": [
+    "cognitive-science",
+    "engineering",
+    "mathematics",
+    "law",
+    "philosophy"
+   ],
+   "employees": [
+    "R056",
+    "R088",
+    "R089",
+    "R090",
+    "R091",
+    "R092",
+    "R093",
+    "R094",
+    "R095",
+    "R097",
+    "R098",
+    "R099"
+   ]
+  },
+  "engineering": {
+   "name": "Engineering",
+   "depends_on": [
+    "computer-science",
+    "physics",
+    "economics",
+    "geography"
+   ],
+   "employees": [
+    "R095",
+    "R096",
+    "R100"
+   ]
+  },
+  "professional-knowledge": {
+   "name": "Professional Knowledge",
+   "depends_on": [
+    "human-development",
+    "sociology",
+    "law",
+    "computer-science"
+   ],
+   "employees": [
+    "R039",
+    "R083",
+    "R084"
+   ]
+  }
+ }
+}

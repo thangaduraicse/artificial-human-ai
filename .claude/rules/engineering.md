@@ -1,6 +1,6 @@
 # Engineering rules
 
-These applied to every coding agent under the former root AGENTS.md file. The founder decided on 2026-11-30 that the whole project, including implementation, is done with Claude Code, so they now live here.
+These rules apply to every coding agent. They are kept here once; the root `AGENTS.md` points to this file so that any tool reads the same text. The founder decided on 2026-11-30 that the whole project, including implementation, is done with Claude Code.
 
 ## Non-negotiable architecture
 

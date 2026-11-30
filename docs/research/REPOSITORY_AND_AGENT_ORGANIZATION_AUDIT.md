@@ -3,6 +3,7 @@
 **Document ID:** AHAP-AUDIT-001 · **Date:** 2026-11-30
 **Scope:** Phases 3–6 of the repository reorganization approved by the founder on 2026-11-30 (decision-log entries RO-1 … RO-13).
 **Architecture:** one independent individual brain per entity; one Shared Brain for the population; body, senses and environment are connected subsystems, not a third brain.
+**Point-in-time record.** This audit describes the repository at the end of the reorganization. Later changes — the collaboration framework, the restored tool-neutral instruction file and the readiness work — are in `docs/research/RESEARCH_PLATFORM_READINESS_AUDIT.md`, which is the current audit.
 **Nature of this document:** a record of what was done and checked. Counts, the tree and the validation output below were produced by commands at the time of writing, not typed by hand. No product implementation was started. No scientific conclusion, founder-approved architecture, requirement ID or provisional threshold was changed.
 
 ---

@@ -1,6 +1,8 @@
 # Artificial Human AI Platform — project instructions
 
-Claude Code is the tool for the whole project: research, specification, review and, after founder approval, implementation. Detailed rules load automatically from `.claude/rules/`.
+@AGENTS.md
+
+Claude Code is the tool for the whole project: research, specification, review and, after founder approval, implementation. `AGENTS.md`, imported above, is the short tool-neutral entry point; the detailed rules load automatically from `.claude/rules/`.
 
 ## Vision
 
@@ -28,6 +30,8 @@ A CPU-first simulation platform of persistent AI individuals who learn, remember
 
 - 100 research employees are defined in `.claude/agents/` (R001–R100); the index is `research/organization/AGENT_REGISTRY.md`.
 - Delegate to the smallest set that the task needs. Never launch all of them. A sprint has at most eight active specialists.
+- The employees are one collaborating organization. Consultation, review, disagreement and approval follow `research/organization/EMPLOYEE_COLLABORATION_PROTOCOL.md` and `research/organization/RESEARCH_WORKFLOW.md`.
+- **No research is authorized at present.** Research starts only on a founder-authorized assignment in `research/organization/RESEARCH_QUEUE.md`.
 - Initial cohort: R001 orchestrator, R002 librarian, R003 source verifier, R004 methodology auditor, R011 cognitive science, R034 human development, R060 Tamil language and culture, R088 computer science.
 - Claims go to R003 and designs to R004 before they are reported. No agent approves its own evidence.
 
